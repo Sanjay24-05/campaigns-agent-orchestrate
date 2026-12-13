@@ -129,7 +129,10 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = 
             copy[ad]["visible"] = md.get("summary", "")[:200]
         d = ((clear or {}).get("details") or {}).get(ad)
         if d:
-            copy[ad]["clearance"] = {"verdict": {True: "satisfies", False: "fails", None: "unverified"}[d.get("satisfies")],
+            sat = d.get("satisfies")
+            if sat is False and not d.get("quote_verified"):
+                sat = None
+            copy[ad]["clearance"] = {"verdict": {True: "satisfies", False: "fails", None: "unverified"}[sat],
                                      "evidence_quote": d.get("quote") if d.get("quote_verified") else None,
                                      "sources": d.get("requirement_sources")}
     comps = []

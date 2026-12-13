@@ -1,0 +1,1047 @@
+{
+ "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+ "ad_ids": [
+  "ad_13",
+  "ad_15",
+  "ad_146",
+  "ad_192",
+  "ad_193"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "STARBUCKS'REWARDS",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "[FUNKYMUSIC]",
+   "at": "00:00",
+   "last_at": "00:09",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Coffee break?",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    24,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "We've got you.",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    31,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "STARBUCKS REWARDS",
+   "at": "00:02",
+   "last_at": "00:07",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Order ahead",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    24,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "in the app",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    30,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pick the time that",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    24,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "works for you",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    30,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pickuptime",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    39,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "3-6mins",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    44,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "orschedule",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    47,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ASAPin3-6mins",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    55,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "11:10-11:15",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    61,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "11:15-11:20",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    67,
+    69
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "[FUNKY MUSIC]",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "or schedule",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    47,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "STARBUCKSREWARDS",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Download",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    24,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "theapp",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    33,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "and join",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    43,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Atparticipaticgstores.Restrictionsapply.SeeStarbucks.com/rewards/termisfordetail",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    79,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Atparticipaticngstores.Restrictionsapply.SeoStarbucks.com/rewards/termsfordetails",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    79,
+    81
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.871,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.853,
+     "y_pct": [
+      14,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.867,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.883,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Coffee break?",
+     "score": 0.856,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "We've got you.",
+     "score": 0.861,
+     "y_pct": [
+      31,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1247,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.867,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.883,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Coffee break?",
+     "score": 0.874,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "We've got you.",
+     "score": 0.858,
+     "y_pct": [
+      31,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.883,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.845,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Coffee break?",
+     "score": 0.874,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "We've got you.",
+     "score": 0.854,
+     "y_pct": [
+      31,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2033,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.867,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.848,
+     "y_pct": [
+      14,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2768,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.865,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.88,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order ahead",
+     "score": 0.909,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "in the app",
+     "score": 0.898,
+     "y_pct": [
+      30,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.865,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.88,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order ahead",
+     "score": 0.91,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "in the app",
+     "score": 0.898,
+     "y_pct": [
+      30,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3201,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.871,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.88,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order ahead",
+     "score": 0.911,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "in the app",
+     "score": 0.898,
+     "y_pct": [
+      30,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.874,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.88,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order ahead",
+     "score": 0.91,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "in the app",
+     "score": 0.901,
+     "y_pct": [
+      30,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.881,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.896,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pick the time that",
+     "score": 0.813,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "works for you",
+     "score": 0.856,
+     "y_pct": [
+      30,
+      37
+     ]
+    },
+    {
+     "text": "Pickuptime",
+     "score": 0.87,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "3-6mins",
+     "score": 0.787,
+     "y_pct": [
+      44,
+      47
+     ]
+    },
+    {
+     "text": "orschedule",
+     "score": 0.889,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "ASAPin3-6mins",
+     "score": 0.841,
+     "y_pct": [
+      55,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.887,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.876,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pick the time that",
+     "score": 0.78,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "works for you",
+     "score": 0.896,
+     "y_pct": [
+      30,
+      38
+     ]
+    },
+    {
+     "text": "Pickuptime",
+     "score": 0.861,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "3-6mins",
+     "score": 0.786,
+     "y_pct": [
+      44,
+      47
+     ]
+    },
+    {
+     "text": "orschedule",
+     "score": 0.892,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "ASAPin3-6mins",
+     "score": 0.853,
+     "y_pct": [
+      55,
+      58
+     ]
+    },
+    {
+     "text": "11:10-11:15",
+     "score": 0.855,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "11:15-11:20",
+     "score": 0.875,
+     "y_pct": [
+      67,
+      69
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.886,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.868,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pick the time that",
+     "score": 0.824,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "works for you",
+     "score": 0.876,
+     "y_pct": [
+      30,
+      38
+     ]
+    },
+    {
+     "text": "Pickuptime",
+     "score": 0.866,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "3-6mins",
+     "score": 0.785,
+     "y_pct": [
+      44,
+      47
+     ]
+    },
+    {
+     "text": "orschedule",
+     "score": 0.892,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "ASAPin3-6mins",
+     "score": 0.82,
+     "y_pct": [
+      55,
+      58
+     ]
+    },
+    {
+     "text": "11:10-11:15",
+     "score": 0.864,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "11:15-11:20",
+     "score": 0.89,
+     "y_pct": [
+      67,
+      69
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7102,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.885,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKY MUSIC]",
+     "score": 0.81,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pick the time that",
+     "score": 0.78,
+     "y_pct": [
+      24,
+      30
+     ]
+    },
+    {
+     "text": "works for you",
+     "score": 0.877,
+     "y_pct": [
+      30,
+      38
+     ]
+    },
+    {
+     "text": "Pickuptime",
+     "score": 0.825,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "3-6mins",
+     "score": 0.785,
+     "y_pct": [
+      44,
+      47
+     ]
+    },
+    {
+     "text": "or schedule",
+     "score": 0.827,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "ASAPin3-6mins",
+     "score": 0.829,
+     "y_pct": [
+      55,
+      58
+     ]
+    },
+    {
+     "text": "11:10-11:15",
+     "score": 0.861,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "11:15-11:20",
+     "score": 0.888,
+     "y_pct": [
+      67,
+      69
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7800,
+   "text": [
+    {
+     "text": "STARBUCKSREWARDS",
+     "score": 0.929,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.856,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Download",
+     "score": 0.825,
+     "y_pct": [
+      24,
+      34
+     ]
+    },
+    {
+     "text": "theapp",
+     "score": 0.847,
+     "y_pct": [
+      33,
+      46
+     ]
+    },
+    {
+     "text": "and join",
+     "score": 0.82,
+     "y_pct": [
+      43,
+      56
+     ]
+    },
+    {
+     "text": "Atparticipaticgstores.Restrictionsapply.SeeStarbucks.com/rewards/termisfordetail",
+     "score": 0.87,
+     "y_pct": [
+      79,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "STARBUCKSREWARDS",
+     "score": 0.928,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.856,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Download",
+     "score": 0.864,
+     "y_pct": [
+      24,
+      34
+     ]
+    },
+    {
+     "text": "theapp",
+     "score": 0.842,
+     "y_pct": [
+      33,
+      46
+     ]
+    },
+    {
+     "text": "and join",
+     "score": 0.776,
+     "y_pct": [
+      43,
+      56
+     ]
+    },
+    {
+     "text": "Atparticipaticgstores.Restrictionsapply.SeeStarbucks.com/rewards/termisfordetail",
+     "score": 0.858,
+     "y_pct": [
+      79,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "STARBUCKSREWARDS",
+     "score": 0.872,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[FUNKYMUSIC]",
+     "score": 0.859,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Download",
+     "score": 0.83,
+     "y_pct": [
+      24,
+      34
+     ]
+    },
+    {
+     "text": "theapp",
+     "score": 0.844,
+     "y_pct": [
+      33,
+      46
+     ]
+    },
+    {
+     "text": "and join",
+     "score": 0.77,
+     "y_pct": [
+      43,
+      56
+     ]
+    },
+    {
+     "text": "Atparticipaticngstores.Restrictionsapply.SeoStarbucks.com/rewards/termsfordetails",
+     "score": 0.899,
+     "y_pct": [
+      79,
+      81
+     ]
+    }
+   ]
+  }
+ ]
+}

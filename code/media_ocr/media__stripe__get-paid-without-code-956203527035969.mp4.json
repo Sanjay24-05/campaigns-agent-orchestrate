@@ -1,0 +1,1272 @@
+{
+ "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+ "ad_ids": [
+  "ad_108",
+  "ad_112",
+  "ad_204"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Now that you can",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    16,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "buildfaster",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    23,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "build faster",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    23,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Launch sooner",
+   "at": "00:03",
+   "last_at": "00:06",
+   "y_pct": [
+    17,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "with Stripe",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    22,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "00",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Invoice",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Subscription",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    57,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Payment link",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    64,
+    67
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Paymentpage",
+   "at": "00:10",
+   "last_at": "00:13",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Afterpayment",
+   "at": "00:10",
+   "last_at": "00:13",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Product",
+   "at": "00:10",
+   "last_at": "00:13",
+   "y_pct": [
+    43,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Choose existing or add new",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    51,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Choose existing or add newh",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chooseexisting oradd new",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Addnewproduct",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lora.app",
+   "at": "00:12",
+   "last_at": "00:17",
+   "y_pct": [
+    61,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$15.00USD",
+   "at": "00:12",
+   "last_at": "00:13",
+   "y_pct": [
+    65,
+    67
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Choose existing oraddnew",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Add newproduct",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$15.00",
+   "at": "00:14",
+   "last_at": "00:15",
+   "y_pct": [
+    37,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Buy",
+   "at": "00:14",
+   "last_at": "00:15",
+   "y_pct": [
+    41,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "VISA",
+   "at": "00:14",
+   "last_at": "00:15",
+   "y_pct": [
+    47,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Create link",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    62,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Create",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    62,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "link",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    61,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "do wehave a link to share?",
+   "at": "00:16",
+   "last_at": "00:17",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "hereitis!",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    40,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "https://buy.stripe.com/aF9Uk",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "do",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PaymentReceived!",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "now",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "2minutesag0",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Start selling",
+   "at": "00:20",
+   "last_at": "00:24",
+   "y_pct": [
+    40,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "inminutes",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    48,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "in minutes with",
+   "at": "00:20",
+   "last_at": "00:24",
+   "y_pct": [
+    47,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "payment links",
+   "at": "00:20",
+   "last_at": "00:24",
+   "y_pct": [
+    53,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "stripe",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    45,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Getstartedtoday",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    52,
+    55
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "Now that you can",
+     "score": 0.838,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "buildfaster",
+     "score": 0.837,
+     "y_pct": [
+      23,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "Now that you can",
+     "score": 0.857,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "build faster",
+     "score": 0.835,
+     "y_pct": [
+      23,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "Now that you can",
+     "score": 0.838,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "buildfaster",
+     "score": 0.908,
+     "y_pct": [
+      22,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3950,
+   "text": [
+    {
+     "text": "Launch sooner",
+     "score": 0.832,
+     "y_pct": [
+      17,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Launch sooner",
+     "score": 0.865,
+     "y_pct": [
+      17,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "Launch sooner",
+     "score": 0.893,
+     "y_pct": [
+      16,
+      22
+     ]
+    },
+    {
+     "text": "with Stripe",
+     "score": 0.868,
+     "y_pct": [
+      22,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "Launch sooner",
+     "score": 0.892,
+     "y_pct": [
+      16,
+      22
+     ]
+    },
+    {
+     "text": "with Stripe",
+     "score": 0.867,
+     "y_pct": [
+      22,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "00",
+     "score": 0.656,
+     "y_pct": [
+      50,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "00",
+     "score": 0.654,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "Invoice",
+     "score": 0.836,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "Subscription",
+     "score": 0.921,
+     "y_pct": [
+      57,
+      60
+     ]
+    },
+    {
+     "text": "Payment link",
+     "score": 0.844,
+     "y_pct": [
+      64,
+      67
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "Paymentpage",
+     "score": 0.909,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "Afterpayment",
+     "score": 0.92,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.736,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "Choose existing or add new",
+     "score": 0.883,
+     "y_pct": [
+      51,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "Paymentpage",
+     "score": 0.821,
+     "y_pct": [
+      30,
+      33
+     ]
+    },
+    {
+     "text": "Afterpayment",
+     "score": 0.872,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.874,
+     "y_pct": [
+      42,
+      45
+     ]
+    },
+    {
+     "text": "Choose existing or add newh",
+     "score": 0.892,
+     "y_pct": [
+      49,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "Paymentpage",
+     "score": 0.874,
+     "y_pct": [
+      30,
+      33
+     ]
+    },
+    {
+     "text": "Afterpayment",
+     "score": 0.894,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.845,
+     "y_pct": [
+      42,
+      45
+     ]
+    },
+    {
+     "text": "Chooseexisting oradd new",
+     "score": 0.876,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "+Addnewproduct",
+     "score": 0.914,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Lora.app",
+     "score": 0.864,
+     "y_pct": [
+      61,
+      64
+     ]
+    },
+    {
+     "text": "$15.00USD",
+     "score": 0.858,
+     "y_pct": [
+      65,
+      67
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Paymentpage",
+     "score": 0.849,
+     "y_pct": [
+      30,
+      33
+     ]
+    },
+    {
+     "text": "Afterpayment",
+     "score": 0.84,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.861,
+     "y_pct": [
+      42,
+      45
+     ]
+    },
+    {
+     "text": "Choose existing oraddnew",
+     "score": 0.907,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "+Add newproduct",
+     "score": 0.817,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Lora.app",
+     "score": 0.85,
+     "y_pct": [
+      61,
+      64
+     ]
+    },
+    {
+     "text": "$15.00USD",
+     "score": 0.701,
+     "y_pct": [
+      65,
+      67
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Lora.app",
+     "score": 0.868,
+     "y_pct": [
+      34,
+      37
+     ]
+    },
+    {
+     "text": "$15.00",
+     "score": 0.795,
+     "y_pct": [
+      37,
+      39
+     ]
+    },
+    {
+     "text": "Buy",
+     "score": 0.748,
+     "y_pct": [
+      41,
+      44
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.787,
+     "y_pct": [
+      47,
+      48
+     ]
+    },
+    {
+     "text": "Create link",
+     "score": 0.81,
+     "y_pct": [
+      62,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": [
+    {
+     "text": "Lora.app",
+     "score": 0.829,
+     "y_pct": [
+      34,
+      37
+     ]
+    },
+    {
+     "text": "$15.00",
+     "score": 0.791,
+     "y_pct": [
+      37,
+      39
+     ]
+    },
+    {
+     "text": "Buy",
+     "score": 0.749,
+     "y_pct": [
+      41,
+      44
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.778,
+     "y_pct": [
+      47,
+      48
+     ]
+    },
+    {
+     "text": "Create",
+     "score": 0.846,
+     "y_pct": [
+      62,
+      65
+     ]
+    },
+    {
+     "text": "link",
+     "score": 0.744,
+     "y_pct": [
+      61,
+      65
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": [
+    {
+     "text": "do wehave a link to share?",
+     "score": 0.877,
+     "y_pct": [
+      31,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": [
+    {
+     "text": "do wehave a link to share?",
+     "score": 0.875,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "hereitis!",
+     "score": 0.848,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "Lora.app",
+     "score": 0.85,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "https://buy.stripe.com/aF9Uk",
+     "score": 0.899,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": [
+    {
+     "text": "do",
+     "score": 0.666,
+     "y_pct": [
+      31,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": [
+    {
+     "text": "PaymentReceived!",
+     "score": 0.874,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "now",
+     "score": 0.627,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "PaymentReceived!",
+     "score": 0.847,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "2minutesag0",
+     "score": 0.826,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "PaymentReceived!",
+     "score": 0.876,
+     "y_pct": [
+      56,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.893,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "inminutes",
+     "score": 0.893,
+     "y_pct": [
+      48,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20700,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.882,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.88,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.886,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.881,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21915,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.886,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.88,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.886,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.88,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.886,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.88,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.857,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23397,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.886,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.88,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": [
+    {
+     "text": "Start selling",
+     "score": 0.847,
+     "y_pct": [
+      40,
+      47
+     ]
+    },
+    {
+     "text": "in minutes with",
+     "score": 0.857,
+     "y_pct": [
+      47,
+      52
+     ]
+    },
+    {
+     "text": "payment links",
+     "score": 0.858,
+     "y_pct": [
+      53,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": [
+    {
+     "text": "stripe",
+     "score": 0.718,
+     "y_pct": [
+      45,
+      52
+     ]
+    },
+    {
+     "text": "Getstartedtoday",
+     "score": 0.902,
+     "y_pct": [
+      52,
+      55
+     ]
+    }
+   ]
+  }
+ ]
+}

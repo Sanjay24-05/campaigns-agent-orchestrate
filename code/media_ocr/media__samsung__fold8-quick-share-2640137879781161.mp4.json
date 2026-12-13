@@ -1,0 +1,367 @@
+{
+ "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+ "ad_ids": [
+  "ad_42",
+  "ad_45",
+  "ad_195",
+  "ad_194"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "SAMSUNG",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    43,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "presents",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    53,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "switchers",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    43,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "12:45",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    47,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QuickShare",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    12,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Theall-new",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    11,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GalaxyZ Fold8 Ultra|Fold8",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    17,
+    22
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "withQuickShare",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    25,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GalaxyZFold8Uitra|Fold8",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    17,
+    22
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "SAMSUNG",
+     "score": 0.744,
+     "y_pct": [
+      43,
+      51
+     ]
+    },
+    {
+     "text": "presents",
+     "score": 0.812,
+     "y_pct": [
+      53,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "SAMSUNG",
+     "score": 0.77,
+     "y_pct": [
+      43,
+      50
+     ]
+    },
+    {
+     "text": "presents",
+     "score": 0.869,
+     "y_pct": [
+      53,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1667,
+   "text": [
+    {
+     "text": "switchers",
+     "score": 0.774,
+     "y_pct": [
+      43,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1835,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3700,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7800,
+   "text": [
+    {
+     "text": "12:45",
+     "score": 0.635,
+     "y_pct": [
+      47,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "12:45",
+     "score": 0.8,
+     "y_pct": [
+      47,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "12:45",
+     "score": 0.75,
+     "y_pct": [
+      47,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9147,
+   "text": [
+    {
+     "text": "QuickShare",
+     "score": 0.895,
+     "y_pct": [
+      12,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "QuickShare",
+     "score": 0.821,
+     "y_pct": [
+      12,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10789,
+   "text": [
+    {
+     "text": "QuickShare",
+     "score": 0.819,
+     "y_pct": [
+      12,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "QuickShare",
+     "score": 0.82,
+     "y_pct": [
+      12,
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": []
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Theall-new",
+     "score": 0.895,
+     "y_pct": [
+      11,
+      16
+     ]
+    },
+    {
+     "text": "GalaxyZ Fold8 Ultra|Fold8",
+     "score": 0.825,
+     "y_pct": [
+      17,
+      22
+     ]
+    },
+    {
+     "text": "withQuickShare",
+     "score": 0.88,
+     "y_pct": [
+      25,
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Theall-new",
+     "score": 0.879,
+     "y_pct": [
+      11,
+      16
+     ]
+    },
+    {
+     "text": "GalaxyZFold8Uitra|Fold8",
+     "score": 0.885,
+     "y_pct": [
+      17,
+      22
+     ]
+    },
+    {
+     "text": "withQuickShare",
+     "score": 0.92,
+     "y_pct": [
+      25,
+      28
+     ]
+    }
+   ]
+  }
+ ]
+}

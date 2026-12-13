@@ -1,0 +1,666 @@
+{
+ "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "ad_ids": [
+  "ad_32",
+  "ad_35"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "DX",
+   "at": "00:09",
+   "last_at": "00:36",
+   "y_pct": [
+    47,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DA",
+   "at": "00:13",
+   "last_at": "00:37",
+   "y_pct": [
+    4,
+    9
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObjects",
+   "at": "00:18",
+   "last_at": "00:39",
+   "y_pct": [
+    37,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DaityObjects",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    44,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DcyOpecs",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    61,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dbjects",
+   "at": "00:34",
+   "last_at": "00:34",
+   "y_pct": [
+    41,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObjnets",
+   "at": "00:37",
+   "last_at": "00:37",
+   "y_pct": [
+    63,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObjocts",
+   "at": "00:38",
+   "last_at": "00:38",
+   "y_pct": [
+    30,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObjaats",
+   "at": "00:38",
+   "last_at": "00:38",
+   "y_pct": [
+    23,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Daily Objects",
+   "at": "00:38",
+   "last_at": "00:38",
+   "y_pct": [
+    60,
+    69
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObje",
+   "at": "00:39",
+   "last_at": "00:39",
+   "y_pct": [
+    43,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Daily Obje",
+   "at": "00:39",
+   "last_at": "00:39",
+   "y_pct": [
+    53,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dil",
+   "at": "00:40",
+   "last_at": "00:40",
+   "y_pct": [
+    39,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DailyObjss",
+   "at": "00:40",
+   "last_at": "00:40",
+   "y_pct": [
+    68,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "StackLeatherettePhoneCases",
+   "at": "00:48",
+   "last_at": "00:48",
+   "y_pct": [
+    48,
+    51
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2067,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": []
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "DX",
+     "score": 0.602,
+     "y_pct": [
+      47,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": []
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": []
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "DA",
+     "score": 0.639,
+     "y_pct": [
+      4,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": []
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": []
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": []
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": []
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.838,
+     "y_pct": [
+      37,
+      53
+     ]
+    },
+    {
+     "text": "DailyObjects",
+     "score": 0.899,
+     "y_pct": [
+      46,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.848,
+     "y_pct": [
+      40,
+      56
+     ]
+    },
+    {
+     "text": "DaityObjects",
+     "score": 0.839,
+     "y_pct": [
+      44,
+      60
+     ]
+    },
+    {
+     "text": "DailyObjects",
+     "score": 0.892,
+     "y_pct": [
+      47,
+      64
+     ]
+    },
+    {
+     "text": "DailyObjects",
+     "score": 0.914,
+     "y_pct": [
+      51,
+      67
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.889,
+     "y_pct": [
+      51,
+      67
+     ]
+    },
+    {
+     "text": "DcyOpecs",
+     "score": 0.625,
+     "y_pct": [
+      61,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": []
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": []
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": []
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": []
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": []
+  },
+  {
+   "at": "00:26",
+   "t_ms": 26000,
+   "text": []
+  },
+  {
+   "at": "00:27",
+   "t_ms": 27000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.829,
+     "y_pct": [
+      40,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:28",
+   "t_ms": 28000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.874,
+     "y_pct": [
+      40,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:29",
+   "t_ms": 29000,
+   "text": []
+  },
+  {
+   "at": "00:30",
+   "t_ms": 30000,
+   "text": []
+  },
+  {
+   "at": "00:31",
+   "t_ms": 31000,
+   "text": []
+  },
+  {
+   "at": "00:32",
+   "t_ms": 32000,
+   "text": []
+  },
+  {
+   "at": "00:33",
+   "t_ms": 33000,
+   "text": []
+  },
+  {
+   "at": "00:34",
+   "t_ms": 34000,
+   "text": [
+    {
+     "text": "Dbjects",
+     "score": 0.721,
+     "y_pct": [
+      41,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:35",
+   "t_ms": 35000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.894,
+     "y_pct": [
+      41,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:36",
+   "t_ms": 36000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.851,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "DX",
+     "score": 0.637,
+     "y_pct": [
+      87,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:37",
+   "t_ms": 37000,
+   "text": [
+    {
+     "text": "DailyObjnets",
+     "score": 0.746,
+     "y_pct": [
+      63,
+      66
+     ]
+    },
+    {
+     "text": "DA",
+     "score": 0.657,
+     "y_pct": [
+      93,
+      97
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:38",
+   "t_ms": 38000,
+   "text": [
+    {
+     "text": "DailyObjocts",
+     "score": 0.748,
+     "y_pct": [
+      30,
+      40
+     ]
+    },
+    {
+     "text": "DailyObjaats",
+     "score": 0.782,
+     "y_pct": [
+      23,
+      42
+     ]
+    },
+    {
+     "text": "Daily Objects",
+     "score": 0.816,
+     "y_pct": [
+      60,
+      69
+     ]
+    },
+    {
+     "text": "Daily Objects",
+     "score": 0.836,
+     "y_pct": [
+      58,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:39",
+   "t_ms": 39000,
+   "text": [
+    {
+     "text": "DailyObjects",
+     "score": 0.842,
+     "y_pct": [
+      18,
+      36
+     ]
+    },
+    {
+     "text": "DailyObje",
+     "score": 0.791,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "Daily Obje",
+     "score": 0.837,
+     "y_pct": [
+      53,
+      57
+     ]
+    },
+    {
+     "text": "DailyObjects",
+     "score": 0.875,
+     "y_pct": [
+      64,
+      82
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:40",
+   "t_ms": 40000,
+   "text": [
+    {
+     "text": "Dil",
+     "score": 0.603,
+     "y_pct": [
+      39,
+      46
+     ]
+    },
+    {
+     "text": "DailyObjss",
+     "score": 0.642,
+     "y_pct": [
+      68,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:41",
+   "t_ms": 41000,
+   "text": []
+  },
+  {
+   "at": "00:42",
+   "t_ms": 42000,
+   "text": []
+  },
+  {
+   "at": "00:43",
+   "t_ms": 43000,
+   "text": []
+  },
+  {
+   "at": "00:44",
+   "t_ms": 44000,
+   "text": []
+  },
+  {
+   "at": "00:45",
+   "t_ms": 45000,
+   "text": []
+  },
+  {
+   "at": "00:46",
+   "t_ms": 46000,
+   "text": []
+  },
+  {
+   "at": "00:47",
+   "t_ms": 47000,
+   "text": []
+  },
+  {
+   "at": "00:48",
+   "t_ms": 48000,
+   "text": [
+    {
+     "text": "StackLeatherettePhoneCases",
+     "score": 0.87,
+     "y_pct": [
+      48,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:49",
+   "t_ms": 49000,
+   "text": []
+  }
+ ]
+}

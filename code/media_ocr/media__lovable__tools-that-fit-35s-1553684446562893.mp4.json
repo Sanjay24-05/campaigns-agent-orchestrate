@@ -1,0 +1,2036 @@
+{
+ "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+ "ad_ids": [
+  "ad_115"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "if you run a salon",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "are trying to",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "book appointments",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "after you've closed.",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "And by morning",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "they've already booked",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "somewhere else.",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SoIbuilt this on Lovable.",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AskGetnini",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    5,
+    6
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "fenahiapdte",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    8,
+    10
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Bokan wppoohisent",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AiBcoingfstiatant",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Welcome to Arelier HairSrudio",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    39,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Howicaniheipwithyourappointment?",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Whattieesaefroetomorow?",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    52,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "So I built this on Lovable.",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Readytobuild,Harrison?",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    42,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ouestionaaboottreatnseetsandpdcea.undergtandsyolcenet,cheousteeCoondat",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "bookstiewooinaentandsendsadepopt linkHereyourpeicelat",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    50,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lans cut25",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Iaskedittobuild",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AddAoeyosurapps",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    35,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Buedabookingassistantfofmyhairsalonthatanswers ourWhatsAp.tenswers",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    47,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "questionsabouttreatmentsandprices,sunderstandsvolcenotes,checksthecalendar",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "bookstheappointrmentand sends adeposit link Here'sourprice list",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WomeniscutE45",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Men'scutE25",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    56,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FullcolourteoenC85",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    58,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "abooking assistant",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AAboyourapps",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    33,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BuildabookingasslatantformyhairsalonthatanswerscurWhatsApe,itanswers",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    45,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "quetkvisabouttreatmortsandprices,tunderstandsvoicenoes,checksthecaledar",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    47,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "bookstheappoitrmentaodsendsadepositEnkHere's outpricelist:",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Womenscut45",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    51,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Men'scut225",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    54,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FullcolourtromEes",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    57,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "that answers",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "checks availability,",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "and takes deposits.",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ssion BockiegAssistant.--",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    26,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "8Previow",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Bulldabookingassistant",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    31,
+    33
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ATELIER",
+   "at": "00:14",
+   "last_at": "00:17",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "formy hairsalonthat",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    33,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "answersounwnatsAppul",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HCESTUOD",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "answursquestionsobou...",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Shiowimore",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AUTTUTMSCESOUKALCITOELONE",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    45,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Enabiodbookingas",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    46,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Wantbac..",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    46,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Beautifu",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    48,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Buit-incalendar",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Effortless",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    54,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "And I didn't set",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Beautiful Hai",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    50,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Effortless Booki",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    55,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "anything up",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AELIER",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Beautiful Hair.",
+   "at": "00:16",
+   "last_at": "00:17",
+   "y_pct": [
+    48,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Effortless Booking.",
+   "at": "00:16",
+   "last_at": "00:17",
+   "y_pct": [
+    51,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "for the Al part,",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "I just asked for it.",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Now I'll be the customer.",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "\"Hi, how much is",
+   "at": "00:19",
+   "last_at": "00:20",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "a balayage and do",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "you have anything",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "for Thursday?\"",
+   "at": "00:23",
+   "last_at": "00:23",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "It clearly understood",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ABooing Assatant",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    35,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FharkaAloxanarig-shailFbooyourbalayogefoy",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    42,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thrsday12N7eCerat1Damunng075908483725",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ghboenkt20wehat49depoaitnoodedtosecueethe",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    44,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AHidyourslot",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Bdayoge",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    58,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "10.00",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    61,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "answeredwith prices,",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "F12",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    98,
+    100
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Trsdy12Novemterat1oanusng07590843726?",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    39,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "taiesc2dwithat49depostneededosecuethe",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    40,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "pHed yousiat",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Baisyage",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    55,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "answered with prices,",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Nealytbere,Alecandela",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "49.00",
+   "at": "00:27",
+   "last_at": "00:28",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "and sent a deposit link.",
+   "at": "00:27",
+   "last_at": "00:28",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Nearlythere,Aleundeia",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    37,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DOnetnk",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "amagupsy",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Th12NOV",
+   "at": "00:29",
+   "last_at": "00:29",
+   "y_pct": [
+    35,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "And I just wake up",
+   "at": "00:29",
+   "last_at": "00:29",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Aeondrla",
+   "at": "00:30",
+   "last_at": "00:30",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "to the booking.",
+   "at": "00:30",
+   "last_at": "00:30",
+   "y_pct": [
+    67,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "not be your receptionist",
+   "at": "00:31",
+   "last_at": "00:32",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "buiid one on Lovable.",
+   "at": "00:33",
+   "last_at": "00:33",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "The links down below.",
+   "at": "00:34",
+   "last_at": "00:34",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "if you run a salon",
+     "score": 0.882,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "are trying to",
+     "score": 0.87,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "book appointments",
+     "score": 0.888,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "after you've closed.",
+     "score": 0.916,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "And by morning",
+     "score": 0.9,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "they've already booked",
+     "score": 0.887,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6867,
+   "text": [
+    {
+     "text": "somewhere else.",
+     "score": 0.83,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "SoIbuilt this on Lovable.",
+     "score": 0.86,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "AskGetnini",
+     "score": 0.733,
+     "y_pct": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "fenahiapdte",
+     "score": 0.645,
+     "y_pct": [
+      8,
+      10
+     ]
+    },
+    {
+     "text": "Bokan wppoohisent",
+     "score": 0.632,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "AiBcoingfstiatant",
+     "score": 0.667,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "Welcome to Arelier HairSrudio",
+     "score": 0.887,
+     "y_pct": [
+      39,
+      42
+     ]
+    },
+    {
+     "text": "Howicaniheipwithyourappointment?",
+     "score": 0.872,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "Whattieesaefroetomorow?",
+     "score": 0.659,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "So I built this on Lovable.",
+     "score": 0.86,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "Readytobuild,Harrison?",
+     "score": 0.881,
+     "y_pct": [
+      42,
+      44
+     ]
+    },
+    {
+     "text": "Ouestionaaboottreatnseetsandpdcea.undergtandsyolcenet,cheousteeCoondat",
+     "score": 0.619,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "bookstiewooinaentandsendsadepopt linkHereyourpeicelat",
+     "score": 0.715,
+     "y_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "Lans cut25",
+     "score": 0.616,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Iaskedittobuild",
+     "score": 0.863,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "AddAoeyosurapps",
+     "score": 0.603,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "Readytobuild,Harrison?",
+     "score": 0.906,
+     "y_pct": [
+      41,
+      44
+     ]
+    },
+    {
+     "text": "Buedabookingassistantfofmyhairsalonthatanswers ourWhatsAp.tenswers",
+     "score": 0.833,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "questionsabouttreatmentsandprices,sunderstandsvolcenotes,checksthecalendar",
+     "score": 0.882,
+     "y_pct": [
+      49,
+      51
+     ]
+    },
+    {
+     "text": "bookstheappointrmentand sends adeposit link Here'sourprice list",
+     "score": 0.847,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "WomeniscutE45",
+     "score": 0.786,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Men'scutE25",
+     "score": 0.785,
+     "y_pct": [
+      56,
+      57
+     ]
+    },
+    {
+     "text": "FullcolourteoenC85",
+     "score": 0.718,
+     "y_pct": [
+      58,
+      60
+     ]
+    },
+    {
+     "text": "abooking assistant",
+     "score": 0.914,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "AAboyourapps",
+     "score": 0.608,
+     "y_pct": [
+      33,
+      35
+     ]
+    },
+    {
+     "text": "Readytobuild,Harrison?",
+     "score": 0.904,
+     "y_pct": [
+      39,
+      42
+     ]
+    },
+    {
+     "text": "BuildabookingasslatantformyhairsalonthatanswerscurWhatsApe,itanswers",
+     "score": 0.828,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "quetkvisabouttreatmortsandprices,tunderstandsvoicenoes,checksthecaledar",
+     "score": 0.827,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "bookstheappoitrmentaodsendsadepositEnkHere's outpricelist:",
+     "score": 0.821,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "Womenscut45",
+     "score": 0.836,
+     "y_pct": [
+      51,
+      53
+     ]
+    },
+    {
+     "text": "Men'scut225",
+     "score": 0.693,
+     "y_pct": [
+      54,
+      55
+     ]
+    },
+    {
+     "text": "FullcolourtromEes",
+     "score": 0.756,
+     "y_pct": [
+      57,
+      58
+     ]
+    },
+    {
+     "text": "that answers",
+     "score": 0.828,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "checks availability,",
+     "score": 0.92,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "and takes deposits.",
+     "score": 0.907,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Ssion BockiegAssistant.--",
+     "score": 0.77,
+     "y_pct": [
+      26,
+      28
+     ]
+    },
+    {
+     "text": "8Previow",
+     "score": 0.701,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Bulldabookingassistant",
+     "score": 0.908,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "ATELIER",
+     "score": 0.8,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "formy hairsalonthat",
+     "score": 0.86,
+     "y_pct": [
+      33,
+      34
+     ]
+    },
+    {
+     "text": "answersounwnatsAppul",
+     "score": 0.786,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "HCESTUOD",
+     "score": 0.689,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "answursquestionsobou...",
+     "score": 0.863,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Shiowimore",
+     "score": 0.735,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "AUTTUTMSCESOUKALCITOELONE",
+     "score": 0.632,
+     "y_pct": [
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Enabiodbookingas",
+     "score": 0.779,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "Wantbac..",
+     "score": 0.663,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "Beautifu",
+     "score": 0.846,
+     "y_pct": [
+      48,
+      53
+     ]
+    },
+    {
+     "text": "Buit-incalendar",
+     "score": 0.706,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Effortless",
+     "score": 0.902,
+     "y_pct": [
+      54,
+      60
+     ]
+    },
+    {
+     "text": "And I didn't set",
+     "score": 0.895,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": [
+    {
+     "text": "ATELIER",
+     "score": 0.837,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Beautiful Hai",
+     "score": 0.886,
+     "y_pct": [
+      50,
+      55
+     ]
+    },
+    {
+     "text": "Effortless Booki",
+     "score": 0.822,
+     "y_pct": [
+      55,
+      61
+     ]
+    },
+    {
+     "text": "anything up",
+     "score": 0.865,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": [
+    {
+     "text": "AELIER",
+     "score": 0.794,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "Beautiful Hair.",
+     "score": 0.875,
+     "y_pct": [
+      48,
+      51
+     ]
+    },
+    {
+     "text": "Effortless Booking.",
+     "score": 0.872,
+     "y_pct": [
+      51,
+      55
+     ]
+    },
+    {
+     "text": "for the Al part,",
+     "score": 0.876,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": [
+    {
+     "text": "ATELIER",
+     "score": 0.82,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "Beautiful Hair.",
+     "score": 0.863,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Effortless Booking.",
+     "score": 0.875,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "I just asked for it.",
+     "score": 0.894,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": [
+    {
+     "text": "Now I'll be the customer.",
+     "score": 0.827,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": [
+    {
+     "text": "\"Hi, how much is",
+     "score": 0.903,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": [
+    {
+     "text": "\"Hi, how much is",
+     "score": 0.884,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": [
+    {
+     "text": "a balayage and do",
+     "score": 0.882,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": [
+    {
+     "text": "you have anything",
+     "score": 0.936,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": [
+    {
+     "text": "for Thursday?\"",
+     "score": 0.867,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": [
+    {
+     "text": "It clearly understood",
+     "score": 0.929,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": [
+    {
+     "text": "ABooing Assatant",
+     "score": 0.634,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "FharkaAloxanarig-shailFbooyourbalayogefoy",
+     "score": 0.651,
+     "y_pct": [
+      42,
+      44
+     ]
+    },
+    {
+     "text": "Thrsday12N7eCerat1Damunng075908483725",
+     "score": 0.62,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "ghboenkt20wehat49depoaitnoodedtosecueethe",
+     "score": 0.626,
+     "y_pct": [
+      44,
+      47
+     ]
+    },
+    {
+     "text": "AHidyourslot",
+     "score": 0.644,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Bdayoge",
+     "score": 0.629,
+     "y_pct": [
+      58,
+      60
+     ]
+    },
+    {
+     "text": "10.00",
+     "score": 0.712,
+     "y_pct": [
+      61,
+      62
+     ]
+    },
+    {
+     "text": "answeredwith prices,",
+     "score": 0.831,
+     "y_pct": [
+      67,
+      71
+     ]
+    },
+    {
+     "text": "F12",
+     "score": 0.711,
+     "y_pct": [
+      98,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:26",
+   "t_ms": 26000,
+   "text": [
+    {
+     "text": "Trsdy12Novemterat1oanusng07590843726?",
+     "score": 0.666,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "taiesc2dwithat49depostneededosecuethe",
+     "score": 0.639,
+     "y_pct": [
+      40,
+      43
+     ]
+    },
+    {
+     "text": "pHed yousiat",
+     "score": 0.692,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Baisyage",
+     "score": 0.608,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "answered with prices,",
+     "score": 0.83,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:27",
+   "t_ms": 27000,
+   "text": [
+    {
+     "text": "Nealytbere,Alecandela",
+     "score": 0.708,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "49.00",
+     "score": 0.748,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "and sent a deposit link.",
+     "score": 0.841,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:28",
+   "t_ms": 28000,
+   "text": [
+    {
+     "text": "Nearlythere,Aleundeia",
+     "score": 0.74,
+     "y_pct": [
+      37,
+      39
+     ]
+    },
+    {
+     "text": "49.00",
+     "score": 0.828,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "DOnetnk",
+     "score": 0.618,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "amagupsy",
+     "score": 0.642,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "and sent a deposit link.",
+     "score": 0.881,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:29",
+   "t_ms": 29000,
+   "text": [
+    {
+     "text": "Th12NOV",
+     "score": 0.662,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "And I just wake up",
+     "score": 0.875,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:30",
+   "t_ms": 30000,
+   "text": [
+    {
+     "text": "Aeondrla",
+     "score": 0.682,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "to the booking.",
+     "score": 0.921,
+     "y_pct": [
+      67,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:31",
+   "t_ms": 31000,
+   "text": [
+    {
+     "text": "not be your receptionist",
+     "score": 0.885,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:32",
+   "t_ms": 32000,
+   "text": [
+    {
+     "text": "not be your receptionist",
+     "score": 0.879,
+     "y_pct": [
+      68,
+      71
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:33",
+   "t_ms": 33000,
+   "text": [
+    {
+     "text": "buiid one on Lovable.",
+     "score": 0.911,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:34",
+   "t_ms": 34000,
+   "text": [
+    {
+     "text": "The links down below.",
+     "score": 0.84,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -94,6 +94,7 @@ def main() -> int:
     ap.add_argument("--video-changed", action="store_true",
                     help="re-check stored cases that gate an ad with video media (after new video descriptions/OCR)")
     ap.add_argument("--batch", type=int, default=3)
+    ap.add_argument("--cases", default="", help="comma-separated case ids to limit the run to")
     ap.add_argument("--workers", type=int, default=3)
     a = ap.parse_args()
     ds = Dataset.load(CODE_DIR.parent / "dataset")
@@ -102,7 +103,10 @@ def main() -> int:
     reqs = load_requests(CODE_DIR.parent / "dataset" / "marketing_requests.csv")
     store = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     work_items = []
+    only = {c for c in a.cases.split(",") if c}
     for r in reqs:
+        if only and r["case_id"] not in only:
+            continue
         g = requirements(ds, r, slots_all.get(r["case_id"], {}), rl)
         has_video = any(".mp4" in (ds.ads[ad]["media_path"] or "") for ad in g)
         if r["case_id"] in store and not (a.video_changed and has_video):

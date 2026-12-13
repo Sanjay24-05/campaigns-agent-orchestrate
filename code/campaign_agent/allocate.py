@@ -125,7 +125,10 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
     clearance = clearance or {}
     clear_details = clearance.get("details") if isinstance(clearance.get("details"), dict) else {}
     if "ads" in clearance and isinstance(clearance.get("ads"), dict):
-        clearance = clearance["ads"]
+        clearance = dict(clearance["ads"])
+        for ad, d in clear_details.items():  # rule CLEAR: a "no" counts only with a verified verbatim quote
+            if clearance.get(ad) is False and not d.get("quote_verified"):
+                clearance[ad] = None
     # Decision CLEAR (participant, 2026-12-13): a verified "no" excludes; "unknown" is excluded only when
     # another ad in the case is verified "yes"; with no verified ad, unknown ads stay eligible (flagged).
     any_verified = any(v is True for v in clearance.values())

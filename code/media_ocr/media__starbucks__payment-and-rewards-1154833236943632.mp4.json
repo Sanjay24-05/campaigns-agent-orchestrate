@@ -1,0 +1,1564 @@
+{
+ "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+ "ad_ids": [
+  "ad_16",
+  "ad_14"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "STARBUCKS'REWARDS",
+   "at": "00:00",
+   "last_at": "00:04",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "[HAPPY MUSIC]",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "485*",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    42,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Revieworder(2)",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    46,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Label",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    50,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CircleCEcarpment",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "1.5ml",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "5-8mins",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    60,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Instore",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    61,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "orreschedule",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    62,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "IcedGingerbreadChaiLatte",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    69,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Grande161loz",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    72,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$5.45",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "310 calories",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    74,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "200item",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    76,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Iced Caffe Latte",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    87,
+    88
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Grande16 floz",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    90,
+    91
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$5.25",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    90,
+    91
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "350calories",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    91,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "STARBUCKS REWARDS",
+   "at": "00:01",
+   "last_at": "00:08",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Order in the app",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    19,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "& pay your way",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    27,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "485★",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    42,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Grande16floz",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "310 calcries",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    74,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "200*item",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    76,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "IcedCaffeLatte",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    87,
+    88
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "350calorios",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    91,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "& pay your way*",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    27,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "310calcries",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    74,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "&payyour way",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    27,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "tabel",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    69,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Grande16 f1oz",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    91,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "310calories",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    93,
+    94
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "[HAPPYMUSIC]",
+   "at": "00:03",
+   "last_at": "00:09",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Review order (2)",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    91,
+    94
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Circle CEcarprnent",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    97,
+    99
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pay with cash,",
+   "at": "00:04",
+   "last_at": "00:06",
+   "y_pct": [
+    20,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "card or the app",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    26,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Whateveryouuse,",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    23,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "earnRewards",
+   "at": "00:08",
+   "last_at": "00:09",
+   "y_pct": [
+    26,
+    33
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MustbeaStarbucksRewardsmembertoeanbenefits Atparticipatingstores:",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RestiictioeisapptySeeStarbucks.com/rewards/tetnsforprogramdetails",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "STARBUCKSREWARDS",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MustbeaStarbucksRewardsmembertoeanbenefits Atparticipatingstores",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RestictioeisapptySoeStarbucks.com/rewards/etnsforprogramdetails",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.886,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPY MUSIC]",
+     "score": 0.803,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "485*",
+     "score": 0.693,
+     "y_pct": [
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Revieworder(2)",
+     "score": 0.903,
+     "y_pct": [
+      46,
+      49
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.732,
+     "y_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "CircleCEcarpment",
+     "score": 0.885,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "1.5ml",
+     "score": 0.669,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.782,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.787,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "5-8mins",
+     "score": 0.87,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Instore",
+     "score": 0.861,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "orreschedule",
+     "score": 0.791,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "IcedGingerbreadChaiLatte",
+     "score": 0.909,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Grande161loz",
+     "score": 0.789,
+     "y_pct": [
+      72,
+      73
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.812,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "310 calories",
+     "score": 0.835,
+     "y_pct": [
+      74,
+      75
+     ]
+    },
+    {
+     "text": "200item",
+     "score": 0.815,
+     "y_pct": [
+      76,
+      77
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.73,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "Iced Caffe Latte",
+     "score": 0.841,
+     "y_pct": [
+      87,
+      88
+     ]
+    },
+    {
+     "text": "Grande16 floz",
+     "score": 0.819,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.827,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "350calories",
+     "score": 0.793,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "200item",
+     "score": 0.798,
+     "y_pct": [
+      93,
+      95
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.746,
+     "y_pct": [
+      96,
+      98
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.897,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPY MUSIC]",
+     "score": 0.811,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order in the app",
+     "score": 0.874,
+     "y_pct": [
+      19,
+      27
+     ]
+    },
+    {
+     "text": "& pay your way",
+     "score": 0.858,
+     "y_pct": [
+      27,
+      34
+     ]
+    },
+    {
+     "text": "485★",
+     "score": 0.696,
+     "y_pct": [
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Revieworder(2)",
+     "score": 0.919,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.72,
+     "y_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "CircleCEcarpment",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "1.5ml",
+     "score": 0.722,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.745,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.727,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "5-8mins",
+     "score": 0.87,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Instore",
+     "score": 0.846,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "orreschedule",
+     "score": 0.894,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "IcedGingerbreadChaiLatte",
+     "score": 0.907,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Grande16floz",
+     "score": 0.8,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.824,
+     "y_pct": [
+      72,
+      73
+     ]
+    },
+    {
+     "text": "310 calcries",
+     "score": 0.807,
+     "y_pct": [
+      74,
+      75
+     ]
+    },
+    {
+     "text": "200*item",
+     "score": 0.805,
+     "y_pct": [
+      76,
+      77
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.734,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "IcedCaffeLatte",
+     "score": 0.789,
+     "y_pct": [
+      87,
+      88
+     ]
+    },
+    {
+     "text": "Grande16 floz",
+     "score": 0.846,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.827,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "350calorios",
+     "score": 0.764,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "200item",
+     "score": 0.767,
+     "y_pct": [
+      93,
+      95
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.827,
+     "y_pct": [
+      96,
+      98
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.897,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPY MUSIC]",
+     "score": 0.816,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order in the app",
+     "score": 0.902,
+     "y_pct": [
+      19,
+      28
+     ]
+    },
+    {
+     "text": "& pay your way*",
+     "score": 0.836,
+     "y_pct": [
+      27,
+      34
+     ]
+    },
+    {
+     "text": "485★",
+     "score": 0.617,
+     "y_pct": [
+      42,
+      43
+     ]
+    },
+    {
+     "text": "Revieworder(2)",
+     "score": 0.919,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.722,
+     "y_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "CircleCEcarpment",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "1.5ml",
+     "score": 0.738,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.736,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Label",
+     "score": 0.742,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "5-8mins",
+     "score": 0.813,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Instore",
+     "score": 0.844,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "orreschedule",
+     "score": 0.893,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "IcedGingerbreadChaiLatte",
+     "score": 0.907,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Grande16floz",
+     "score": 0.803,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.825,
+     "y_pct": [
+      72,
+      73
+     ]
+    },
+    {
+     "text": "310calcries",
+     "score": 0.816,
+     "y_pct": [
+      74,
+      75
+     ]
+    },
+    {
+     "text": "200*item",
+     "score": 0.772,
+     "y_pct": [
+      76,
+      77
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.734,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "IcedCaffeLatte",
+     "score": 0.789,
+     "y_pct": [
+      87,
+      88
+     ]
+    },
+    {
+     "text": "Grande16 floz",
+     "score": 0.841,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.827,
+     "y_pct": [
+      90,
+      91
+     ]
+    },
+    {
+     "text": "350calorios",
+     "score": 0.763,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "200item",
+     "score": 0.804,
+     "y_pct": [
+      93,
+      95
+     ]
+    },
+    {
+     "text": "$5.25",
+     "score": 0.817,
+     "y_pct": [
+      96,
+      98
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.865,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPY MUSIC]",
+     "score": 0.797,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Order in the app",
+     "score": 0.886,
+     "y_pct": [
+      19,
+      27
+     ]
+    },
+    {
+     "text": "&payyour way",
+     "score": 0.834,
+     "y_pct": [
+      27,
+      34
+     ]
+    },
+    {
+     "text": "485*",
+     "score": 0.634,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "Revieworder(2)",
+     "score": 0.921,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "tabel",
+     "score": 0.792,
+     "y_pct": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "CircleCEcarpment",
+     "score": 0.884,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "1.5ml",
+     "score": 0.786,
+     "y_pct": [
+      73,
+      75
+     ]
+    },
+    {
+     "text": "tabel",
+     "score": 0.758,
+     "y_pct": [
+      76,
+      78
+     ]
+    },
+    {
+     "text": "tabel",
+     "score": 0.657,
+     "y_pct": [
+      76,
+      78
+     ]
+    },
+    {
+     "text": "5-8mins",
+     "score": 0.869,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "Instore",
+     "score": 0.799,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "orreschedule",
+     "score": 0.826,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "IcedGingerbreadChaiLatte",
+     "score": 0.903,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "Grande16 f1oz",
+     "score": 0.794,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.762,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "310calories",
+     "score": 0.897,
+     "y_pct": [
+      93,
+      94
+     ]
+    },
+    {
+     "text": "200*item",
+     "score": 0.765,
+     "y_pct": [
+      95,
+      96
+     ]
+    },
+    {
+     "text": "$5.45",
+     "score": 0.772,
+     "y_pct": [
+      98,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3100,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.9,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.881,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "485★",
+     "score": 0.724,
+     "y_pct": [
+      86,
+      88
+     ]
+    },
+    {
+     "text": "Review order (2)",
+     "score": 0.84,
+     "y_pct": [
+      91,
+      94
+     ]
+    },
+    {
+     "text": "tabel",
+     "score": 0.8,
+     "y_pct": [
+      94,
+      96
+     ]
+    },
+    {
+     "text": "Circle CEcarprnent",
+     "score": 0.843,
+     "y_pct": [
+      97,
+      99
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "STARBUCKS'REWARDS",
+     "score": 0.886,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.844,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pay with cash,",
+     "score": 0.877,
+     "y_pct": [
+      20,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.879,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.863,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pay with cash,",
+     "score": 0.864,
+     "y_pct": [
+      20,
+      27
+     ]
+    },
+    {
+     "text": "card or the app",
+     "score": 0.877,
+     "y_pct": [
+      26,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.879,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.863,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Pay with cash,",
+     "score": 0.864,
+     "y_pct": [
+      20,
+      27
+     ]
+    },
+    {
+     "text": "card or the app",
+     "score": 0.877,
+     "y_pct": [
+      26,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.865,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.866,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Whateveryouuse,",
+     "score": 0.83,
+     "y_pct": [
+      23,
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "STARBUCKS REWARDS",
+     "score": 0.865,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.866,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Whateveryouuse,",
+     "score": 0.845,
+     "y_pct": [
+      20,
+      27
+     ]
+    },
+    {
+     "text": "earnRewards",
+     "score": 0.899,
+     "y_pct": [
+      26,
+      33
+     ]
+    },
+    {
+     "text": "MustbeaStarbucksRewardsmembertoeanbenefits Atparticipatingstores:",
+     "score": 0.909,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "RestiictioeisapptySeeStarbucks.com/rewards/tetnsforprogramdetails",
+     "score": 0.797,
+     "y_pct": [
+      36,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "STARBUCKSREWARDS",
+     "score": 0.899,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "[HAPPYMUSIC]",
+     "score": 0.873,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "Whateveryouuse,",
+     "score": 0.849,
+     "y_pct": [
+      20,
+      27
+     ]
+    },
+    {
+     "text": "earnRewards",
+     "score": 0.898,
+     "y_pct": [
+      26,
+      33
+     ]
+    },
+    {
+     "text": "MustbeaStarbucksRewardsmembertoeanbenefits Atparticipatingstores",
+     "score": 0.916,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "RestictioeisapptySoeStarbucks.com/rewards/etnsforprogramdetails",
+     "score": 0.83,
+     "y_pct": [
+      36,
+      37
+     ]
+    }
+   ]
+  }
+ ]
+}

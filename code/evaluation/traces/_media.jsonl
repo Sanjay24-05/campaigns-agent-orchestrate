@@ -21,3 +21,12 @@
 {"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/lovable/tools-that-fit-15s-2671352843267916.mp4", "frames": 20, "lines": 139, "latency_ms": 91953, "ts": "2026-12-13T09:22:34Z"}
 {"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/hersheys/creme-bars-6s-1071196952278470.mp4", "frames": 9, "lines": 10, "latency_ms": 42032, "ts": "2026-12-13T09:23:08Z"}
 {"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/hersheys/creme-bars-15s-1419606686685883.mp4", "frames": 17, "lines": 7, "latency_ms": 154870, "ts": "2026-12-13T09:25:42Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/lovable/tools-that-fit-35s-1553684446562893.mp4", "frames": 36, "lines": 96, "latency_ms": 463454, "ts": "2026-12-13T09:30:17Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4", "frames": 16, "lines": 11, "latency_ms": 170391, "ts": "2026-12-13T09:33:08Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/github/one-patch-every-repo-1029248403561261.mp4", "frames": 16, "lines": 124, "latency_ms": 501141, "ts": "2026-12-13T09:34:04Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/samsung/fold8-quick-share-2640137879781161.mp4", "frames": 21, "lines": 9, "latency_ms": 187681, "ts": "2026-12-13T09:36:15Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/starbucks/payment-and-rewards-1154833236943632.mp4", "frames": 11, "lines": 46, "latency_ms": 185958, "ts": "2026-12-13T09:39:21Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/github/automate-release-notes-1123269653856922.mp4", "frames": 19, "lines": 40, "latency_ms": 472065, "ts": "2026-12-13T09:41:56Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/starbucks/scheduled-pickup-1094349916323568.mp4", "frames": 16, "lines": 23, "latency_ms": 228019, "ts": "2026-12-13T09:43:09Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/stripe/get-paid-without-code-956203527035969.mp4", "frames": 30, "lines": 39, "latency_ms": 381808, "ts": "2026-12-13T09:49:31Z"}
+{"step": "ocr", "engine": "rapidocr-onnxruntime", "asset": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4", "frames": 51, "lines": 15, "latency_ms": 478478, "ts": "2026-12-13T09:49:54Z"}

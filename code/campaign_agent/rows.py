@@ -144,7 +144,10 @@ def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict], c
         for lid in c.ad_cap_sources:
             add(lid, f"{ev.ad_id} in {ev.scope_id}: ad limit ${num(c.ad_cap) if c.ad_cap is not None else 'n/a'}.")
     for ad, d in sorted((plan.clearance_details or {}).items(), key=lambda kv: id_num(kv[0])):
-        verdict = {True: "satisfies", False: "fails", None: "could not be verified against"}[d.get("satisfies")]
+        sat = d.get("satisfies")
+        if sat is False and not d.get("quote_verified"):
+            sat = None
+        verdict = {True: "satisfies", False: "fails", None: "could not be verified against"}[sat]
         q = f" Visible: \"{d['quote'][:120]}\"." if d.get("quote_verified") and d.get("quote") else ""
         add(ad, f"{ad} creative {verdict} the placement requirement.{q}")
         for src in d.get("requirement_sources") or []:

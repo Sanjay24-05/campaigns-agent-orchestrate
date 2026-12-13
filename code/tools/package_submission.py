@@ -18,7 +18,7 @@ REPO = Path(__file__).resolve().parents[2]
 CODE = REPO / "code"
 STAGE = REPO / "submission-stage"
 EXCLUDE_DIRS = {"__pycache__", ".venv", "venv", "node_modules", ".git", ".idea", ".vscode"}
-EXCLUDE_FILES = re.compile(r"(^\.env$|\.pyc$|\.zip$|\.DS_Store$|~$)")
+EXCLUDE_FILES = re.compile(r"(^\.env$|\.pyc$|\.zip$|\.DS_Store$|~$|\.tmp$)")
 SECRET = re.compile(r"gsk[_][A-Za-z0-9]{10,}|ghp[_][A-Za-z0-9]{10,}|github[_]pat[_][A-Za-z0-9_]{10,}|AIz[a][0-9A-Za-z_\-]{20,}")
 
 

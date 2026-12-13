@@ -8,3 +8,4 @@ submission-stage/
 __pycache__/
 .venv/
 *.pyc
+*.tmp

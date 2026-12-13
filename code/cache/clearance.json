@@ -2,27 +2,27 @@
  "case_86": {
   "ads": {
    "ad_208": false,
-   "ad_209": false
+   "ad_209": true
   },
   "details": {
    "ad_208": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "Salted Caramel Creme wrapper",
-    "why": "The ad copy and media do not mention or display a Salted Caramel Creme wrapper; it only references Hershey’s Creme Bars, violating the requirement for a legible Salted Caramel Creme wrapper in the opening second.",
+    "quote": "A blonde woman riding a crowded subway train takes a Hershey's chocolate bar from her bag and eats it.",
+    "quote_verified": true,
+    "required_display": "legible Salted Caramel Creme wrapper in the opening second",
+    "why": "The media summary describes a generic Hershey's chocolate bar and the visible text in the opening second only shows 'HERSHEY'S', failing to display the specific 'Salted Caramel Creme' wrapper required.",
     "requirement_sources": [
      "case_86"
     ]
    },
    "ad_209": {
-    "satisfies": false,
-    "llm_satisfies": false,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "Salted Caramel Creme wrapper",
-    "why": "The ad copy and media do not mention or display a Salted Caramel Creme wrapper; it only references Hershey’s Creme Bars, violating the requirement for a legible Salted Caramel Creme wrapper in the opening second.",
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Salted Caramel Creme",
+    "quote_verified": true,
+    "required_display": "legible Salted Caramel Creme wrapper in the opening second",
+    "why": "The visible text at 00:00 explicitly shows 'Salted Caramel Creme' on the wrapper, meeting the requirement for a legible display in the opening second.",
     "requirement_sources": [
      "case_86"
     ]
@@ -30,13 +30,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 1581,
-   "tokens_out": 795,
-   "latency_ms": 1927,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1284,
+   "tokens_out": 220,
+   "latency_ms": 919,
    "cache_hit": false,
-   "prompt_hash": "145db83d64a15181c0dbcbca68b0979d1f75cfdf7ed0022cb73b61f929c1cdd8",
-   "batch_size": 3
+   "prompt_hash": "ddf2d801ada258b013cf9db83899fe7d074b494b6b8057211b5d90d917ffd419",
+   "batch_size": 1
   }
  },
  "case_93": {
@@ -247,28 +247,28 @@
  },
  "case_71": {
   "ads": {
-   "ad_200": null,
-   "ad_201": null
+   "ad_200": false,
+   "ad_201": false
   },
   "details": {
    "ad_200": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "side-on view showing the blue open-ear clip while the wearer is moving",
-    "why": "The copy and CTA do not specify a side‑on view or the blue clip, and the media description provides no visual evidence, so we cannot determine compliance.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "purple open-ear earbuds",
+    "quote_verified": true,
+    "required_display": "side-on view that makes the position of the blue open-ear clip visible while the wearer is moving",
+    "why": "The media summary describes the earbuds as purple, not the required blue, and does not mention a side‑on view of the clip during movement, so the ad fails the fit placement requirement.",
     "requirement_sources": [
      "case_71"
     ]
    },
    "ad_201": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "side-on view showing the blue open-ear clip while the wearer is moving",
-    "why": "Same as ad_200 – no evidence in copy, CTA, or media description to confirm the required side‑on view of the blue clip.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "purple open-ear earbuds",
+    "quote_verified": true,
+    "required_display": "side-on view that makes the position of the blue open-ear clip visible while the wearer is moving",
+    "why": "The same media description applies to this ad, showing purple earbuds with no indication of a side‑on view of a blue clip, thus the requirement is not met.",
     "requirement_sources": [
      "case_71"
     ]
@@ -277,12 +277,12 @@
   "_meta": {
    "provider": "groq",
    "model": "openai/gpt-oss-120b",
-   "tokens_in": 1554,
-   "tokens_out": 1032,
-   "latency_ms": 3166,
+   "tokens_in": 2427,
+   "tokens_out": 307,
+   "latency_ms": 1990,
    "cache_hit": false,
-   "prompt_hash": "c696c4b51eaaa7bee85fdbc27de6a54c599f31d6e08d8437cac36be44f9822d9",
-   "batch_size": 3
+   "prompt_hash": "ab35f2f8dc473cac914a6060477cae430301a360c908afaa9bf7c6f45af5ef5e",
+   "batch_size": 1
   }
  },
  "case_75": {
@@ -528,17 +528,17 @@
  },
  "case_171": {
   "ads": {
-   "ad_67": true,
+   "ad_67": false,
    "ad_68": true
   },
   "details": {
    "ad_67": {
-    "satisfies": true,
-    "llm_satisfies": true,
-    "quote": "Look for the featured Red Bull multipack at a participating retailer.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The ad uses a video and the copy references the weekend retailer availability multipack, satisfying the requirement.",
+    "required_display": "weekend retailer availability multipack video",
+    "why": "The ad copy references 'holidays' and 'participating retailer' but does not mention 'weekend' or 'availability' as required by the specific creative brief.",
     "requirement_sources": [
      "case_171"
     ]
@@ -546,10 +546,10 @@
    "ad_68": {
     "satisfies": true,
     "llm_satisfies": true,
-    "quote": "Check whether the featured Red Bull multipack is available from your retailer.",
+    "quote": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The ad uses a video and the copy references the weekend retailer availability multipack, satisfying the requirement.",
+    "required_display": "weekend retailer availability multipack video",
+    "why": "The ad copy explicitly mentions 'weekend', 'multipack', and checking 'available' (availability) from a 'retailer', matching the requirement.",
     "requirement_sources": [
      "case_171"
     ]
@@ -557,13 +557,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 1726,
-   "tokens_out": 989,
-   "latency_ms": 2615,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 946,
+   "tokens_out": 211,
+   "latency_ms": 965,
    "cache_hit": false,
-   "prompt_hash": "e5d75cb93c71b3232a4821f09c1185204d1832369dfa27e7b7ce2dba6f5a0311",
-   "batch_size": 3
+   "prompt_hash": "6719fc04da448300c8ab37a929e1b8402f0433467b8b6962cc4071cced7af9e7",
+   "batch_size": 1
   }
  },
  "case_188": {
@@ -732,42 +732,42 @@
  },
  "case_192": {
   "ads": {
-   "ad_200": null,
-   "ad_201": null
+   "ad_200": false,
+   "ad_201": false
   },
   "details": {
    "ad_200": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "quote_verified": true,
     "required_display": "forward-facing outdoor running footage with the training caption",
-    "why": "The provided copy and CTA mention JBL Soundgear Clips during a workout, but there is no information about forward‑facing outdoor running footage or a training caption, and the media file is not described, so we cannot determine compliance.",
+    "why": "The ad does not show forward-facing outdoor running footage with the training caption as required.",
     "requirement_sources": [
      "case_192"
     ]
    },
    "ad_201": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+    "quote_verified": true,
     "required_display": "forward-facing outdoor running footage with the training caption",
-    "why": "Same as ad_200; no evidence of the required footage or caption is available.",
+    "why": "The ad does not show forward-facing outdoor running footage with the training caption as required.",
     "requirement_sources": [
      "case_192"
     ]
    }
   },
   "_meta": {
-   "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 945,
-   "tokens_out": 749,
-   "latency_ms": 4643,
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 2557,
+   "tokens_out": 198,
+   "latency_ms": 57370,
    "cache_hit": false,
-   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
-   "batch_size": 3
+   "prompt_hash": "5db92a2f10c6dfd153436f89a34bbc335d6b0f2f60c9a89e8a3bd6afc5bc3e7f",
+   "batch_size": 1
   }
  },
  "case_216": {
@@ -778,22 +778,22 @@
   "details": {
    "ad_194": {
     "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
+    "llm_satisfies": true,
+    "quote": "SAMSUNG presents",
     "quote_verified": false,
-    "required_display": "“Samsung presents” introduction must be visible in the served window",
-    "why": "The copy and CTA do not contain the required “Samsung presents” intro, and the media content is not described, so compliance cannot be verified.",
+    "required_display": "The “Samsung presents” introduction must be visible in the served window.",
+    "why": null,
     "requirement_sources": [
      "ad-limit_784"
     ]
    },
    "ad_195": {
     "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
+    "llm_satisfies": true,
+    "quote": "SAMSUNG presents",
     "quote_verified": false,
-    "required_display": "“Samsung presents” introduction must be visible in the served window",
-    "why": "Same as ad_194; no visible evidence of the required intro is provided.",
+    "required_display": "The “Samsung presents” introduction must be visible in the served window.",
+    "why": null,
     "requirement_sources": [
      "ad-limit_783"
     ]
@@ -801,28 +801,28 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 945,
-   "tokens_out": 749,
-   "latency_ms": 4643,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1014,
+   "tokens_out": 113,
+   "latency_ms": 575,
    "cache_hit": false,
-   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
-   "batch_size": 3
+   "prompt_hash": "0931677ccbff24a96415115039d35581783dc87f92cf29283524f4b28eceb7ad",
+   "batch_size": 1
   }
  },
  "case_236": {
   "ads": {
-   "ad_12": null,
+   "ad_12": false,
    "ad_13": null
   },
   "details": {
    "ad_12": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Order in the Starbucks app and choose a pickup time at a participating store.",
     "quote_verified": true,
-    "required_display": "app order‑ahead message and a working pickup‑time choice shown in the video",
-    "why": "The copy includes the required order‑ahead message, but the media is empty, so we cannot confirm that a working pickup‑time choice is displayed in the video.",
+    "required_display": "app order-ahead message and working pickup-time choice in the video",
+    "why": "The ad copy mentions the order-ahead message, but the media field is empty, so it does not show a working pickup-time choice in the video itself as required.",
     "requirement_sources": [
      "case_236",
      "ad-limit_629"
@@ -830,11 +830,11 @@
    },
    "ad_13": {
     "satisfies": null,
-    "llm_satisfies": null,
-    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
-    "quote_verified": true,
-    "required_display": "app order‑ahead message and a working pickup‑time choice shown in the video",
-    "why": "The copy contains the required message, but the media file is not described, so we cannot verify that the video shows a working pickup‑time choice.",
+    "llm_satisfies": true,
+    "quote": "Pickuptime 3-6mins orschedule ASAPin3-6mins 11:10-11:15 11:15-11:20",
+    "quote_verified": false,
+    "required_display": "app order-ahead message and working pickup-time choice in the video",
+    "why": "The video's visible text shows the 'Order ahead in the app' message and a working pickup-time choice interface with specific time slots (11:10-11:15, 11:15-11:20).",
     "requirement_sources": [
      "case_236",
      "ad-limit_626"
@@ -843,13 +843,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 945,
-   "tokens_out": 749,
-   "latency_ms": 4643,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1130,
+   "tokens_out": 254,
+   "latency_ms": 1402,
    "cache_hit": false,
-   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
-   "batch_size": 3
+   "prompt_hash": "f21bdd268506484ba6dd3e52369f219edbbe73c0cbaa263703751c521fe7e94f",
+   "batch_size": 1
   }
  },
  "case_246": {
@@ -900,22 +900,22 @@
   "details": {
    "ad_192": {
     "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
+    "llm_satisfies": true,
+    "quote": "Pick the time that works for you",
     "quote_verified": false,
     "required_display": "visible working pickup-time selector",
-    "why": "The provided ad copy, CTA, and media summary do not mention or show a pickup-time selector, so it cannot be determined whether the requirement is met.",
+    "why": null,
     "requirement_sources": [
      "case_249"
     ]
    },
    "ad_193": {
     "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
+    "llm_satisfies": true,
+    "quote": "Pick the time that works for you",
     "quote_verified": false,
     "required_display": "visible working pickup-time selector",
-    "why": "The provided ad copy, CTA, and media summary do not mention or show a pickup-time selector, so it cannot be determined whether the requirement is met.",
+    "why": null,
     "requirement_sources": [
      "case_249"
     ]
@@ -923,13 +923,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1408,
-   "tokens_out": 874,
-   "latency_ms": 2460,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1806,
+   "tokens_out": 113,
+   "latency_ms": 704,
    "cache_hit": false,
-   "prompt_hash": "e4c02c96917df20188d34a9cbfda19a193322691d9204f4e9cd181bc5b656025",
-   "batch_size": 3
+   "prompt_hash": "2bde88827455d7dc6a8348d910a20f7ccd45601fb64296b038d16ae4e6048745",
+   "batch_size": 1
   }
  },
  "case_257": {
@@ -1535,8 +1535,8 @@
     "llm_satisfies": true,
     "quote": "A blonde woman riding a crowded subway train takes a Hershey's chocolate bar from her bag and eats it.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The media summary confirms a train rider visibly holding a Hershey’s bar, meeting the requirement that the bar be introduced with the rider holding it. The ad does not rely on an isolated pack shot.",
+    "required_display": "Train rider visibly holding the bar",
+    "why": null,
     "requirement_sources": [
      "case_397"
     ]
@@ -1544,10 +1544,10 @@
    "ad_209": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": null,
-    "why": "The media summary for ad_209 is missing; without evidence that the bar is shown with a train rider holding it, the requirement cannot be verified. The absence of the necessary visual element leads to a failure to satisfy the requirement.",
+    "quote": "Close-up shots of a manicured hand holding Hershey's Salted Caramel Creme and Affogato bars cut to women dancing inside a subway car.",
+    "quote_verified": true,
+    "required_display": "Train rider visibly holding the bar",
+    "why": null,
     "requirement_sources": [
      "case_397"
     ]
@@ -1555,13 +1555,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 1181,
-   "tokens_out": 588,
-   "latency_ms": 3048,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1297,
+   "tokens_out": 146,
+   "latency_ms": 790,
    "cache_hit": false,
-   "prompt_hash": "034dbbdb0d3c0f59da0e1c447a1c426e96b4d821f38cd0e8ed4fa0c39bf4aa57",
-   "batch_size": 3
+   "prompt_hash": "58684cd180614abacd30882dbaabc8b36a2ac3458ff1758cdb16900f5ac868a3",
+   "batch_size": 1
   }
  },
  "case_515": {
@@ -1653,10 +1653,10 @@
    "ad_12": {
     "satisfies": true,
     "llm_satisfies": true,
-    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "quote": "choose a pickup time at a participating store.",
     "quote_verified": true,
-    "required_display": "Copy must include the pickup‑time promise and CTA \"Install Now\" with no media attached.",
-    "why": "The ad contains the required pickup‑time promise in the copy, uses the required CTA, and has no attached image or video.",
+    "required_display": "Pickup-time promise in copy with Install Now CTA; no attached image or video.",
+    "why": "The ad copy explicitly states the pickup-time promise ('choose a pickup time at a participating store') and the CTA is 'Install Now'. The media field is empty, satisfying the 'no attached image or video' requirement.",
     "requirement_sources": [
      "case_570",
      "ad-limit_632"
@@ -1665,10 +1665,10 @@
    "ad_13": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": "media\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\"",
-    "quote_verified": false,
-    "required_display": "Copy must include the pickup‑time promise and CTA \"Install Now\" with no media attached.",
-    "why": "Although the copy meets the text requirement, the ad includes an attached video, violating the caption‑only placement rule.",
+    "quote": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "quote_verified": true,
+    "required_display": "Pickup-time promise in copy with Install Now CTA; no attached image or video.",
+    "why": "The requirement explicitly states to 'send no attached image or video'. This ad includes a video file ('media/starbucks/scheduled-pickup-1094349916323568.mp4'), which violates the placement constraint.",
     "requirement_sources": [
      "case_570",
      "ad-limit_635"
@@ -1677,13 +1677,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1733,
-   "tokens_out": 832,
-   "latency_ms": 4183,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1074,
+   "tokens_out": 260,
+   "latency_ms": 2110,
    "cache_hit": false,
-   "prompt_hash": "d7d4765228b05f025793bdce10b0df992a11912fa2342965299c22ba97166cae",
-   "batch_size": 3
+   "prompt_hash": "114b75e3a423c7f8395d196a7aa5375ccdea8c7dd72c209bc6111a51564c4729",
+   "batch_size": 1
   }
  },
  "case_572": {
@@ -1769,7 +1769,7 @@
  "case_581": {
   "ads": {
    "ad_67": true,
-   "ad_68": true
+   "ad_68": false
   },
   "details": {
    "ad_67": {
@@ -1777,19 +1777,19 @@
     "llm_satisfies": true,
     "quote": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The copy references the festive multipack video and holiday get-together, satisfying the placement approval requirement.",
+    "required_display": "festive get-together multipack video",
+    "why": null,
     "requirement_sources": [
      "case_581"
     ]
    },
    "ad_68": {
-    "satisfies": true,
-    "llm_satisfies": true,
+    "satisfies": false,
+    "llm_satisfies": false,
     "quote": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The copy references the festive multipack video and weekend drinks, satisfying the placement approval requirement.",
+    "required_display": "festive get-together multipack video",
+    "why": null,
     "requirement_sources": [
      "case_581"
     ]
@@ -1797,13 +1797,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 1309,
-   "tokens_out": 437,
-   "latency_ms": 5526,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 954,
+   "tokens_out": 136,
+   "latency_ms": 734,
    "cache_hit": false,
-   "prompt_hash": "a05072634595f7b12eb1d800ed5038fd30d3d0763bc01136f02e411ba514a09d",
-   "batch_size": 3
+   "prompt_hash": "b486ea6c0b5fb2193ccdaabad86e20107361fd1a0e9ef839a1b2e1b0994bf71e",
+   "batch_size": 1
   }
  },
  "case_588": {

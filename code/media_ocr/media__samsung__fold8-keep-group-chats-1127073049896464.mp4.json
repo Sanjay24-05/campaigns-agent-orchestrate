@@ -1,0 +1,324 @@
+{
+ "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+ "ad_ids": [
+  "ad_41",
+  "ad_43",
+  "ad_156"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "SMSUNG",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    44,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "presents",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    53,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SAMSUNG",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    44,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "switchers",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    43,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "12:4S",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    80,
+    83
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ysticsandfeuuesm",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    91,
+    92
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Hgholbonalonanlodtd",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    92,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Theall-new",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    11,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GalaxyZ Fold8Uitra|Fold8",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    17,
+    22
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "withRCSMessaging",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    24,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GalaxyZFold8Uitra|Fold8",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    17,
+    22
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "SMSUNG",
+     "score": 0.819,
+     "y_pct": [
+      44,
+      50
+     ]
+    },
+    {
+     "text": "presents",
+     "score": 0.862,
+     "y_pct": [
+      53,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "SAMSUNG",
+     "score": 0.766,
+     "y_pct": [
+      44,
+      50
+     ]
+    },
+    {
+     "text": "presents",
+     "score": 0.856,
+     "y_pct": [
+      53,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "switchers",
+     "score": 0.834,
+     "y_pct": [
+      43,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3462,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "12:4S",
+     "score": 0.758,
+     "y_pct": [
+      80,
+      83
+     ]
+    },
+    {
+     "text": "ysticsandfeuuesm",
+     "score": 0.619,
+     "y_pct": [
+      91,
+      92
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": []
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "Hgholbonalonanlodtd",
+     "score": 0.621,
+     "y_pct": [
+      92,
+      93
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": []
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": []
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Theall-new",
+     "score": 0.886,
+     "y_pct": [
+      11,
+      16
+     ]
+    },
+    {
+     "text": "GalaxyZ Fold8Uitra|Fold8",
+     "score": 0.87,
+     "y_pct": [
+      17,
+      22
+     ]
+    },
+    {
+     "text": "withRCSMessaging",
+     "score": 0.799,
+     "y_pct": [
+      24,
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Theall-new",
+     "score": 0.884,
+     "y_pct": [
+      11,
+      16
+     ]
+    },
+    {
+     "text": "GalaxyZFold8Uitra|Fold8",
+     "score": 0.89,
+     "y_pct": [
+      17,
+      22
+     ]
+    },
+    {
+     "text": "withRCSMessaging",
+     "score": 0.81,
+     "y_pct": [
+      24,
+      29
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3006 @@
+{
+ "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+ "ad_ids": [
+  "ad_141",
+  "ad_140"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "GITHUBCOPILOTAPP",
+   "at": "00:00",
+   "last_at": "00:12",
+   "y_pct": [
+    21,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "TfluplaoeiaticCitublogewlhwaulngoctiocatinessiosemgtystatas",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GITHUBCOPILOT APP",
+   "at": "00:01",
+   "last_at": "00:14",
+   "y_pct": [
+    11,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A single change, scaled",
+   "at": "00:01",
+   "last_at": "00:14",
+   "y_pct": [
+    16,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "across the stack.",
+   "at": "00:01",
+   "last_at": "00:14",
+   "y_pct": [
+    21,
+    25
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Askanything.pasteaURL.tyoe/forcommands,forissues",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    42,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Interactive",
+   "at": "00:01",
+   "last_at": "00:07",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GPT-6.6Sol",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Medaum:400k",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cz Selecurepositories",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "New.wocktreo",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "&Unsaadho",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Upnext",
+   "at": "00:01",
+   "last_at": "00:07",
+   "y_pct": [
+    62,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Recentlyupdatedpulaquests andissuesacross yourconnectedrep",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f Repiacestatic GitHublogo withwaving octocat In session",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    69,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "githobrotthub-aan-RodBotas1haurago41-8",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "faHardeninvertocathomeUlcouplingcontract#5776",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    76,
+    78
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "skig",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    76,
+    78
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-appRodBotas-1oayago811-124",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Askanything,pasteaURL,type/forcommands,#f",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GPT-5.6Sol",
+   "at": "00:02",
+   "last_at": "00:06",
+   "y_pct": [
+    43,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Medium:400k",
+   "at": "00:02",
+   "last_at": "00:03",
+   "y_pct": [
+    43,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "LSelectrepsitories",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Newworktree",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "main",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chat",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lgithub/release-dashboard",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    60,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/release-api",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "s across your co",
+   "at": "00:02",
+   "last_at": "00:03",
+   "y_pct": [
+    64,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f ReplacestaticGitHub logowithwaving octocat",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    69,
+    72
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas.1hourago+41-8",
+   "at": "00:02",
+   "last_at": "00:03",
+   "y_pct": [
+    73,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "fa HardeninvertocathomeUl couplingcontract#",
+   "at": "00:02",
+   "last_at": "00:03",
+   "y_pct": [
+    79,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas.1dayago+811-124",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    82,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lreleaserdashboard",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lgithub/releasdashboard",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    60,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/release-",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f ReplacestaticGitHublogowithwavingoctocat",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    69,
+    72
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas.1dayago +811-124",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    82,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Interactive",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Medium.400k",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "2repositories",
+   "at": "00:04",
+   "last_at": "00:07",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/release-dashboard",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    60,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Vgithub/release-api",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "s across your cor",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    64,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f Replace staticGithb logowithwaving octocat",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    69,
+    72
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas-1hourago+41-8",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    73,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f HardeninvertocathomeUlcouplingcontract#",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    79,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas-1dayago+811-124",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    82,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Addsavedviewstol",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Interactihe",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GPT-5.6 Sol",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Medium-400k",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "C2repositories",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Startsanforchestratesessionontheseliecteod repositories.",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Add project",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Recently updatod pull requests and issues across your connected ropos.",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    62,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Viewall",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    62,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f Replacestatic GitHub logo with wavingoctocat in session emptystate#4705",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas-1boutago+a1-8",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "faHarden imertocathomeUl couplingcontract#5776skip-changelog",
+   "at": "00:05",
+   "last_at": "00:07",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-Rodbotas:1dayago+811-124",
+   "at": "00:05",
+   "last_at": "00:06",
+   "y_pct": [
+    74,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Add saved views to therelease dashboard.Letusers save,renarne,and delete views.",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Makefrontert",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    46,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Startsanforchestratesessionontieseliected repositories.",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+.Add project",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-RodBotas-1bourtago+a1-8",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Add savedviews to the release dashboard.Let users sove,renano,anddolete views.",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Makefrontendandbsckendchanges, addtests,and land the updaiesin both repos.",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    46,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GPT-5.6SolMedium-400k",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    49,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Startsanforchestratesessionontieseliectedrepositories.",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Recentlyupdatod pull requests andissuesacrossyour connectedropos.",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    62,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "f Replacestatic GitHublogowithwavingoctocatinsessionemptystate#4705",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "github/github-app-Rodbotas1dayago+811-124",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    74,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Saveddashboard Views",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    45,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Home",
+   "at": "00:12",
+   "last_at": "00:13",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "My work",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ITcocedissoete Jestireaceossboth sepositotiesansstartareparaseimpieer",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    51,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "aSearch",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    57,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Createdsessions fos Reieate Dathboaid and Release APi. Both impementaticns",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    58,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sessions",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    60,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pmed",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    62,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thedashboardand APi changs ate cocmpiete on nepatatebranches and resdy",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    64,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Bepasitory",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    67,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SovesviensAPY",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    69,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Stvedieas recompleteacross bothrgootitoris.ReieaseAPiaddsthe ntae",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    74,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "to release-api",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    75,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ReieateDathboandaddsthetoasaved-virwenpmence.Bothchangesinclude",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    76,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Rod Botas",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    83,
+    85
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Srvedviews Ul",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    45,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "My wodk",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Automstioes",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pabuildta ros ren bolld L5.epx tix -test . 47 lines",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "P Custowize",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    55,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Seeef t+o-pagot diff rc src/vebz83 lnes",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    56,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QSearch",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Setsions",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    60,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Saved views U",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    67,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Added the savid-view selectorf ahdactiotsto saive,",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    67,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "opon, reeame,and deletevews:lncluded loadinguernor,",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    68,
+    69
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Saved Vieas ARy",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    69,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "and ernptystates,plus testsforthens experience.",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    70,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DChats",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cnrelease-dashboard",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    73,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Changs +225-17",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Backipround :",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "117",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    84,
+    85
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RodBotas",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    84,
+    85
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SnvedviewsAR",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    45,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Hone",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "15",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    50,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ckaCasktionacionNae rhodpage-7fines",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    52,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Automstions",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    53,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Custowize",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    55,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Rinsewfieat thee dff",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    56,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QSeareh",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chectoostatks-1l",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    58,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Added aupheeticad Apto creste,list,tenanon,a",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    62,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "debebesrredvierws,inckadedvalidation,autharizaton",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    64,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "storape,and endpoint tests.",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    65,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Saved vieasUl",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    67,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SavedviewsAP",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    69,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CD release-dashboand",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    73,
+    75
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chiangns +88-21",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Background 1",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.901,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "TfluplaoeiaticCitublogewlhwaulngoctiocatinessiosemgtystatas",
+     "score": 0.622,
+     "y_pct": [
+      68,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOT APP",
+     "score": 0.901,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.893,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.864,
+     "y_pct": [
+      21,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1170,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.914,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.92,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.866,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Askanything.pasteaURL.tyoe/forcommands,forissues",
+     "score": 0.866,
+     "y_pct": [
+      42,
+      44
+     ]
+    },
+    {
+     "text": "Interactive",
+     "score": 0.869,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "GPT-6.6Sol",
+     "score": 0.775,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Medaum:400k",
+     "score": 0.8,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "Cz Selecurepositories",
+     "score": 0.782,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "New.wocktreo",
+     "score": 0.762,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "&Unsaadho",
+     "score": 0.665,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Upnext",
+     "score": 0.848,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "Recentlyupdatedpulaquests andissuesacross yourconnectedrep",
+     "score": 0.864,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "f Repiacestatic GitHublogo withwaving octocat In session",
+     "score": 0.888,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "githobrotthub-aan-RodBotas1haurago41-8",
+     "score": 0.761,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "faHardeninvertocathomeUlcouplingcontract#5776",
+     "score": 0.882,
+     "y_pct": [
+      76,
+      78
+     ]
+    },
+    {
+     "text": "skig",
+     "score": 0.742,
+     "y_pct": [
+      76,
+      78
+     ]
+    },
+    {
+     "text": "github/github-appRodBotas-1oayago811-124",
+     "score": 0.8,
+     "y_pct": [
+      78,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.911,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.914,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.908,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Askanything,pasteaURL,type/forcommands,#f",
+     "score": 0.908,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "GPT-5.6Sol",
+     "score": 0.821,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "interactive",
+     "score": 0.835,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Medium:400k",
+     "score": 0.785,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "LSelectrepsitories",
+     "score": 0.873,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Newworktree",
+     "score": 0.855,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "main",
+     "score": 0.627,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Chat",
+     "score": 0.769,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Lgithub/release-dashboard",
+     "score": 0.914,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "github/release-api",
+     "score": 0.892,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "s across your co",
+     "score": 0.837,
+     "y_pct": [
+      64,
+      65
+     ]
+    },
+    {
+     "text": "f ReplacestaticGitHub logowithwaving octocat",
+     "score": 0.914,
+     "y_pct": [
+      69,
+      72
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas.1hourago+41-8",
+     "score": 0.889,
+     "y_pct": [
+      73,
+      74
+     ]
+    },
+    {
+     "text": "fa HardeninvertocathomeUl couplingcontract#",
+     "score": 0.889,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas.1dayago+811-124",
+     "score": 0.88,
+     "y_pct": [
+      82,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.911,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.914,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.908,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Askanything,pasteaURL,type/forcommands,#f",
+     "score": 0.896,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "interactive",
+     "score": 0.819,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "GPT-5.6Sol",
+     "score": 0.832,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Medium:400k",
+     "score": 0.785,
+     "y_pct": [
+      43,
+      44
+     ]
+    },
+    {
+     "text": "Lreleaserdashboard",
+     "score": 0.832,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Newworktree",
+     "score": 0.873,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "main",
+     "score": 0.781,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Chat",
+     "score": 0.795,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Lgithub/releasdashboard",
+     "score": 0.866,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "github/release-",
+     "score": 0.88,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "s across your co",
+     "score": 0.836,
+     "y_pct": [
+      64,
+      65
+     ]
+    },
+    {
+     "text": "f ReplacestaticGitHublogowithwavingoctocat",
+     "score": 0.933,
+     "y_pct": [
+      69,
+      72
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas.1hourago+41-8",
+     "score": 0.875,
+     "y_pct": [
+      73,
+      74
+     ]
+    },
+    {
+     "text": "fa HardeninvertocathomeUl couplingcontract#",
+     "score": 0.894,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas.1dayago +811-124",
+     "score": 0.871,
+     "y_pct": [
+      82,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.91,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.916,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.878,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Askanything,pasteaURL,type/forcommands,#f",
+     "score": 0.899,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "+Interactive",
+     "score": 0.875,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "GPT-5.6Sol",
+     "score": 0.83,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "Medium.400k",
+     "score": 0.829,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "2repositories",
+     "score": 0.878,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "main",
+     "score": 0.663,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Newworktree",
+     "score": 0.889,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Chat",
+     "score": 0.787,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "github/release-dashboard",
+     "score": 0.899,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Vgithub/release-api",
+     "score": 0.868,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "s across your cor",
+     "score": 0.838,
+     "y_pct": [
+      64,
+      65
+     ]
+    },
+    {
+     "text": "f Replace staticGithb logowithwaving octocat",
+     "score": 0.901,
+     "y_pct": [
+      69,
+      72
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas-1hourago+41-8",
+     "score": 0.918,
+     "y_pct": [
+      73,
+      74
+     ]
+    },
+    {
+     "text": "f HardeninvertocathomeUlcouplingcontract#",
+     "score": 0.898,
+     "y_pct": [
+      79,
+      81
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas-1dayago+811-124",
+     "score": 0.909,
+     "y_pct": [
+      82,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.922,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.885,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.89,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Addsavedviewstol",
+     "score": 0.841,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Interactihe",
+     "score": 0.712,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "GPT-5.6 Sol",
+     "score": 0.806,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "Medium-400k",
+     "score": 0.77,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "C2repositories",
+     "score": 0.845,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Startsanforchestratesessionontheseliecteod repositories.",
+     "score": 0.809,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "+Add project",
+     "score": 0.803,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Upnext",
+     "score": 0.792,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Recently updatod pull requests and issues across your connected ropos.",
+     "score": 0.891,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Viewall",
+     "score": 0.798,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "f Replacestatic GitHub logo with wavingoctocat in session emptystate#4705",
+     "score": 0.879,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas-1boutago+a1-8",
+     "score": 0.838,
+     "y_pct": [
+      68,
+      70
+     ]
+    },
+    {
+     "text": "faHarden imertocathomeUl couplingcontract#5776skip-changelog",
+     "score": 0.897,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "github/github-app-Rodbotas:1dayago+811-124",
+     "score": 0.891,
+     "y_pct": [
+      74,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.917,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.886,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.89,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Add saved views to therelease dashboard.Letusers save,renarne,and delete views.",
+     "score": 0.842,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Makefrontert",
+     "score": 0.812,
+     "y_pct": [
+      46,
+      47
+     ]
+    },
+    {
+     "text": "Interactive",
+     "score": 0.713,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "GPT-5.6Sol",
+     "score": 0.781,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "Medium-400k",
+     "score": 0.822,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "C2repositories",
+     "score": 0.845,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Startsanforchestratesessionontieseliected repositories.",
+     "score": 0.818,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "+.Add project",
+     "score": 0.816,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Upnext",
+     "score": 0.792,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Recently updatod pull requests and issues across your connected ropos.",
+     "score": 0.894,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Viewall",
+     "score": 0.799,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "f Replacestatic GitHub logo with wavingoctocat in session emptystate#4705",
+     "score": 0.885,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas-1bourtago+a1-8",
+     "score": 0.819,
+     "y_pct": [
+      68,
+      70
+     ]
+    },
+    {
+     "text": "faHarden imertocathomeUl couplingcontract#5776skip-changelog",
+     "score": 0.901,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "github/github-app-Rodbotas:1dayago+811-124",
+     "score": 0.867,
+     "y_pct": [
+      74,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.915,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.915,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.885,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Add savedviews to the release dashboard.Let users sove,renano,anddolete views.",
+     "score": 0.83,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Makefrontendandbsckendchanges, addtests,and land the updaiesin both repos.",
+     "score": 0.864,
+     "y_pct": [
+      46,
+      47
+     ]
+    },
+    {
+     "text": "Interactive",
+     "score": 0.733,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "GPT-5.6SolMedium-400k",
+     "score": 0.849,
+     "y_pct": [
+      49,
+      50
+     ]
+    },
+    {
+     "text": "2repositories",
+     "score": 0.865,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Startsanforchestratesessionontieseliectedrepositories.",
+     "score": 0.813,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "+.Add project",
+     "score": 0.784,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Upnext",
+     "score": 0.787,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Recentlyupdatod pull requests andissuesacrossyour connectedropos.",
+     "score": 0.897,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Viewall",
+     "score": 0.804,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "f Replacestatic GitHublogowithwavingoctocatinsessionemptystate#4705",
+     "score": 0.917,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "github/github-app-RodBotas-1boutago+a1-8",
+     "score": 0.825,
+     "y_pct": [
+      68,
+      70
+     ]
+    },
+    {
+     "text": "faHarden imertocathomeUl couplingcontract#5776skip-changelog",
+     "score": 0.898,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "github/github-app-Rodbotas1dayago+811-124",
+     "score": 0.893,
+     "y_pct": [
+      74,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.921,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.891,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.914,
+     "y_pct": [
+      21,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.917,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.896,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.911,
+     "y_pct": [
+      21,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.911,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.866,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.892,
+     "y_pct": [
+      21,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.916,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.886,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.894,
+     "y_pct": [
+      21,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOTAPP",
+     "score": 0.908,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.9,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.871,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Saveddashboard Views",
+     "score": 0.873,
+     "y_pct": [
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Home",
+     "score": 0.686,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "My work",
+     "score": 0.77,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "ITcocedissoete Jestireaceossboth sepositotiesansstartareparaseimpieer",
+     "score": 0.713,
+     "y_pct": [
+      51,
+      52
+     ]
+    },
+    {
+     "text": "aSearch",
+     "score": 0.717,
+     "y_pct": [
+      57,
+      58
+     ]
+    },
+    {
+     "text": "Createdsessions fos Reieate Dathboaid and Release APi. Both impementaticns",
+     "score": 0.812,
+     "y_pct": [
+      58,
+      59
+     ]
+    },
+    {
+     "text": "Sessions",
+     "score": 0.685,
+     "y_pct": [
+      60,
+      61
+     ]
+    },
+    {
+     "text": "Pmed",
+     "score": 0.639,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "Thedashboardand APi changs ate cocmpiete on nepatatebranches and resdy",
+     "score": 0.766,
+     "y_pct": [
+      64,
+      65
+     ]
+    },
+    {
+     "text": "Bepasitory",
+     "score": 0.654,
+     "y_pct": [
+      67,
+      68
+     ]
+    },
+    {
+     "text": "SovesviensAPY",
+     "score": 0.603,
+     "y_pct": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "Stvedieas recompleteacross bothrgootitoris.ReieaseAPiaddsthe ntae",
+     "score": 0.741,
+     "y_pct": [
+      74,
+      75
+     ]
+    },
+    {
+     "text": "to release-api",
+     "score": 0.733,
+     "y_pct": [
+      75,
+      76
+     ]
+    },
+    {
+     "text": "ReieateDathboandaddsthetoasaved-virwenpmence.Bothchangesinclude",
+     "score": 0.785,
+     "y_pct": [
+      76,
+      77
+     ]
+    },
+    {
+     "text": "Rod Botas",
+     "score": 0.754,
+     "y_pct": [
+      83,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOT APP",
+     "score": 0.894,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.887,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.892,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "Srvedviews Ul",
+     "score": 0.72,
+     "y_pct": [
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Home",
+     "score": 0.625,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "My wodk",
+     "score": 0.635,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Automstioes",
+     "score": 0.715,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Pabuildta ros ren bolld L5.epx tix -test . 47 lines",
+     "score": 0.691,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "P Custowize",
+     "score": 0.762,
+     "y_pct": [
+      55,
+      56
+     ]
+    },
+    {
+     "text": "Seeef t+o-pagot diff rc src/vebz83 lnes",
+     "score": 0.643,
+     "y_pct": [
+      56,
+      58
+     ]
+    },
+    {
+     "text": "QSearch",
+     "score": 0.677,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Setsions",
+     "score": 0.755,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Saveddashboard views",
+     "score": 0.84,
+     "y_pct": [
+      65,
+      66
+     ]
+    },
+    {
+     "text": "Saved views U",
+     "score": 0.748,
+     "y_pct": [
+      67,
+      68
+     ]
+    },
+    {
+     "text": "Added the savid-view selectorf ahdactiotsto saive,",
+     "score": 0.717,
+     "y_pct": [
+      67,
+      68
+     ]
+    },
+    {
+     "text": "opon, reeame,and deletevews:lncluded loadinguernor,",
+     "score": 0.736,
+     "y_pct": [
+      68,
+      69
+     ]
+    },
+    {
+     "text": "Saved Vieas ARy",
+     "score": 0.642,
+     "y_pct": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "and ernptystates,plus testsforthens experience.",
+     "score": 0.813,
+     "y_pct": [
+      70,
+      71
+     ]
+    },
+    {
+     "text": "DChats",
+     "score": 0.692,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Cnrelease-dashboard",
+     "score": 0.812,
+     "y_pct": [
+      73,
+      75
+     ]
+    },
+    {
+     "text": "Changs +225-17",
+     "score": 0.684,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "Backipround :",
+     "score": 0.771,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "117",
+     "score": 0.608,
+     "y_pct": [
+      84,
+      85
+     ]
+    },
+    {
+     "text": "RodBotas",
+     "score": 0.702,
+     "y_pct": [
+      84,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "GITHUBCOPILOT APP",
+     "score": 0.889,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "A single change, scaled",
+     "score": 0.867,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "across the stack.",
+     "score": 0.893,
+     "y_pct": [
+      21,
+      25
+     ]
+    },
+    {
+     "text": "SnvedviewsAR",
+     "score": 0.728,
+     "y_pct": [
+      45,
+      46
+     ]
+    },
+    {
+     "text": "Hone",
+     "score": 0.669,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "15",
+     "score": 0.68,
+     "y_pct": [
+      50,
+      51
+     ]
+    },
+    {
+     "text": "My wodk",
+     "score": 0.659,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "ckaCasktionacionNae rhodpage-7fines",
+     "score": 0.61,
+     "y_pct": [
+      52,
+      53
+     ]
+    },
+    {
+     "text": "Automstions",
+     "score": 0.726,
+     "y_pct": [
+      53,
+      54
+     ]
+    },
+    {
+     "text": "Custowize",
+     "score": 0.817,
+     "y_pct": [
+      55,
+      56
+     ]
+    },
+    {
+     "text": "Rinsewfieat thee dff",
+     "score": 0.631,
+     "y_pct": [
+      56,
+      57
+     ]
+    },
+    {
+     "text": "QSeareh",
+     "score": 0.611,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Chectoostatks-1l",
+     "score": 0.6,
+     "y_pct": [
+      58,
+      59
+     ]
+    },
+    {
+     "text": "Sessions",
+     "score": 0.724,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "Added aupheeticad Apto creste,list,tenanon,a",
+     "score": 0.703,
+     "y_pct": [
+      62,
+      63
+     ]
+    },
+    {
+     "text": "debebesrredvierws,inckadedvalidation,autharizaton",
+     "score": 0.683,
+     "y_pct": [
+      64,
+      65
+     ]
+    },
+    {
+     "text": "Saveddashboard views",
+     "score": 0.841,
+     "y_pct": [
+      65,
+      66
+     ]
+    },
+    {
+     "text": "storape,and endpoint tests.",
+     "score": 0.897,
+     "y_pct": [
+      65,
+      66
+     ]
+    },
+    {
+     "text": "Saved vieasUl",
+     "score": 0.688,
+     "y_pct": [
+      67,
+      68
+     ]
+    },
+    {
+     "text": "SavedviewsAP",
+     "score": 0.697,
+     "y_pct": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "DChats",
+     "score": 0.632,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "CD release-dashboand",
+     "score": 0.826,
+     "y_pct": [
+      73,
+      75
+     ]
+    },
+    {
+     "text": "Chiangns +88-21",
+     "score": 0.708,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "Background 1",
+     "score": 0.851,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "Rod Botas",
+     "score": 0.755,
+     "y_pct": [
+      84,
+      85
+     ]
+    }
+   ]
+  }
+ ]
+}
