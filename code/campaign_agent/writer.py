@@ -270,3 +270,24 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
+def ungrounded_numbers(text: str, f: dict) -> list[str]:
+    """Numbers in writer text that do not equal any number in its facts (or a simple percent of a fraction)."""
+    import re
+    from decimal import Decimal, InvalidOperation
+
+    def vals(t):
+        out = []
+        for x in re.findall(r"\d[\d,]*(?:\.\d+)?", t):
+            try:
+                out.append((x, Decimal(x.replace(",", ""))))
+            except InvalidOperation:
+                pass
+        return out
+    known = {v.normalize() for _, v in vals(json.dumps(f, ensure_ascii=False))}
+    known |= {(v * 100).normalize() for v in list(known) if v < 1}
+    allocs = [Decimal(str(a.get("allocation_usd", 0))) for a in f.get("allocations") or []]
+    known.add(sum(allocs, Decimal(0)).normalize())
+    return [x for x, v in vals(text or "") if v.normalize() not in known
+            and v.quantize(Decimal("0.01")).normalize() not in {k.quantize(Decimal("0.01")).normalize() for k in known if k < 10**9}]

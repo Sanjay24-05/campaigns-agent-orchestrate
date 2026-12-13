@@ -76,8 +76,12 @@ python -m campaign_agent.labels     # labels/*.json   (review before use)
 python -m campaign_agent.media      # media_desc/*.json
 python -m campaign_agent.parser     # cache/slots.json
 python -m campaign_agent.clearance  # cache/clearance.json
-python -m campaign_agent.writer     # cache/writer.json
+python -m campaign_agent.writer     # cache/writer.json  (--local: Ollama only; --reverse / --shard i/n to split work)
 ```
+
+Writer text is stored with a hash of the facts it was written from. If the plan behind a case changes later, or the
+stored text has the wrong shape, the pipeline uses the templated rationale for that case and records
+`write:stale` / `write:malformed` in its trace instead of publishing text that no longer matches the numbers.
 
 ## How comparison results are used
 
@@ -101,9 +105,15 @@ claims that the structured fields do not support. Verdict per case: PASS / WARN 
 
 ## Models, cost and nondeterminism
 
-- Parse/labels/clearance: Groq `openai/gpt-oss-20b` → `qwen/qwen3.8-27b` → `openai/gpt-oss-120b` (escalation)
-  → GitHub `gpt-4o-mini` → Ollama `qwen2.5:7b`. Writer: `gpt-oss-120b` → `qwen3.8-27b` → `gpt-oss-20b` → … .
-  Media: Gemini `gemini-4-hydrogen` (batched). Judge: Groq.
+- Parse/labels/clearance: Groq `openai/gpt-oss-20b` → `openai/gpt-oss-120b` → `qwen/qwen3.8-27b` (escalation)
+  → GitHub `gpt-4o-mini` → Ollama `qwen2.5:7b`. Writer: `gpt-oss-120b` → `gpt-oss-20b` → `qwen3.8-27b` → … ;
+  in the submitted run most writer text came from local Ollama `qwen2.5:7b` after Groq's daily token caps were
+  reached. Media: Gemini `gemini-4-hydrogen` (batched). Judge: Groq. GitHub Models was unreachable from the build
+  machine and stays in the chains only as a fail-fast member.
+- Creative clearance (rule CLEAR): an ad whose creative verifiably fails a placement requirement (verbatim quote
+  checked in code) is excluded; an unverified ad is excluded only if another ad in the case is verified as meeting
+  it; otherwise unverified ads stay eligible and the case notes it. 18 of 28 videos have no description because the
+  Gemini daily quota ran out, so some verdicts are unverified.
 - All free tier or local: actual cost $0. `evaluation/usage_report.md` lists calls and tokens per model and step.
 - Temperature 0 (and seed 42 where supported), but hosted models are not bit-for-bit deterministic. The committed
   cache makes reruns reproducible: same prompts → same cached responses → same `output.csv`.

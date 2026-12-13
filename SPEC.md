@@ -256,6 +256,8 @@ Cut order: media VLM first, then LLM writer; keep the parser.
 
 ## 13. Changelog
 
+- 2026-12-13 — VERIFY step now checks writer text: every number in an LLM rationale must equal a number in the engine facts it was given (or a total of the allocations); otherwise the templated rationale is used and `write:ungrounded` is traced. Media VLM cut (qwen2.5vl download ETA too late); 18 videos stay undescribed.
+
 - 2026-12-13 — Parse complete: 500/500, 0 fallbacks, 0 family conflicts. Clearance complete (53 cases). Writer split across two local Ollama workers after Groq daily tokens ran low (qwen3.8 JSON-generation failures and rate limits). Writer outputs carry a facts hash and a shape check; stale or malformed text falls back to the templated rationale (logged in the trace). Clearance verdicts and requirement sources are cited in evidence_refs. Evaluator no longer counts "test drive"/"test-mode" as a test request.
 
 - 2026-12-13 — Golden fixtures VERIFIED by participant; fixture checks extended (report IDs used, outcome counts, projected outcomes, exact meets_limit, no fits_deadline without a test date). Samples 37/37, golden 6/6, scratch run 500 rows / 0 verifier failures, evaluator 469 PASS / 31 WARN / 0 FAIL.
