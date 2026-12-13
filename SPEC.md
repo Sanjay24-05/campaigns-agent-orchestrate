@@ -174,6 +174,10 @@ All human-reviewed before the full run.
 - **Segment metrics choose what to TEST; qualifying outcomes decide FUNDING.** CTA clicks per playbacks and the
   window bounds (`video_segment_metrics`) pick the opening or element worth testing; they never move budget, which
   follows only the outcome-based ranking (§3.5).
+- **Only when asked.** As in the samples (7 of 37 carry one), a recommendation is emitted only when the request asks
+  for a creative idea, edit, brief or peer borrowing (`wants_creative`: peer-benchmark and next-dollar families plus
+  question wording; 36/37 agreement with the samples; 152 scored cases). For those cases the writer must return a
+  complete creative; code repairs an existing-ad edit mislabelled as new.
 - **New-creative briefs** give scene, headline/copy and CTA (`Scene: …; Headline: …; CTA: …`) with the inspiring
   detail cited as above.
 - **Peer ads** (`ad_source = peer`, named reference delivery) are benchmarks only when code finds them comparable:
@@ -329,6 +333,8 @@ at 17:00 is stopped; unfinished cases ship with template text (logged per case i
 | 2026-12-13 | R2-Q8 | User installs Ollama via winget; pulls qwen2.5:7b and qwen2.5vl:7b start once `ollama --version` works. |
 
 ## 13. Changelog
+
+- 2026-12-13 — Final-run fixes: creative recommendations only when asked and required from the writer in those 152 cases (147 were missing); one verifier-feedback retry for rationales with ungrounded numbers; CLEAR rule now needs a verified quote for a 'fails' verdict; video re-clearance (20 cases) after OCR; judge has a time budget and reports its coverage.
 
 - 2026-12-13 — §3.10 creative rules enforced in code: writer schema gains `reference`/`source_id` and nullable ad id; `peer_info` comparability check in writer facts (peer cases only); new-creative flag; `creative_rec` verifies references and falls back; verifier requires reference + evidence ref. Judge chain ends in Ollama. Writers restarted (two local workers + a Groq-first worker ending in Ollama).
 

@@ -82,7 +82,8 @@ def media_desc(ds: Dataset, ad_id: str) -> dict | None:
 
 CREATIVE_ASK = re.compile(r"suggest one idea|what should .{0,60}(stay|see|say|show)|which still|(draft|write|sketch) .{0,40}"
                           r"(line|sentence|copy|brief)|testable sentence|new (still|image|ad|creative)|brief for|"
-                          r"creative (idea|change|edit)", re.I)
+                          r"creative (idea|change|edit)|borrow|peer creative|(opening|copy|creative) (edit|experiment)|"
+                          r"sketch the|cta clicks per 100", re.I)
 
 
 def creative_ok(w: dict) -> bool:

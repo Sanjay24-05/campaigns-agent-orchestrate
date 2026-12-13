@@ -73,6 +73,12 @@ def _ref_ok(ds: Dataset, ref: str | None, sid: str | None, seg: dict | None, wf:
 
 def creative_rec(ds: Dataset, plan, cr: dict, seg: dict | None, wf: dict) -> dict | None:
     """Writer's keep/edit/make suggestion with a verified reference; code falls back to a checkable one."""
+    case_ads = set(wf.get("ads") or {})
+    if cr.get("ad_variant_id") is None and not wf.get("wants_new_creative") and cr.get("source_id") in case_ads:
+        cr = dict(cr, ad_variant_id=cr["source_id"])  # edit of an existing case ad mislabelled as new
+    if cr.get("ad_variant_id") is not None and cr.get("ad_variant_id") not in case_ads and cr.get("ad_variant_id") in ds.ads \
+            and ds.ads[cr["ad_variant_id"]].get("ad_source") == "peer":
+        cr = dict(cr, ad_variant_id=None) if wf.get("wants_new_creative") else cr
     new_idea = cr.get("ad_variant_id") is None and wf.get("wants_new_creative") and cr.get("proposed_change")
     if not (cr.get("proposed_change") and (cr.get("ad_variant_id") in ds.ads or new_idea)):
         if not seg:
@@ -161,7 +167,8 @@ def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list
     seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations], set(plan.scope_caps), req["as_of"])
     cr = w.get("creative") if isinstance(w.get("creative"), dict) else {}
     creative = []
-    rec = creative_rec(ds, plan, cr, seg, wf)
+    # Samples carry a creative recommendation only when the request asks for one (SPEC 3.10).
+    rec = creative_rec(ds, plan, cr, seg, wf) if (wf.get("wants_creative") or wf.get("wants_new_creative")) else None
     if rec:
         creative.append(rec)
         if rec.pop("_ref_fallback", None):

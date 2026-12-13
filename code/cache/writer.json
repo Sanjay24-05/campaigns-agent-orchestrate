@@ -4334,24 +4334,31 @@
  },
  "case_606": {
   "case_id": "case_606",
-  "rationale": "Ad_50 is funded as it meets the secondary limit of 4.44% for the late gift delivery rate. Ad_51 is not funded as it exceeds the secondary limit of 6.52%. The past campaign report from delivery_2352 is not comparable due to the failing check of the same window.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "The budget is fully allocated to ad_50, which has a confirmed late gift delivery rate of 4.44%, meeting the secondary limit. Ad_51, despite having a higher CPO, did not meet the late gift delivery rate limit and thus was not funded. The unallocated budget is zero, indicating all funds are committed to the campaign.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_1234",
+    "finding": "Ad_50 and Ad_51 both aimed to drive shopping for the Cozy Cottage and Country Home playsets, respectively. Ad_50 achieved a lower late gift delivery rate of 4.44%, while Ad_51 had a higher rate of 6.52%. Ad_50 met the limit, while Ad_51 did not. No further testing is needed as the budget is fully allocated and the results are clear."
+   }
+  ],
   "creative": {
-   "element": "media",
-   "reference": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
-   "source_id": "ad_50"
+   "ad_variant_id": null,
+   "element": "video opening",
+   "proposed_change": "Scene: A red snowflake-bordered video reveals a toy Country Home dollhouse in a living room setting under the Calico Critters logo; Headline: Set the scene for a new story with the Calico Critters Country Home playset; CTA: Shop Now",
+   "reference": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "source_id": "ad_51",
+   "reason": "Ad_51's video opening and headline are more engaging and align better with the goal of setting the scene for a new story, which could improve the late gift delivery rate."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2415,
-   "tokens_out": 520,
-   "latency_ms": 29313,
+   "tokens_in": 1237,
+   "tokens_out": 408,
+   "latency_ms": 18024,
    "cache_hit": false,
-   "prompt_hash": "ce23a537e1df2f27766ab63733e1f329ed163c882941cb280dc8a81f15225587",
+   "prompt_hash": "1d5359058776ff6bc4118e88d73389a45fa7893e7e9576efbcd3a134861615b6",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "c2979ad3a2a41486"
  },
@@ -4559,24 +4566,27 @@
  },
  "case_601": {
   "case_id": "case_601",
-  "rationale": "Ad_13 is funded as it meets the secondary limit of 6.52% for the seven-day uninstall rate. Ad_12 is not funded as it exceeds the secondary limit of 7.69%. The peer creative from Dunkin’ can be used as a benchmark, and the idea of the on-screen text can be adopted for the next creative test.",
+  "rationale": "The budget is fully allocated to ad_13, which has a lower cost per outcome (CPO) and a secondary metric (seven-day uninstall rate) that is within the limit. The remaining spend from delivery_2348, which is $732.72, is unallocated and could be used for further testing or optimization. The peer ad from Dunkin’ provides a compelling breakfast deal that could be tested to see if it sets a higher engagement target for the next creative test. The on-image text and copy from the Dunkin’ ad could be used as inspiration for a new creative, as the goal, audience, and window are the same, making it a valid benchmark.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "element": "visible",
-   "reference": "STARBUCKS'REWARDS | [FUNKYMUSIC] | Coffee break? | We've got you. | STARBUCKS REWARDS | Order ahead",
-   "source_id": "ad_13"
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin’.",
+   "reference": "on-image text from the Dunkin’ peer ad",
+   "source_id": "ad_17",
+   "reason": "The peer ad from Dunkin’ provides a compelling breakfast deal that could be tested to see if it sets a higher engagement target for the next creative test."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2415,
-   "tokens_out": 520,
-   "latency_ms": 29313,
+   "tokens_in": 1166,
+   "tokens_out": 276,
+   "latency_ms": 13539,
    "cache_hit": false,
-   "prompt_hash": "ce23a537e1df2f27766ab63733e1f329ed163c882941cb280dc8a81f15225587",
+   "prompt_hash": "201b039461bd7da18f11bbbd4a7f72d22c6a5a861126cb6dd9d7f43e92f401d2",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "d4de16805666f01b"
  },
@@ -4936,20 +4946,27 @@
  },
  "case_590": {
   "case_id": "case_590",
-  "rationale": "The ad with the lower cost per outcome and a first sandbox publish failure rate that meets the limit is funded. The remaining budget is fully allocated, and no further testing is needed. The objective is to optimize for verified first sandbox campaigns published while capping the first sandbox publish failure rate at 10%. The unallocated budget is zero, and the test design is not needed.",
+  "rationale": "The ad_131 creative, with a cost per outcome (CPO) of $4.96, is funded as it meets the objective of minimizing cost per outcome. The secondary limit of a first sandbox publish failure rate of 10% is also confirmed. Ad_132, with a higher CPO of $6.62, is not funded. No further allocation is possible as the budget is fully utilized.",
   "comparison_findings": [],
   "proposed_test": null,
-  "creative": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "New to LinkedIn Campaign Manager? Take your first campaign from draft to published in the sandbox.",
+   "reference": "ad_131 copy",
+   "source_id": "ad_131",
+   "reason": "The existing headline is clear and direct, but the proposed change emphasizes the sandbox exercise, which could better align with the objective of first-time users."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2008,
-   "tokens_out": 653,
-   "latency_ms": 19743,
+   "tokens_in": 990,
+   "tokens_out": 202,
+   "latency_ms": 9875,
    "cache_hit": false,
-   "prompt_hash": "80006d7c6f287aa1c23446916d44e0e347edb7085eef7f2a4f9a37c8c48f33a6",
+   "prompt_hash": "4fff10662c7ac1d6486f8c01076d52e39c01a2eee51a8b973cbc9cc990fbc6a0",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "bcdfd45308c8c999"
  },
@@ -5006,19 +5023,41 @@
  },
  "case_57": {
   "case_id": "case_57",
-  "rationale": "The funded ad_28 meets the primary objective cost_per_outcome (CPO 5.1) and satisfies the secondary limit number_transfer_failure_rate <= 10% (6.67%). No budget remains unallocated (0) and no other candidates received funding. The peer delivery_1967 cannot be used as a benchmark because the goal and window differ, so it does not change the current allocation.",
-  "comparison_findings": [],
-  "creative": null,
-  "proposed_test": null,
+  "rationale": "The past campaign report, using ad_28 as a reference, shows a cost per outcome (CPO) of $5.10 with a 6.67% secondary transfer failure rate, which meets the limit. Ad_29, with a higher CPO of $6.30, was not funded. There is no unallocated budget, and the peer ad is not comparable due to differing windows. The past campaign's success suggests continuing with the current creative.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_1",
+    "finding": "Ad_28 achieved a CPO of $5.10 and a 6.67% secondary transfer failure rate, meeting the limit. Ad_29 had a higher CPO of $6.30 and the same secondary rate, but was not funded. The peer ad, ad_28, is not comparable due to differing windows."
+   }
+  ],
+  "creative": {
+   "ad_variant_id": "ad_28",
+   "element": "copy",
+   "proposed_change": "Keep the existing copy",
+   "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+   "source_id": "ad_28",
+   "reason": "The past campaign's success with this copy suggests it should be retained."
+  },
   "_meta": {
-   "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1370,
-   "tokens_out": 246,
-   "latency_ms": 1270,
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 1186,
+   "tokens_out": 332,
+   "latency_ms": 16444,
    "cache_hit": false,
-   "prompt_hash": "3d11a9023efa69747c1e789c5f13de9b5a9ce4ab4084582e270d40f1d3c44658",
-   "attempts": [],
+   "prompt_hash": "f6f3364fbe34542bd8c4114b6e4a94a6e4a055570012663d962452e90ca901a1",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
    "batch_size": 1
   },
   "_facts_hash": "10cf6a607793dcec"
@@ -5084,23 +5123,32 @@
  },
  "case_587": {
   "case_id": "case_587",
-  "rationale": "The past campaign report does not provide a usable benchmark due to failing the window check. The ad_58 campaign has a confirmed cost per outcome of $3.77, meeting the limit of 12%. The ad_61 campaign did not meet the limit, with a cost per outcome of $5.14. There is no unallocated budget, as the entire $135 is already allocated.",
-  "comparison_findings": [],
+  "rationale": "The past campaign report from ad_58 shows a cost per outcome (CPO) of $3.77 with a two-channel publication failure rate of 10.42%, which is below the limit of 12%. Ad_61, while having a slightly higher CPO of $5.14, did not meet the secondary limit of 9.8%. The unallocated budget is $0, indicating all funds are already allocated. The peer ad (ad_58) is not comparable due to differing goals, so we will use it as an inspiration for the new creative.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_123",
+    "finding": "Ad_58 achieved a CPO of $3.77 and a two-channel publication failure rate of 10.42%, both meeting the limits. Ad_61 had a higher CPO of $5.14 but did not meet the secondary limit of 9.8%. The peer ad (ad_58) is not comparable due to differing goals."
+   }
+  ],
   "proposed_test": null,
   "creative": {
-   "element": "copy",
-   "reference": "Schedule a test post\nOpen on the calendar (source_id = ad_58)"
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+   "reference": "ad_58 copy",
+   "source_id": "ad_58",
+   "reason": "To improve the CPO and ensure the two-channel publication failure rate stays below 12%, the proposed change adds a checklist to the headline, inspired by the successful ad_58."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2048,
-   "tokens_out": 582,
-   "latency_ms": 18095,
+   "tokens_in": 987,
+   "tokens_out": 383,
+   "latency_ms": 14437,
    "cache_hit": false,
-   "prompt_hash": "9f57a37bb6222ad44938f65fa39184e401cf5ed8cde3b135ac6662ec0f1b1c10",
+   "prompt_hash": "9f0c4bd8bbb6ee48a01a7f8065b4d7bd8fbc3ee8bc8ca55891daca550d8448c1",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "2d727e4cf1dc2c48"
  },
@@ -5870,29 +5918,38 @@
  },
  "case_60": {
   "case_id": "case_60",
-  "rationale": "The budget of $150 is fully allocated to ad_71, which has a CPO of $9.34 and a secondary metric of 8.0%. Ad_72 is excluded due to its secondary metric of 11.00% failing the limit of 10%. The pending element is the confirmation of both arms reporting.",
-  "comparison_findings": [
-   {
-    "comparison_id": "comp_02",
-    "finding": "Ad_71 has a CPO of $9.34 and a secondary metric of 8.0%, while ad_72 has a CPO of $6.22 and a secondary metric of 11.00%. Ad_72 fails the secondary limit of 10%, so it is excluded. The pending element is the confirmation of both arms reporting."
-   }
-  ],
+  "rationale": "The ad 'ad_71' is funded as it meets the objective of cost per outcome (CPO) at $9.34, which is lower than the 'ad_72' at $6.22. However, the secondary limit of invalid campaign code rate is not met by 'ad_71' at 8.0%, while 'ad_72' fails the limit at 11.0%. No further testing is needed as the allocations are already decided and the secondary limit is not met by either ad.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_71",
-   "element": "visible",
-   "reason": "The visible element in ad_71 features a storefront with promotional text and ice cream icons, which could be more appealing than the announcement graphic in ad_72. Suggest keeping the current visible element."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Near a participating Amul parlour in Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+   "reference": "copy: 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.'",
+   "source_id": "ad_71",
+   "reason": "The proposed change aims to emphasize the proximity to Nashik, potentially increasing the relevance and engagement of the ad."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1415,
-   "tokens_out": 607,
-   "latency_ms": 21964,
+   "tokens_in": 1045,
+   "tokens_out": 247,
+   "latency_ms": 11556,
    "cache_hit": false,
-   "prompt_hash": "63104473274576b53958aea510dea4051b87ff9f6dc2e3ede9b290a99aede174",
-   "attempts": [],
-   "batch_size": 2
+   "prompt_hash": "6a6c7e32ab4a434dfd4687660b206e8713371bae5e8815970e885e1b999a0851",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "25bd6d4c11155cef"
  },
@@ -6245,27 +6302,38 @@
  },
  "case_68": {
   "case_id": "case_68",
-  "rationale": "Ad_92 is funded with $125.00, as it has a lower cost per outcome (4.54) compared to ad_93 (6.19). The secondary metric, eligible Air Monarch IV return rate, is within the limit for both ads. No further funding is allocated as the budget is fully utilized. The peer ad's creative idea of a discount offer is suggested for the next test.",
-  "comparison_findings": [
-   {
-    "finding": "Ad_92 outperformed Ad_93 in cost per outcome by 33.5% (4.54 vs. 6.19). Both ads met the secondary limit of an eligible Air Monarch IV return rate <= 10%."
-   }
-  ],
+  "rationale": "The budget is fully allocated to ad_92, which has a lower cost per outcome (CPO) of $4.54 compared to $6.19 for ad_93. The eligible Air Monarch IV return rate is confirmed to be 6.25%, which is below the 10% limit. The New Balance ad is not directly comparable due to differences in goal, audience, and window, but it serves as an idea for a creative that could potentially increase engagement.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "source_id": "ad_95",
-   "reason": "The peer ad's creative idea of a discount offer is suggested for the next test, as it was effective in driving engagement."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.",
+   "reference": "on_image_text: [\"Up to 40% off\nselect styles\"]",
+   "source_id": "delivery_1977",
+   "reason": "The New Balance ad offers a compelling discount that could drive more engagement and sales, especially during the holiday season."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2379,
-   "tokens_out": 713,
-   "latency_ms": 57933,
+   "tokens_in": 1246,
+   "tokens_out": 269,
+   "latency_ms": 10498,
    "cache_hit": false,
-   "prompt_hash": "ce9c4de5bb15dfa16e30ddf35c3cd63639738f2c4761e7c3b1167f4d1962c726",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "0a16d419f695c12e02f1ce8812b4ede488b71079a6cbb6667d7db6d257dd478d",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "1c71ba3e8cd89763"
  },
