@@ -1,16 +1,16 @@
 {
  "2026-12-13": {
   "groq|openai/gpt-oss-20b": {
-   "requests": 20,
-   "tokens": 26569
+   "requests": 31,
+   "tokens": 53272
   },
   "groq|qwen/qwen3.8-27b": {
-   "requests": 1,
-   "tokens": 53
+   "requests": 2,
+   "tokens": 2713
   },
   "groq|openai/gpt-oss-120b": {
-   "requests": 1,
-   "tokens": 191
+   "requests": 3,
+   "tokens": 6889
   },
   "github|openai/gpt-4o-mini": {
    "requests": 0,

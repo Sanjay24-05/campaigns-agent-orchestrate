@@ -18,6 +18,7 @@ class Candidate:
     score: float | None = None           # higher is better
     allocation: float = 0.0
     flags: list[str] = field(default_factory=list)
+    projection: dict | None = None       # full-budget block projection (status projected)
 
 
 @dataclass
@@ -70,6 +71,28 @@ def ad_cap_for(ds: Dataset, scope_id: str, ad_id: str, as_of: str, ev: PairEvide
     return (min(caps) if caps else None), [chosen["limit_id"]], flags
 
 
+def signed_value(slots: dict, ad_id: str, as_of: str):
+    """Signed per-ad contribution in force at as_of (latest effective version), or None."""
+    sv = slots.get("signed_values") or []
+    if isinstance(sv, dict):
+        return sv.get(ad_id)
+    rows = [x for x in sv if x.get("ad") == ad_id and x.get("usd") is not None
+            and (not x.get("effective_on") or x["effective_on"] <= as_of)]
+    return max(rows, key=lambda x: x.get("effective_on") or "")["usd"] if rows else None
+
+
+def current_shared_caps(slots: dict, as_of: str) -> list[dict]:
+    """For each ad group keep only the latest cap version effective by as_of."""
+    best: dict[frozenset, dict] = {}
+    for x in slots.get("shared_caps") or []:
+        if x.get("amount") is None or (x.get("effective_on") and x["effective_on"] > as_of):
+            continue
+        k = frozenset(x.get("ads") or [])
+        if k not in best or (x.get("effective_on") or "") >= (best[k].get("effective_on") or ""):
+            best[k] = x
+    return list(best.values())
+
+
 def score(ev: PairEvidence, req: dict, slots: dict) -> float | None:
     obj = req["objective"]
     if ev.outcomes is None:
@@ -79,7 +102,7 @@ def score(ev: PairEvidence, req: dict, slots: dict) -> float | None:
     if obj == "max_confirmed_outcomes":
         return ev.outcomes / ev.spend if ev.spend > 0 else None
     if obj == "net_value":
-        signed = (slots.get("signed_values") or {}).get(ev.ad_id)
+        signed = signed_value(slots, ev.ad_id, req["as_of"])
         value = fnum(signed) if signed is not None else (
             fnum(slots.get("outcome_value")) if slots.get("outcome_value") is not None else fnum(req.get("outcome_value_usd")))
         inc = fnum(slots.get("incentive")) if slots.get("incentive") is not None else fnum(req.get("incentive_cost_usd"))
@@ -134,20 +157,25 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
             else:
                 c.score = score(ev, req, slots)
                 if c.score is None:
-                    c.excluded_reason = "objective metric undefined (zero outcomes or missing value)"
+                    if req["objective"] == "net_value" and slots.get("signed_values") and signed_value(slots, ad, as_of) is None:
+                        c.excluded_reason = "no signed contribution value in force at cutoff"
+                    else:
+                        c.excluded_reason = "objective metric undefined (zero outcomes or missing value)"
                 elif req["objective"] == "net_value" and c.score <= 0:
                     c.excluded_reason = "net value not positive"
             cap, ids, flags = ad_cap_for(ds, sid, ad, as_of, ev, reason_labels)
             c.ad_cap, c.ad_cap_sources, c.flags = cap, ids, flags
             cands.append(c)
 
+    if slots.get("blocks") and (slots.get("_family") == "full_budget_blocks" or req["objective"] == "net_value"):
+        return _plan_blocks(cands, req, slots, budget, scope_caps, inel)
+
     # Greedy fill, ranked globally (R1-Q5b). Ties: more outcomes, less spend, numeric ad_id, numeric scope.
     live = [c for c in cands if c.excluded_reason is None]
     live.sort(key=lambda c: (-c.score, -(c.ev.outcomes or 0), c.ev.spend, id_num(c.ev.ad_id), id_num(c.ev.scope_id)))
     remaining = budget
     scope_used: dict[str, float] = {}
-    shared = [dict(x, used=0.0) for x in (slots.get("shared_caps") or [])
-              if not x.get("effective_on") or x["effective_on"] <= as_of]
+    shared = [dict(x, used=0.0) for x in current_shared_caps(slots, as_of)]
     for c in live:
         if remaining <= EPS:
             break
@@ -179,3 +207,52 @@ def num(x: float):
     """Render integral floats as ints (matches sample style), else 2-decimal floats."""
     x = round(x, 2)
     return int(x) if abs(x - round(x)) < 1e-9 else x
+
+
+NET_ONLY = ("net value not positive",)
+
+
+def _plan_blocks(cands, req, slots, budget, scope_caps, inel) -> Plan:
+    """Full-budget alternatives: use at most one block. projected = floor(price * hist outcomes / hist spend);
+    net = (signed value - incentive) * projected - price. Pick the highest positive net (SPEC §3.5, case_59 pattern)."""
+    import math
+    by = {(c.ev.ad_id, c.ev.scope_id): c for c in cands}
+    inc = fnum(slots.get("incentive")) if slots.get("incentive") is not None else (fnum(req.get("incentive_cost_usd")) or 0.0)
+    best = None
+    for b in slots["blocks"]:
+        c = by.get((b.get("ad"), b.get("scope")))
+        if c is None:
+            continue
+        price = fnum(b.get("price")) or budget
+        if c.excluded_reason and c.excluded_reason not in NET_ONLY:
+            continue
+        c.excluded_reason = None
+        val = signed_value(slots, c.ev.ad_id, req["as_of"])
+        if val is None and req.get("outcome_value_usd"):
+            val = fnum(req["outcome_value_usd"])
+        if val is None or not c.ev.outcomes or c.ev.spend <= 0:
+            c.excluded_reason = "block cannot be valued (no signed value or no settled history)"
+            continue
+        proj = math.floor(price * c.ev.outcomes / c.ev.spend + 1e-9)
+        net = round((float(val) - inc) * proj - price, 2)
+        c.projection = {"price": price, "projected_outcomes": proj, "value_per_outcome": float(val),
+                        "incentive": inc, "projected_net_value": net}
+        if price > budget + 1e-9:
+            c.excluded_reason = f"block price ${price} exceeds budget"
+        elif net <= 0:
+            c.excluded_reason = f"projected net value ${net} not positive"
+        elif best is None or net > best.projection["projected_net_value"] or (
+                net == best.projection["projected_net_value"] and id_num(c.ev.ad_id) < id_num(best.ev.ad_id)):
+            best = c
+    for c in cands:
+        if c.excluded_reason is None and c is not best:
+            c.excluded_reason = "alternative block not chosen (lower projected net value)" if c.projection else \
+                "not a listed full-budget block"
+    allocs = []
+    remaining = budget
+    if best:
+        best.allocation = best.projection["price"]
+        remaining = round(budget - best.allocation, 2)
+        allocs.append({"ad_variant_id": best.ev.ad_id, "scope": {"scope_id": best.ev.scope_id},
+                       "allocation_usd": num(best.allocation)})
+    return Plan(cands, allocs, num(remaining), scope_caps, inel, ["full_budget_blocks"])

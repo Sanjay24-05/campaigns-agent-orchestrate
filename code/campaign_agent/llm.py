@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import hashlib
+import threading
 import json
 import time
 import urllib.error
@@ -80,6 +81,7 @@ class Quota:
         self.path = path
         self.data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         self._recent: dict[str, list[tuple[float, int]]] = {}
+        self.lock = threading.RLock()
 
     def _bucket(self, p, m):
         day = self.data.setdefault(_today(), {})
@@ -97,28 +99,31 @@ class Quota:
         return True
 
     def pace(self, p, m, est_tokens: int) -> None:
-        """Sleep just enough to respect RPM/TPM over a sliding 60 s window."""
+        """Sleep just enough to respect RPM/TPM over a sliding 60 s window; reserves the slot."""
         lim = LIMITS.get((p, m))
         if not lim:
             return
         key = f"{p}|{m}"
         while True:
-            now = time.time()
-            win = [(t, n) for t, n in self._recent.get(key, []) if now - t < 60]
-            self._recent[key] = win
-            over_r = lim["rpm"] and len(win) + 1 > lim["rpm"]
-            over_t = lim["tpm"] and sum(n for _, n in win) + est_tokens > lim["tpm"] * SAFETY
-            if not (over_r or over_t) or not win:
-                return
-            time.sleep(max(0.5, 60 - (now - win[0][0]) + 0.2))
+            with self.lock:
+                now = time.time()
+                win = [(t, n) for t, n in self._recent.get(key, []) if now - t < 60]
+                self._recent[key] = win
+                over_r = lim["rpm"] and len(win) + 1 > lim["rpm"]
+                over_t = lim["tpm"] and sum(n for _, n in win) + est_tokens > lim["tpm"] * SAFETY
+                if not (over_r or over_t) or not win:
+                    win.append((now, est_tokens))  # reservation; replaced by actual on record()
+                    return
+                wait = max(0.5, 60 - (now - win[0][0]) + 0.2)
+            time.sleep(wait)
 
     def record(self, p, m, tokens: int) -> None:
-        b = self._bucket(p, m)
-        b["requests"] += 1
-        b["tokens"] += tokens
-        self._recent.setdefault(f"{p}|{m}", []).append((time.time(), tokens))
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text(json.dumps(self.data, indent=1), encoding="utf-8")
+        with self.lock:
+            b = self._bucket(p, m)
+            b["requests"] += 1
+            b["tokens"] += tokens
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            self.path.write_text(json.dumps(self.data, indent=1), encoding="utf-8", newline="\n")
 
 
 QUOTA = Quota()
@@ -142,7 +147,7 @@ def _post(url: str, body: dict, headers: dict, timeout: int = 180) -> dict:
 
 def _est_tokens(messages, max_tokens) -> int:
     chars = sum(len(m["content"]) if isinstance(m["content"], str) else 2000 for m in messages)
-    return chars // 3 + max_tokens
+    return chars // 4 + min(max_tokens, 1000)  # realistic; 429s are still backed off
 
 
 def _call_openai(provider, model, messages, schema, max_tokens):
@@ -241,6 +246,15 @@ def call_one(provider: str, model: str, messages: list[dict], schema: dict | Non
                                  "latency_ms": lat, "created": datetime.now(timezone.utc).isoformat()},
                                 ensure_ascii=False), encoding="utf-8")
     return LLMResult(data, text, provider, model, tin, tout, lat, False, h, [])
+
+
+def rotated(step: str, k: int) -> list[tuple[str, str]]:
+    """Rotate the leading Groq models of a chain so parallel workers use separate quota pools."""
+    ch = CHAINS[step]
+    g = [x for x in ch if x[0] == "groq"]
+    rest = [x for x in ch if x[0] != "groq"]
+    k %= max(len(g), 1)
+    return g[k:] + g[:k] + rest
 
 
 def call_chain(step: str, messages: list[dict], schema: dict | None = None, max_tokens: int = 1500,

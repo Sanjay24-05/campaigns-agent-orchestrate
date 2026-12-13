@@ -1,0 +1,758 @@
+{
+ "case_36": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": [
+   {
+    "ad": "ad_09",
+    "effective_on": "2026-12-15",
+    "usd": 22
+   },
+   {
+    "ad": "ad_11",
+    "effective_on": "2026-12-15",
+    "usd": 25
+   }
+  ],
+  "test_terms": null,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1366,
+   "tokens_out": 284,
+   "latency_ms": 927,
+   "cache_hit": false,
+   "prompt_hash": "f0304a9e406fa47172384d3f01213363a35262d2df77071358244ddac9c6a99e",
+   "attempts": [],
+   "batch_size": 1
+  },
+  "_family": "per_ad_signed_values"
+ },
+ "case_46": {
+  "reference_delivery": "delivery_1963",
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1328,
+   "tokens_out": 214,
+   "latency_ms": 9036,
+   "cache_hit": false,
+   "prompt_hash": "01312bfae708fc2e3dd9a5d536e39bca4e1834c0fbd2525e8b01eefff51a31b6",
+   "attempts": [],
+   "batch_size": 1
+  },
+  "_family": "peer_benchmark"
+ },
+ "case_52": {
+  "placement_requirement": "The only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded.",
+  "focus_ads": null,
+  "closed_scopes": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "incentive": null,
+  "language_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "blocks": null,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1498,
+   "tokens_out": 296,
+   "latency_ms": 1012,
+   "cache_hit": false,
+   "prompt_hash": "26983f62531b640f53082c183c69013b8627c5e4c67c161b17d952fffc65a57f",
+   "attempts": [],
+   "batch_size": 1
+  },
+  "_family": "creative_clearance"
+ },
+ "case_59": {
+  "blocks": [
+   {
+    "ad": "ad_101",
+    "price": 135,
+    "scope": "scope_340"
+   },
+   {
+    "ad": "ad_102",
+    "price": 135,
+    "scope": "scope_340"
+   }
+  ],
+  "signed_values": [
+   {
+    "ad": "ad_101",
+    "effective_on": "2026-07-23",
+    "usd": 9.2
+   },
+   {
+    "ad": "ad_102",
+    "effective_on": "2026-07-23",
+    "usd": 6.3
+   }
+  ],
+  "min_outcomes": null,
+  "outcome_value": null,
+  "incentive": null,
+  "floor": null,
+  "shared_caps": null,
+  "test_terms": null,
+  "result_deadline": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "followup_condition": null,
+  "focus_ads": null,
+  "closed_scopes": null,
+  "placement_requirement": null,
+  "language_requirement": null,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1566,
+   "tokens_out": 337,
+   "latency_ms": 1140,
+   "cache_hit": false,
+   "prompt_hash": "c44567c98dfa2a9f7f2fe1d98ba6a88179b781f54f62a6379d2e701469f581cb",
+   "attempts": [],
+   "batch_size": 1
+  },
+  "_family": "full_budget_blocks"
+ },
+ "case_61": {
+  "focus_ads": null,
+  "closed_scopes": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "incentive": null,
+  "floor": null,
+  "placement_requirement": "Placement approval requires the shipped creative to use football-season first-app-session explainer",
+  "language_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "followup_condition": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "blocks": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1326,
+   "tokens_out": 277,
+   "latency_ms": 8899,
+   "cache_hit": false,
+   "prompt_hash": "eee89195f04cf6aeca2167f12e6647595289c917d8778dfdc2e7a6bdb1d2ef75",
+   "attempts": [],
+   "batch_size": 1
+  },
+  "_family": "placement_review"
+ },
+ "case_82": {
+  "shared_caps": [
+   {
+    "ads": [
+     "ad_135",
+     "ad_136"
+    ],
+    "amount": 133,
+    "effective_on": "2026-09-29"
+   },
+   {
+    "ads": [
+     "ad_135",
+     "ad_136"
+    ],
+    "amount": 110,
+    "effective_on": "2026-10-05"
+   }
+  ],
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "floor": null,
+  "test_terms": null,
+  "signed_values": null,
+  "_family": "shared_cap",
+  "_family_llm": "shared_cap",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2033,
+   "tokens_out": 1184,
+   "latency_ms": 3304,
+   "cache_hit": false,
+   "prompt_hash": "e7945178002a8f1f4594dc9b97c075c8684045ca55d26866bd28f4f73ba335bd",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "validation: case_429: required placement_requirement missing",
+     "tokens_in": 2033,
+     "tokens_out": 1265
+    },
+    {
+     "provider": "groq",
+     "model": "qwen/qwen3.8-27b",
+     "error": "validation: case_82: required shared_caps missing; case_82: as_of=2026-10-06 date not in text; case_116: as_of=2026-05-23 date not in text; case_118: required min_outcomes missing; case_118: as_of=2026-11-04 date",
+     "tokens_in": 1470,
+     "tokens_out": 1190
+    }
+   ],
+   "batch_size": 5
+  }
+ },
+ "case_116": {
+  "shared_caps": null,
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "floor": null,
+  "test_terms": null,
+  "signed_values": null,
+  "_family": "creative_next_dollar",
+  "_family_llm": "creative_next_dollar",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2033,
+   "tokens_out": 1184,
+   "latency_ms": 3304,
+   "cache_hit": false,
+   "prompt_hash": "e7945178002a8f1f4594dc9b97c075c8684045ca55d26866bd28f4f73ba335bd",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "validation: case_429: required placement_requirement missing",
+     "tokens_in": 2033,
+     "tokens_out": 1265
+    },
+    {
+     "provider": "groq",
+     "model": "qwen/qwen3.8-27b",
+     "error": "validation: case_82: required shared_caps missing; case_82: as_of=2026-10-06 date not in text; case_116: as_of=2026-05-23 date not in text; case_118: required min_outcomes missing; case_118: as_of=2026-11-04 date",
+     "tokens_in": 1470,
+     "tokens_out": 1190
+    }
+   ],
+   "batch_size": 5
+  }
+ },
+ "case_118": {
+  "shared_caps": null,
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": 8,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "floor": null,
+  "test_terms": null,
+  "signed_values": null,
+  "_family": "commit_min_outcomes",
+  "_family_llm": "commit_min_outcomes",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2033,
+   "tokens_out": 1184,
+   "latency_ms": 3304,
+   "cache_hit": false,
+   "prompt_hash": "e7945178002a8f1f4594dc9b97c075c8684045ca55d26866bd28f4f73ba335bd",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "validation: case_429: required placement_requirement missing",
+     "tokens_in": 2033,
+     "tokens_out": 1265
+    },
+    {
+     "provider": "groq",
+     "model": "qwen/qwen3.8-27b",
+     "error": "validation: case_82: required shared_caps missing; case_82: as_of=2026-10-06 date not in text; case_116: as_of=2026-05-23 date not in text; case_118: required min_outcomes missing; case_118: as_of=2026-11-04 date",
+     "tokens_in": 1470,
+     "tokens_out": 1190
+    }
+   ],
+   "batch_size": 5
+  }
+ },
+ "case_189": {
+  "shared_caps": null,
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": [
+   {
+    "target": "outcome",
+    "rule": "latest_published_even_if_pending"
+   }
+  ],
+  "result_deadline": null,
+  "floor": {
+   "metric": "audited rate",
+   "operator": ">=",
+   "value": 82
+  },
+  "test_terms": null,
+  "signed_values": null,
+  "_family": "generic",
+  "_family_llm": "generic",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2033,
+   "tokens_out": 1184,
+   "latency_ms": 3304,
+   "cache_hit": false,
+   "prompt_hash": "e7945178002a8f1f4594dc9b97c075c8684045ca55d26866bd28f4f73ba335bd",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "validation: case_429: required placement_requirement missing",
+     "tokens_in": 2033,
+     "tokens_out": 1265
+    },
+    {
+     "provider": "groq",
+     "model": "qwen/qwen3.8-27b",
+     "error": "validation: case_82: required shared_caps missing; case_82: as_of=2026-10-06 date not in text; case_116: as_of=2026-05-23 date not in text; case_118: required min_outcomes missing; case_118: as_of=2026-11-04 date",
+     "tokens_in": 1470,
+     "tokens_out": 1190
+    }
+   ],
+   "batch_size": 5
+  }
+ },
+ "case_429": {
+  "shared_caps": null,
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "floor": {
+   "metric": "audited rate",
+   "operator": ">=",
+   "value": 94
+  },
+  "test_terms": null,
+  "signed_values": null,
+  "_family": "generic",
+  "_family_llm": "generic",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2033,
+   "tokens_out": 1184,
+   "latency_ms": 3304,
+   "cache_hit": false,
+   "prompt_hash": "e7945178002a8f1f4594dc9b97c075c8684045ca55d26866bd28f4f73ba335bd",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "validation: case_429: required placement_requirement missing",
+     "tokens_in": 2033,
+     "tokens_out": 1265
+    },
+    {
+     "provider": "groq",
+     "model": "qwen/qwen3.8-27b",
+     "error": "validation: case_82: required shared_caps missing; case_82: as_of=2026-10-06 date not in text; case_116: as_of=2026-05-23 date not in text; case_118: required min_outcomes missing; case_118: as_of=2026-11-04 date",
+     "tokens_in": 1470,
+     "tokens_out": 1190
+    }
+   ],
+   "batch_size": 5
+  }
+ },
+ "case_37": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "deck_misattribution",
+  "_family_llm": "deck_misattribution",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1873,
+   "tokens_out": 594,
+   "latency_ms": 1932,
+   "cache_hit": false,
+   "prompt_hash": "7be9b94362aded523c25794477bae5a825a48f3c43aba7b6a8d62e5adefde2b5",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_38": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "creative_next_dollar",
+  "_family_llm": "creative_next_dollar",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1873,
+   "tokens_out": 594,
+   "latency_ms": 1932,
+   "cache_hit": false,
+   "prompt_hash": "7be9b94362aded523c25794477bae5a825a48f3c43aba7b6a8d62e5adefde2b5",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_41": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "credited_edit_ab",
+  "_family_llm": "credited_edit_ab",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1873,
+   "tokens_out": 594,
+   "latency_ms": 1932,
+   "cache_hit": false,
+   "prompt_hash": "7be9b94362aded523c25794477bae5a825a48f3c43aba7b6a8d62e5adefde2b5",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_43": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": 9,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "commit_min_outcomes",
+  "_family_llm": "commit_min_outcomes",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1873,
+   "tokens_out": 594,
+   "latency_ms": 1932,
+   "cache_hit": false,
+   "prompt_hash": "7be9b94362aded523c25794477bae5a825a48f3c43aba7b6a8d62e5adefde2b5",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_44": {
+  "blocks": null,
+  "closed_scopes": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": [
+   {
+    "ad": "ad_50",
+    "effective_on": "2026-12-15",
+    "usd": 22
+   },
+   {
+    "ad": "ad_51",
+    "effective_on": "2026-12-15",
+    "usd": 25
+   }
+  ],
+  "test_terms": null,
+  "_family": "per_ad_signed_values",
+  "_family_llm": "per_ad_signed_values",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1873,
+   "tokens_out": 594,
+   "latency_ms": 1932,
+   "cache_hit": false,
+   "prompt_hash": "7be9b94362aded523c25794477bae5a825a48f3c43aba7b6a8d62e5adefde2b5",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_47": {
+  "blocks": null,
+  "closed_scopes": null,
+  "floor": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "credited_edit_ab",
+  "_family_llm": "credited_edit_ab",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1986,
+   "tokens_out": 628,
+   "latency_ms": 1153,
+   "cache_hit": false,
+   "prompt_hash": "84b70bc1013b84280cf8e6daa3f2423143dfa6d30382baa49fe5fb1059f61ca6",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_48": {
+  "blocks": null,
+  "closed_scopes": null,
+  "floor": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "credited_edit_ab",
+  "_family_llm": "credited_edit_ab",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1986,
+   "tokens_out": 628,
+   "latency_ms": 1153,
+   "cache_hit": false,
+   "prompt_hash": "84b70bc1013b84280cf8e6daa3f2423143dfa6d30382baa49fe5fb1059f61ca6",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_49": {
+  "blocks": null,
+  "closed_scopes": null,
+  "floor": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "efficient_breakdown",
+  "_family_llm": "efficient_breakdown",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1986,
+   "tokens_out": 628,
+   "latency_ms": 1153,
+   "cache_hit": false,
+   "prompt_hash": "84b70bc1013b84280cf8e6daa3f2423143dfa6d30382baa49fe5fb1059f61ca6",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_50": {
+  "blocks": null,
+  "closed_scopes": null,
+  "floor": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "generic",
+  "_family_llm": "generic",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1986,
+   "tokens_out": 628,
+   "latency_ms": 1153,
+   "cache_hit": false,
+   "prompt_hash": "84b70bc1013b84280cf8e6daa3f2423143dfa6d30382baa49fe5fb1059f61ca6",
+   "attempts": [],
+   "batch_size": 5
+  }
+ },
+ "case_54": {
+  "blocks": null,
+  "closed_scopes": null,
+  "floor": null,
+  "focus_ads": null,
+  "followup_condition": null,
+  "incentive": null,
+  "language_requirement": null,
+  "min_outcomes": null,
+  "outcome_value": null,
+  "placement_requirement": null,
+  "reference_delivery": null,
+  "report_overrides": null,
+  "result_deadline": null,
+  "shared_caps": null,
+  "signed_values": null,
+  "test_terms": null,
+  "_family": "generic",
+  "_family_llm": "generic",
+  "_family_conflict": false,
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1986,
+   "tokens_out": 628,
+   "latency_ms": 1153,
+   "cache_hit": false,
+   "prompt_hash": "84b70bc1013b84280cf8e6daa3f2423143dfa6d30382baa49fe5fb1059f61ca6",
+   "attempts": [],
+   "batch_size": 5
+  }
+ }
+}

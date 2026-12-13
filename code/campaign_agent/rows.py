@@ -47,6 +47,10 @@ def decision_metrics(plan: Plan, req: dict) -> list[dict]:
                           "operator": op, "limit": num(lim),
                           "meets_limit": meets(ev.sec_rate, op, lim) if s_status == "confirmed" else None},
         }
+        if c.projection:
+            e["projection"] = c.projection
+            e["primary"] = {"name": "projected_net_value", "value": c.projection["projected_net_value"],
+                            "unit": "USD", "status": "projected"}
         if plan.scope_caps.get(ev.scope_id) is None:
             e["scope_cap"] = None
         if c.allocation <= 0:
