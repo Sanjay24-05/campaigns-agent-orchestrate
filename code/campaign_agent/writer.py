@@ -67,7 +67,7 @@ def media_desc(ds: Dataset, ad_id: str) -> dict | None:
             "frames": [f for d in descs for f in (d.get("frames") or [])]}
 
 
-def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
+def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = None) -> dict:
     """Compact, number-complete fact sheet the writer may use (nothing else)."""
     cands = []
     for c in plan.candidates:
@@ -81,6 +81,8 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
             f["excluded"] = c.excluded_reason
         if c.projection:
             f["projection"] = c.projection
+        if c.flags:
+            f["notes"] = c.flags
         cands.append(f)
     ads = sorted({c["ad"] for c in cands}, key=id_num)
     copy = {}
@@ -90,6 +92,11 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
         md = media_desc(ds, ad)
         if md:
             copy[ad]["visible"] = md.get("summary", "")[:200]
+        d = ((clear or {}).get("details") or {}).get(ad)
+        if d:
+            copy[ad]["clearance"] = {"verdict": {True: "satisfies", False: "fails", None: "unverified"}[d.get("satisfies")],
+                                     "evidence_quote": d.get("quote") if d.get("quote_verified") else None,
+                                     "sources": d.get("requirement_sources")}
     comps = []
     for cp in analyzed_comparisons(ds, plan, req):
         comps.append({"comparison_id": cp["comparison_id"], "varied": cp["varied"][0][:200],
@@ -106,6 +113,19 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
         "candidates": cands, "ads": copy, "completed_tests": comps,
         "best_video_segment": seg, "needs_test_design": wants_test(req, slots),
     }
+
+
+def well_formed(c) -> str | None:
+    """Type check of one writer case; None when usable."""
+    if not isinstance(c, dict) or not isinstance(c.get("rationale"), str):
+        return "rationale not a string"
+    cf = c.get("comparison_findings")
+    if cf is not None and not (isinstance(cf, list) and all(isinstance(x, dict) for x in cf)):
+        return "comparison_findings not a list of objects"
+    for k in ("proposed_test", "creative"):
+        if c.get(k) is not None and not isinstance(c.get(k), dict):
+            return f"{k} not an object"
+    return None
 
 
 def facts_hash(f: dict) -> str:
@@ -151,6 +171,9 @@ def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
         got = {c.get("case_id") for c in d["cases"]}
         if got != want:
             return f"case ids {sorted(got)} != {sorted(want)}"
+        shape = [f"{c.get('case_id')}: {well_formed(c)}" for c in d["cases"] if well_formed(c)]
+        if shape:
+            return "malformed " + "; ".join(shape)
         bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
         return f"empty rationale {bad}" if bad else None
 
@@ -169,11 +192,14 @@ def main() -> int:
     ap.add_argument("--only-parsed", action="store_true", help="skip cases without parsed slots yet")
     ap.add_argument("--reverse", action="store_true", help="process cases from the end")
     ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
+    ap.add_argument("--chain", default="", help="provider:model,... to force a chain (e.g. groq:qwen/qwen3.8-27b)")
     ap.add_argument("--shard", default="", help="i/n: process only cases whose index mod n == i")
     a = ap.parse_args()
     global FORCE_CHAIN
     if a.local:
         FORCE_CHAIN = [("ollama", "qwen2.5:7b")]
+    elif a.chain:
+        FORCE_CHAIN = [tuple(x.split(":", 1)) for x in a.chain.split(",")]
     sys.path.insert(0, str(CODE_DIR))
     from main import load_ctx
     ds = Dataset.load(CODE_DIR.parent / "dataset")
@@ -196,13 +222,22 @@ def main() -> int:
         slots = ctx.get("slots", {}).get(r["case_id"], {})
         plan = build_plan(ds, r, slots, ctx.get("def_labels"), ctx.get("reason_labels"),
                           ctx.get("clearance", {}).get(r["case_id"]))
-        fmap[r["case_id"]] = facts(ds, plan, r, slots)
-    todo = [r for r in reqs if store.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])]
+        fmap[r["case_id"]] = facts(ds, plan, r, slots, ctx.get("clearance", {}).get(r["case_id"]))
+    todo = [r for r in reqs if store.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])
+            or well_formed(store[r["case_id"]])]
     lock = threading.Lock()
     stats = {"ok": 0, "failed": 0}
 
     def work(ic):
         i, chunk = ic
+        with lock:  # another writer process may have finished these meanwhile
+            try:
+                disk = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
+            except ValueError:
+                disk = {}
+        chunk = [r for r in chunk if disk.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])]
+        if not chunk:
+            return
         fs = [fmap[r["case_id"]] for r in chunk]
         try:
             got, res = write_batch(fs, i)

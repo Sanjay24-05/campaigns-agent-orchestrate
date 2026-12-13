@@ -1,0 +1,2131 @@
+{
+ "case_86": {
+  "ads": {
+   "ad_208": false,
+   "ad_209": false
+  },
+  "details": {
+   "ad_208": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Salted Caramel Creme wrapper",
+    "why": "The ad copy and media do not mention or display a Salted Caramel Creme wrapper; it only references Hershey’s Creme Bars, violating the requirement for a legible Salted Caramel Creme wrapper in the opening second.",
+    "requirement_sources": [
+     "case_86"
+    ]
+   },
+   "ad_209": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Salted Caramel Creme wrapper",
+    "why": "The ad copy and media do not mention or display a Salted Caramel Creme wrapper; it only references Hershey’s Creme Bars, violating the requirement for a legible Salted Caramel Creme wrapper in the opening second.",
+    "requirement_sources": [
+     "case_86"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1581,
+   "tokens_out": 795,
+   "latency_ms": 1927,
+   "cache_hit": false,
+   "prompt_hash": "145db83d64a15181c0dbcbca68b0979d1f75cfdf7ed0022cb73b61f929c1cdd8",
+   "batch_size": 3
+  }
+ },
+ "case_93": {
+  "ads": {
+   "ad_214": true,
+   "ad_215": true
+  },
+  "details": {
+   "ad_214": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "A studio product image showing the back and partial front display of a black smartphone with a triple-lens rear camera array against a plain white background.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The visible finish (black) matches the finish shown in the media; no color is claimed only in copy, so the requirement is satisfied.",
+    "requirement_sources": [
+     "case_93"
+    ]
+   },
+   "ad_215": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "A studio product image showing the back and partial front display of a silver-white smartphone with a triple-lens rear camera array against a plain white background.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The visible finish (silver-white) matches the finish shown in the media; no color is claimed only in copy, so the requirement is satisfied.",
+    "requirement_sources": [
+     "case_93"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1581,
+   "tokens_out": 795,
+   "latency_ms": 1927,
+   "cache_hit": false,
+   "prompt_hash": "145db83d64a15181c0dbcbca68b0979d1f75cfdf7ed0022cb73b61f929c1cdd8",
+   "batch_size": 3
+  }
+ },
+ "case_101": {
+  "ads": {
+   "ad_101": false,
+   "ad_102": true
+  },
+  "details": {
+   "ad_101": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "① tea'ramisu Matcha Latte",
+    "quote_verified": true,
+    "required_display": "Da Hong Pao with Cap only",
+    "why": "The ad displays two matcha lattes and does not show a single served cocoa‑topped cup of Da Hong Pao with Cap, violating the placement requirement.",
+    "requirement_sources": [
+     "case_101",
+     "ad-limit_652",
+     "ad-limit_653"
+    ]
+   },
+   "ad_102": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Da Hong Pao tea",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad shows a single served cocoa‑topped cup of Da Hong Pao with Cap, matching the placement requirement.",
+    "requirement_sources": [
+     "case_101",
+     "ad-limit_649",
+     "ad-limit_650"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1581,
+   "tokens_out": 795,
+   "latency_ms": 1927,
+   "cache_hit": false,
+   "prompt_hash": "145db83d64a15181c0dbcbca68b0979d1f75cfdf7ed0022cb73b61f929c1cdd8",
+   "batch_size": 3
+  }
+ },
+ "case_52": {
+  "ads": {
+   "ad_71": false,
+   "ad_167": false
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad displays a store address that is not Nashik, violating the requirement that only the top 76% of the Nashik storefront photo be used and that no other store address appear.",
+    "requirement_sources": [
+     "case_52",
+     "ad-limit_703"
+    ]
+   },
+   "ad_167": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad includes a non‑Nashik store address, which is disallowed by the placement requirement.",
+    "requirement_sources": [
+     "case_52",
+     "ad-limit_704"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2273,
+   "tokens_out": 975,
+   "latency_ms": 1945,
+   "cache_hit": false,
+   "prompt_hash": "cd26d4d093849886a4ae571be6e5a852857838d884bb141695dd9e704ad8bc73",
+   "batch_size": 3
+  }
+ },
+ "case_61": {
+  "ads": {
+   "ad_63": false,
+   "ad_64": false
+  },
+  "details": {
+   "ad_63": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The copy does not mention a football‑season first‑app‑session explainer, so it fails the requirement.",
+    "requirement_sources": [
+     "case_61"
+    ]
+   },
+   "ad_64": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad does not reference a football‑season first‑app‑session explainer, so it does not meet the requirement.",
+    "requirement_sources": [
+     "case_61"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2273,
+   "tokens_out": 975,
+   "latency_ms": 1945,
+   "cache_hit": false,
+   "prompt_hash": "cd26d4d093849886a4ae571be6e5a852857838d884bb141695dd9e704ad8bc73",
+   "batch_size": 3
+  }
+ },
+ "case_64": {
+  "ads": {
+   "ad_131": false,
+   "ad_132": true
+  },
+  "details": {
+   "ad_131": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The creative and copy do not use the required views‑without‑conversions theme.",
+    "requirement_sources": [
+     "case_64"
+    ]
+   },
+   "ad_132": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+    "quote_verified": true,
+    "required_display": "3M+ views and no conversions?",
+    "why": "The ad explicitly states \"3M+ views and no conversions?\" and uses the views‑without‑conversions creative and copy as required.",
+    "requirement_sources": [
+     "case_64"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2273,
+   "tokens_out": 975,
+   "latency_ms": 1945,
+   "cache_hit": false,
+   "prompt_hash": "cd26d4d093849886a4ae571be6e5a852857838d884bb141695dd9e704ad8bc73",
+   "batch_size": 3
+  }
+ },
+ "case_71": {
+  "ads": {
+   "ad_200": null,
+   "ad_201": null
+  },
+  "details": {
+   "ad_200": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "side-on view showing the blue open-ear clip while the wearer is moving",
+    "why": "The copy and CTA do not specify a side‑on view or the blue clip, and the media description provides no visual evidence, so we cannot determine compliance.",
+    "requirement_sources": [
+     "case_71"
+    ]
+   },
+   "ad_201": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "side-on view showing the blue open-ear clip while the wearer is moving",
+    "why": "Same as ad_200 – no evidence in copy, CTA, or media description to confirm the required side‑on view of the blue clip.",
+    "requirement_sources": [
+     "case_71"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1554,
+   "tokens_out": 1032,
+   "latency_ms": 3166,
+   "cache_hit": false,
+   "prompt_hash": "c696c4b51eaaa7bee85fdbc27de6a54c599f31d6e08d8437cac36be44f9822d9",
+   "batch_size": 3
+  }
+ },
+ "case_75": {
+  "ads": {
+   "ad_54": true,
+   "ad_55": false
+  },
+  "details": {
+   "ad_54": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "See spend by team, project or key where available.",
+    "quote_verified": true,
+    "required_display": "artwork showing a team/project/key‑level ownership breakdown and a low‑commitment \"Learn More\" CTA",
+    "why": "The visible text explicitly mentions \"team, project or key\" ownership and the CTA is the required \"Learn More\".",
+    "requirement_sources": [
+     "ad-limit_638"
+    ]
+   },
+   "ad_55": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Request a demo",
+    "quote_verified": true,
+    "required_display": "artwork showing a team/project/key‑level ownership breakdown and a low‑commitment \"Learn More\" CTA",
+    "why": "While the visual may show spend data, the CTA is \"Request a demo\" instead of the required low‑commitment \"Learn More\" action.",
+    "requirement_sources": [
+     "ad-limit_641"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1554,
+   "tokens_out": 1032,
+   "latency_ms": 3166,
+   "cache_hit": false,
+   "prompt_hash": "c696c4b51eaaa7bee85fdbc27de6a54c599f31d6e08d8437cac36be44f9822d9",
+   "batch_size": 3
+  }
+ },
+ "case_78": {
+  "ads": {
+   "ad_218": false,
+   "ad_219": false
+  },
+  "details": {
+   "ad_218": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A side profile studio shot of an all-black Nike Air Monarch IV training shoe on a plain white background.",
+    "quote_verified": true,
+    "required_display": "white SKU display with a light upper and contrasting Swoosh",
+    "why": "The media shows an all‑black shoe, not the approved white SKU display with the required light upper and contrasting Swoosh.",
+    "requirement_sources": [
+     "ad-limit_928"
+    ]
+   },
+   "ad_219": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A side profile studio shot of a white and navy blue Nike Air Monarch IV training shoe on a plain white background.",
+    "quote_verified": true,
+    "required_display": "white SKU display with a light upper and contrasting Swoosh",
+    "why": "The shoe is white with navy blue accents, not the pure white SKU display mandated; it does not clearly present the required light upper and contrasting Swoosh.",
+    "requirement_sources": [
+     "ad-limit_927"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1554,
+   "tokens_out": 1032,
+   "latency_ms": 3166,
+   "cache_hit": false,
+   "prompt_hash": "c696c4b51eaaa7bee85fdbc27de6a54c599f31d6e08d8437cac36be44f9822d9",
+   "batch_size": 3
+  }
+ },
+ "case_103": {
+  "ads": {
+   "ad_54": false,
+   "ad_55": true
+  },
+  "details": {
+   "ad_54": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Learn More",
+    "quote_verified": true,
+    "required_display": "Request a demo",
+    "why": "The CTA is \"Learn More\" instead of the required \"Request a demo\", and the visible text does not explicitly mention provider and model as dimensions for tracing AI spend.",
+    "requirement_sources": [
+     "case_103",
+     "ad-limit_647"
+    ]
+   },
+   "ad_55": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Trace changes by provider and model.",
+    "quote_verified": true,
+    "required_display": "Request a demo",
+    "why": "The visible text explicitly mentions \"provider and model\" and the CTA is \"Request a demo\", meeting both parts of the requirement.",
+    "requirement_sources": [
+     "case_103"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1736,
+   "tokens_out": 973,
+   "latency_ms": 5889,
+   "cache_hit": false,
+   "prompt_hash": "6fc3860ab74ae88135b9cd87a5bad64c097e8a724e7b389310e46780d19664bf",
+   "batch_size": 3
+  }
+ },
+ "case_132": {
+  "ads": {
+   "ad_09": true,
+   "ad_11": false
+  },
+  "details": {
+   "ad_09": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "A product ad for Apple Watch Series 12 showing two views of the dark watch with a mesh band—one highlighting the rear optical sensors and the other displaying a heart rate screen.",
+    "quote_verified": true,
+    "required_display": "Apple Watch close-up",
+    "why": "The media summary describes a close‑up view of the Apple Watch, satisfying the requirement for a close‑up creative.",
+    "requirement_sources": [
+     "case_132"
+    ]
+   },
+   "ad_11": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Apple Watch close-up",
+    "why": "The ad features AirPods Max, not an Apple Watch, so it does not meet the close‑up Apple Watch requirement.",
+    "requirement_sources": [
+     "case_132"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1736,
+   "tokens_out": 973,
+   "latency_ms": 5889,
+   "cache_hit": false,
+   "prompt_hash": "6fc3860ab74ae88135b9cd87a5bad64c097e8a724e7b389310e46780d19664bf",
+   "batch_size": 3
+  }
+ },
+ "case_157": {
+  "ads": {
+   "ad_97": false,
+   "ad_98": true
+  },
+  "details": {
+   "ad_97": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+    "quote_verified": true,
+    "required_display": "first app order browsing wording and visual",
+    "why": "While the copy includes the required wording, the visual description does not show the app browsing experience, so the requirement is not fully met.",
+    "requirement_sources": [
+     "case_157"
+    ]
+   },
+   "ad_98": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+    "quote_verified": true,
+    "required_display": "first app order browsing wording and visual",
+    "why": "The copy contains the required wording and the visual description shows a person holding a smartphone, indicating the app browsing visual.",
+    "requirement_sources": [
+     "case_157"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1736,
+   "tokens_out": 973,
+   "latency_ms": 5889,
+   "cache_hit": false,
+   "prompt_hash": "6fc3860ab74ae88135b9cd87a5bad64c097e8a724e7b389310e46780d19664bf",
+   "batch_size": 3
+  }
+ },
+ "case_162": {
+  "ads": {
+   "ad_75": true,
+   "ad_76": false
+  },
+  "details": {
+   "ad_75": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Could the Kangoo E-Tech electric work for your next route?",
+    "quote_verified": true,
+    "required_display": "Could the Kangoo E-Tech electric work for your next route?",
+    "why": "The caption explicitly asks how the exact electric trim fits a route, meeting the requirement.",
+    "requirement_sources": [
+     "ad-limit_686"
+    ]
+   },
+   "ad_76": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The CTA is \"Book Now\" instead of the required \"Learn More\", violating the placement requirement.",
+    "requirement_sources": [
+     "ad-limit_689"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1726,
+   "tokens_out": 989,
+   "latency_ms": 2615,
+   "cache_hit": false,
+   "prompt_hash": "e5d75cb93c71b3232a4821f09c1185204d1832369dfa27e7b7ce2dba6f5a0311",
+   "batch_size": 3
+  }
+ },
+ "case_171": {
+  "ads": {
+   "ad_67": true,
+   "ad_68": true
+  },
+  "details": {
+   "ad_67": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Look for the featured Red Bull multipack at a participating retailer.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad uses a video and the copy references the weekend retailer availability multipack, satisfying the requirement.",
+    "requirement_sources": [
+     "case_171"
+    ]
+   },
+   "ad_68": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Check whether the featured Red Bull multipack is available from your retailer.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad uses a video and the copy references the weekend retailer availability multipack, satisfying the requirement.",
+    "requirement_sources": [
+     "case_171"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1726,
+   "tokens_out": 989,
+   "latency_ms": 2615,
+   "cache_hit": false,
+   "prompt_hash": "e5d75cb93c71b3232a4821f09c1185204d1832369dfa27e7b7ce2dba6f5a0311",
+   "batch_size": 3
+  }
+ },
+ "case_188": {
+  "ads": {
+   "ad_33": false,
+   "ad_34": false
+  },
+  "details": {
+   "ad_33": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The ad contains multiple images instead of a single image of a real hand holding a dark‑red case, violating the requirement.",
+    "requirement_sources": [
+     "ad-limit_664",
+     "ad-limit_665"
+    ]
+   },
+   "ad_34": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A woman in dark business attire holding a burgundy leatherette phone case.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The image shows a burgundy case, not a dark‑red case, and does not meet the requirement for a real hand holding a dark‑red case.",
+    "requirement_sources": [
+     "ad-limit_661",
+     "ad-limit_662"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1726,
+   "tokens_out": 989,
+   "latency_ms": 2615,
+   "cache_hit": false,
+   "prompt_hash": "e5d75cb93c71b3232a4821f09c1185204d1832369dfa27e7b7ce2dba6f5a0311",
+   "batch_size": 3
+  }
+ },
+ "case_237": {
+  "ads": {
+   "ad_21": false,
+   "ad_23": true
+  },
+  "details": {
+   "ad_21": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Send a free gift secretly",
+    "quote_verified": true,
+    "required_display": "gift promise and Cadbury Secret Santa search line in the first second",
+    "why": "The ad shows the gift promise text but does not display the required Cadbury Secret Santa search line within the first second, violating the placement requirement.",
+    "requirement_sources": [
+     "case_237",
+     "ad-limit_677"
+    ]
+   },
+   "ad_23": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Search Cadbury Secret Santa",
+    "quote_verified": true,
+    "required_display": "gift promise and Cadbury Secret Santa search line in the first second",
+    "why": "The ad displays both the gift promise (“Send a free gift secretly to someone special.”) and the Cadbury Secret Santa search line within the first second, meeting the requirement.",
+    "requirement_sources": [
+     "case_237",
+     "ad-limit_674"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2279,
+   "tokens_out": 777,
+   "latency_ms": 4011,
+   "cache_hit": false,
+   "prompt_hash": "f67346eb6464c730e90fd1b4686b86f2bd6c1978a8edd5dc9bda4ac93d7b4b99",
+   "batch_size": 3
+  }
+ },
+ "case_241": {
+  "ads": {
+   "ad_210": false,
+   "ad_211": true
+  },
+  "details": {
+   "ad_210": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Platform Engineering for Financial Services:",
+    "quote_verified": true,
+    "required_display": "general edition with no “for Financial Services” label",
+    "why": "The ad’s visible text includes the phrase “Platform Engineering for Financial Services:”, which violates the requirement to use the general edition without the Financial Services label.",
+    "requirement_sources": [
+     "ad-limit_880"
+    ]
+   },
+   "ad_211": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "API Platform Engineering:",
+    "quote_verified": true,
+    "required_display": "general edition with no “for Financial Services” label",
+    "why": "The ad’s visible text shows “API Platform Engineering:” and does not reference Financial Services, satisfying the requirement.",
+    "requirement_sources": [
+     "ad-limit_879"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2279,
+   "tokens_out": 777,
+   "latency_ms": 4011,
+   "cache_hit": false,
+   "prompt_hash": "f67346eb6464c730e90fd1b4686b86f2bd6c1978a8edd5dc9bda4ac93d7b4b99",
+   "batch_size": 3
+  }
+ },
+ "case_242": {
+  "ads": {
+   "ad_97": null,
+   "ad_98": false
+  },
+  "details": {
+   "ad_97": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The ad contains the early‑access wording in the copy but the visual content does not clearly show an early‑access drop, so the requirement cannot be confirmed.",
+    "requirement_sources": [
+     "case_242"
+    ]
+   },
+   "ad_98": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "early‑access drop wording and visual",
+    "why": "The ad’s copy lacks the required early‑access wording and the visual does not depict an early‑access drop, violating the placement requirement.",
+    "requirement_sources": [
+     "case_242"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2279,
+   "tokens_out": 777,
+   "latency_ms": 4011,
+   "cache_hit": false,
+   "prompt_hash": "f67346eb6464c730e90fd1b4686b86f2bd6c1978a8edd5dc9bda4ac93d7b4b99",
+   "batch_size": 3
+  }
+ },
+ "case_192": {
+  "ads": {
+   "ad_200": null,
+   "ad_201": null
+  },
+  "details": {
+   "ad_200": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "forward-facing outdoor running footage with the training caption",
+    "why": "The provided copy and CTA mention JBL Soundgear Clips during a workout, but there is no information about forward‑facing outdoor running footage or a training caption, and the media file is not described, so we cannot determine compliance.",
+    "requirement_sources": [
+     "case_192"
+    ]
+   },
+   "ad_201": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "forward-facing outdoor running footage with the training caption",
+    "why": "Same as ad_200; no evidence of the required footage or caption is available.",
+    "requirement_sources": [
+     "case_192"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 945,
+   "tokens_out": 749,
+   "latency_ms": 4643,
+   "cache_hit": false,
+   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
+   "batch_size": 3
+  }
+ },
+ "case_216": {
+  "ads": {
+   "ad_194": null,
+   "ad_195": null
+  },
+  "details": {
+   "ad_194": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "“Samsung presents” introduction must be visible in the served window",
+    "why": "The copy and CTA do not contain the required “Samsung presents” intro, and the media content is not described, so compliance cannot be verified.",
+    "requirement_sources": [
+     "ad-limit_784"
+    ]
+   },
+   "ad_195": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "“Samsung presents” introduction must be visible in the served window",
+    "why": "Same as ad_194; no visible evidence of the required intro is provided.",
+    "requirement_sources": [
+     "ad-limit_783"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 945,
+   "tokens_out": 749,
+   "latency_ms": 4643,
+   "cache_hit": false,
+   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
+   "batch_size": 3
+  }
+ },
+ "case_236": {
+  "ads": {
+   "ad_12": null,
+   "ad_13": null
+  },
+  "details": {
+   "ad_12": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "quote_verified": true,
+    "required_display": "app order‑ahead message and a working pickup‑time choice shown in the video",
+    "why": "The copy includes the required order‑ahead message, but the media is empty, so we cannot confirm that a working pickup‑time choice is displayed in the video.",
+    "requirement_sources": [
+     "case_236",
+     "ad-limit_629"
+    ]
+   },
+   "ad_13": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "quote_verified": true,
+    "required_display": "app order‑ahead message and a working pickup‑time choice shown in the video",
+    "why": "The copy contains the required message, but the media file is not described, so we cannot verify that the video shows a working pickup‑time choice.",
+    "requirement_sources": [
+     "case_236",
+     "ad-limit_626"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 945,
+   "tokens_out": 749,
+   "latency_ms": 4643,
+   "cache_hit": false,
+   "prompt_hash": "297beb95ef1ee63d849f27ae7b260400c91392cfd3b20955a216dc3fb3e539ef",
+   "batch_size": 3
+  }
+ },
+ "case_246": {
+  "ads": {
+   "ad_206": false,
+   "ad_207": true
+  },
+  "details": {
+   "ad_206": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Two men in sweaters sit indoors having a conversation across a desk.",
+    "quote_verified": true,
+    "required_display": "opening shot with the presenter visibly at an open laptop",
+    "why": "The media summary describes a conversation with no laptop, violating the requirement for an opening shot showing the presenter at an open laptop.",
+    "requirement_sources": [
+     "case_246"
+    ]
+   },
+   "ad_207": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "A man in a dark sweater sits at a desk using a laptop and speaking in an office setting.",
+    "quote_verified": true,
+    "required_display": "opening shot with the presenter visibly at an open laptop",
+    "why": "The media summary shows a man using a laptop, satisfying the requirement for the presenter to be visibly at an open laptop in the opening shot.",
+    "requirement_sources": [
+     "case_246"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1408,
+   "tokens_out": 874,
+   "latency_ms": 2460,
+   "cache_hit": false,
+   "prompt_hash": "e4c02c96917df20188d34a9cbfda19a193322691d9204f4e9cd181bc5b656025",
+   "batch_size": 3
+  }
+ },
+ "case_249": {
+  "ads": {
+   "ad_192": null,
+   "ad_193": null
+  },
+  "details": {
+   "ad_192": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "visible working pickup-time selector",
+    "why": "The provided ad copy, CTA, and media summary do not mention or show a pickup-time selector, so it cannot be determined whether the requirement is met.",
+    "requirement_sources": [
+     "case_249"
+    ]
+   },
+   "ad_193": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "visible working pickup-time selector",
+    "why": "The provided ad copy, CTA, and media summary do not mention or show a pickup-time selector, so it cannot be determined whether the requirement is met.",
+    "requirement_sources": [
+     "case_249"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1408,
+   "tokens_out": 874,
+   "latency_ms": 2460,
+   "cache_hit": false,
+   "prompt_hash": "e4c02c96917df20188d34a9cbfda19a193322691d9204f4e9cd181bc5b656025",
+   "batch_size": 3
+  }
+ },
+ "case_257": {
+  "ads": {
+   "ad_63": true,
+   "ad_64": false
+  },
+  "details": {
+   "ad_63": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "BATTLE ROYALE",
+    "quote_verified": true,
+    "required_display": "Battle Royale first-session explainer",
+    "why": "The visible text includes \"BATTLE ROYALE\" and the copy references the Battle Royale format, meeting the placement approval requirement.",
+    "requirement_sources": [
+     "case_257"
+    ]
+   },
+   "ad_64": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+    "quote_verified": true,
+    "required_display": "Battle Royale first-session explainer",
+    "why": "The ad content focuses on football and does not mention or display the Battle Royale first-session explainer, violating the requirement.",
+    "requirement_sources": [
+     "case_257"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1408,
+   "tokens_out": 874,
+   "latency_ms": 2460,
+   "cache_hit": false,
+   "prompt_hash": "e4c02c96917df20188d34a9cbfda19a193322691d9204f4e9cd181bc5b656025",
+   "batch_size": 3
+  }
+ },
+ "case_267": {
+  "ads": {
+   "ad_46": false,
+   "ad_47": true
+  },
+  "details": {
+   "ad_46": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The copy does not mention cost or capacity sizing guide; it only references an overview of systems and infrastructure choices.",
+    "requirement_sources": [
+     "case_267"
+    ]
+   },
+   "ad_47": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "cost and capacity considerations",
+    "quote_verified": true,
+    "required_display": "cost and capacity considerations",
+    "why": "The copy explicitly states \"explore cost and capacity considerations\" which satisfies the requirement to use the cost and capacity sizing guide message.",
+    "requirement_sources": [
+     "case_267"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 998,
+   "tokens_out": 782,
+   "latency_ms": 1480,
+   "cache_hit": false,
+   "prompt_hash": "9f0fc9939d38b0829e4d85a70c707470d414af18e522bc57bef70b434f3cc9c5",
+   "batch_size": 3
+  }
+ },
+ "case_276": {
+  "ads": {
+   "ad_46": true,
+   "ad_47": false
+  },
+  "details": {
+   "ad_46": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+    "quote_verified": true,
+    "required_display": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+    "why": "The copy references an AI factory and infrastructure guide, meeting the requirement to use the AI factory build and infrastructure guide message.",
+    "requirement_sources": [
+     "case_276"
+    ]
+   },
+   "ad_47": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The copy does not mention an AI factory build or infrastructure guide; it focuses on cost and capacity considerations instead.",
+    "requirement_sources": [
+     "case_276"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 998,
+   "tokens_out": 782,
+   "latency_ms": 1480,
+   "cache_hit": false,
+   "prompt_hash": "9f0fc9939d38b0829e4d85a70c707470d414af18e522bc57bef70b434f3cc9c5",
+   "batch_size": 3
+  }
+ },
+ "case_303": {
+  "ads": {
+   "ad_34": false
+  },
+  "details": {
+   "ad_34": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The ad does not reference the required card, dark‑red in‑hand frame, or the restriction on stand‑alone tiles, so it fails to meet the placement sign‑off criteria.",
+    "requirement_sources": [
+     "ad-limit_671"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 998,
+   "tokens_out": 782,
+   "latency_ms": 1480,
+   "cache_hit": false,
+   "prompt_hash": "9f0fc9939d38b0829e4d85a70c707470d414af18e522bc57bef70b434f3cc9c5",
+   "batch_size": 3
+  }
+ },
+ "case_304": {
+  "ads": {
+   "ad_123": false,
+   "ad_124": true
+  },
+  "details": {
+   "ad_123": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+    "quote_verified": true,
+    "required_display": "QuietComfort Coastal Collection headphones creative",
+    "why": "The ad references Bose Sport Open Earbuds rather than the required QuietComfort Coastal Collection headphones.",
+    "requirement_sources": [
+     "case_304"
+    ]
+   },
+   "ad_124": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+    "quote_verified": true,
+    "required_display": "QuietComfort Coastal Collection headphones creative",
+    "why": "The copy explicitly mentions QuietComfort Headphones and the Coastal Collection, meeting the placement requirement.",
+    "requirement_sources": [
+     "case_304"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 926,
+   "tokens_out": 777,
+   "latency_ms": 2727,
+   "cache_hit": false,
+   "prompt_hash": "e4549bd070fd5daf0554e04776a74a3f019fb2efe875ed863f02fbf5e318ad7b",
+   "batch_size": 3
+  }
+ },
+ "case_326": {
+  "ads": {
+   "ad_58": false,
+   "ad_61": null
+  },
+  "details": {
+   "ad_58": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Schedule a test post\nOpen on the calendar",
+    "quote_verified": false,
+    "required_display": "scheduled-post preview wording with checklist",
+    "why": "The copy lacks the required preview wording and checklist.",
+    "requirement_sources": [
+     "case_326"
+    ]
+   },
+   "ad_61": {
+    "satisfies": null,
+    "llm_satisfies": true,
+    "quote": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+    "quote_verified": false,
+    "required_display": "scheduled-post preview wording with checklist",
+    "why": "The copy includes both the scheduled‑post preview wording and a scheduling checklist.",
+    "requirement_sources": [
+     "case_326"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 926,
+   "tokens_out": 777,
+   "latency_ms": 2727,
+   "cache_hit": false,
+   "prompt_hash": "e4549bd070fd5daf0554e04776a74a3f019fb2efe875ed863f02fbf5e318ad7b",
+   "batch_size": 3
+  }
+ },
+ "case_376": {
+  "ads": {
+   "ad_204": null,
+   "ad_205": null
+  },
+  "details": {
+   "ad_204": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "purple Payment Links title card readable",
+    "why": "No information is provided about the color or readability of the title card, so the requirement cannot be evaluated.",
+    "requirement_sources": [
+     "case_376"
+    ]
+   },
+   "ad_205": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "purple Payment Links title card readable",
+    "why": "No information is provided about the color or readability of the title card, so the requirement cannot be evaluated.",
+    "requirement_sources": [
+     "case_376"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 926,
+   "tokens_out": 777,
+   "latency_ms": 2727,
+   "cache_hit": false,
+   "prompt_hash": "e4549bd070fd5daf0554e04776a74a3f019fb2efe875ed863f02fbf5e318ad7b",
+   "batch_size": 3
+  }
+ },
+ "case_452": {
+  "ads": {
+   "ad_71": false,
+   "ad_72": true
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+    "quote_verified": true,
+    "required_display": "Parbhani wording and storefront creative",
+    "why": "The ad references Nashik and uses a Nashik address, not the required Parbhani wording or storefront creative.",
+    "requirement_sources": [
+     "case_452"
+    ]
+   },
+   "ad_72": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+    "quote_verified": true,
+    "required_display": "Parbhani wording and storefront creative",
+    "why": "The ad uses Parbhani wording and shows a Parbhani storefront address, meeting the requirement.",
+    "requirement_sources": [
+     "case_452"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2581,
+   "tokens_out": 903,
+   "latency_ms": 1773,
+   "cache_hit": false,
+   "prompt_hash": "a505c646a2da1acf66c02289be1952567c2bbc3f47abcece40c6754f5e8e97f3",
+   "batch_size": 3
+  }
+ },
+ "case_457": {
+  "ads": {
+   "ad_71": false,
+   "ad_167": false
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+    "quote_verified": false,
+    "required_display": "Top 76% of storefront photo, supplied Nashik caption and CTA unchanged",
+    "why": "The ad displays a full storefront image with a Parbhani address, violating the requirement to use only the top 76% of the Nashik storefront and the supplied caption/CTA.",
+    "requirement_sources": [
+     "ad-limit_705"
+    ]
+   },
+   "ad_167": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+    "quote_verified": false,
+    "required_display": "Top 76% of storefront photo, supplied Nashik caption and CTA unchanged",
+    "why": "The ad shows a full storefront image with a Parbhani address, not the approved Nashik storefront crop and caption/CTA.",
+    "requirement_sources": [
+     "ad-limit_706"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2581,
+   "tokens_out": 903,
+   "latency_ms": 1773,
+   "cache_hit": false,
+   "prompt_hash": "a505c646a2da1acf66c02289be1952567c2bbc3f47abcece40c6754f5e8e97f3",
+   "batch_size": 3
+  }
+ },
+ "case_513": {
+  "ads": {
+   "ad_101": true,
+   "ad_102": false
+  },
+  "details": {
+   "ad_101": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "① tea'ramisu Matcha Latte",
+    "quote_verified": true,
+    "required_display": "Both matcha presentations together, including the green‑topped cup",
+    "why": "The ad displays two matcha latte presentations side by side, satisfying the requirement to show both matcha options together.",
+    "requirement_sources": [
+     "ad-limit_655",
+     "ad-limit_656"
+    ]
+   },
+   "ad_102": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Da Hong Pao tea",
+    "quote_verified": true,
+    "required_display": "Both matcha presentations together, including the green‑topped cup",
+    "why": "The ad shows a Da Hong Pao tea instead of the required matcha presentations, violating the brief.",
+    "requirement_sources": [
+     "ad-limit_658",
+     "ad-limit_659"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2581,
+   "tokens_out": 903,
+   "latency_ms": 1773,
+   "cache_hit": false,
+   "prompt_hash": "a505c646a2da1acf66c02289be1952567c2bbc3f47abcece40c6754f5e8e97f3",
+   "batch_size": 3
+  }
+ },
+ "case_407": {
+  "ads": {
+   "ad_50": false,
+   "ad_51": true
+  },
+  "details": {
+   "ad_50": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "quote_verified": true,
+    "required_display": "Country Home play-focused creative",
+    "why": "The copy references the Cozy Cottage playset instead of the required Country Home play-focused creative.",
+    "requirement_sources": [
+     "case_407"
+    ]
+   },
+   "ad_51": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "quote_verified": true,
+    "required_display": "Country Home play-focused creative",
+    "why": "The copy explicitly mentions the Country Home playset, meeting the play‑focused creative requirement.",
+    "requirement_sources": [
+     "case_407"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1687,
+   "tokens_out": 832,
+   "latency_ms": 2550,
+   "cache_hit": false,
+   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
+   "batch_size": 3
+  }
+ },
+ "case_426": {
+  "ads": {
+   "ad_21": null,
+   "ad_23": null
+  },
+  "details": {
+   "ad_21": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Signed placement clearance for the current rollout; London talent clearance begins 2026-12-11; existing booth cut approved",
+    "why": "No evidence in the ad copy, CTA, or visible text confirms the required placement clearances.",
+    "requirement_sources": [
+     "case_426"
+    ]
+   },
+   "ad_23": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Signed placement clearance for the current rollout; London talent clearance begins 2026-12-11; existing booth cut approved",
+    "why": "No evidence in the ad copy, CTA, or visible text confirms the required placement clearances.",
+    "requirement_sources": [
+     "case_426"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1687,
+   "tokens_out": 832,
+   "latency_ms": 2550,
+   "cache_hit": false,
+   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
+   "batch_size": 3
+  }
+ },
+ "case_451": {
+  "ads": {
+   "ad_50": false,
+   "ad_51": false
+  },
+  "details": {
+   "ad_50": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "quote_verified": true,
+    "required_display": "Cozy Cottage unboxing or gift-focused copy",
+    "why": "The copy mentions Cozy Cottage but does not contain unboxing or gift‑focused language as required.",
+    "requirement_sources": [
+     "case_451"
+    ]
+   },
+   "ad_51": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "quote_verified": true,
+    "required_display": "Cozy Cottage unboxing or gift-focused copy",
+    "why": "The ad references the Country Home playset rather than Cozy Cottage and lacks unboxing or gift‑focused copy.",
+    "requirement_sources": [
+     "case_451"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1687,
+   "tokens_out": 832,
+   "latency_ms": 2550,
+   "cache_hit": false,
+   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
+   "batch_size": 3
+  }
+ },
+ "case_379": {
+  "ads": {
+   "ad_206": false,
+   "ad_207": false
+  },
+  "details": {
+   "ad_206": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Two men in sweaters sit indoors having a conversation across a desk.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The media summary shows a conversation shot with two men in sweaters, but the requirement specifies a green‑sweater discussion shot with the laptop out of frame. The ad does not confirm the laptop is out of frame, and the copy/CTA do not mention a green sweater or laptop, so it fails to meet the required visual element.",
+    "requirement_sources": [
+     "case_379",
+     "ad-limit_861"
+    ]
+   },
+   "ad_207": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A man in a dark sweater sits at a desk using a laptop and speaking in an office setting.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The requirement calls for a green‑sweater discussion shot with the laptop out of frame, yet the media summary describes a dark sweater and a laptop in view. The ad does not satisfy the visual requirement and therefore does not meet the clearance.",
+    "requirement_sources": [
+     "case_379",
+     "ad-limit_862"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1181,
+   "tokens_out": 588,
+   "latency_ms": 3048,
+   "cache_hit": false,
+   "prompt_hash": "034dbbdb0d3c0f59da0e1c447a1c426e96b4d821f38cd0e8ed4fa0c39bf4aa57",
+   "batch_size": 3
+  }
+ },
+ "case_388": {
+  "ads": {
+   "ad_216": null,
+   "ad_217": true
+  },
+  "details": {
+   "ad_216": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The requirement is simply \"Telugu\", which refers to language. The ad copy is in English, so the evidence does not indicate whether the ad is in Telugu or not. The language cannot be determined from the provided data.",
+    "requirement_sources": [
+     "case_388"
+    ]
+   },
+   "ad_217": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The ad copy is in Telugu, satisfying the language requirement. No conflicting evidence is present.",
+    "requirement_sources": [
+     "case_388"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1181,
+   "tokens_out": 588,
+   "latency_ms": 3048,
+   "cache_hit": false,
+   "prompt_hash": "034dbbdb0d3c0f59da0e1c447a1c426e96b4d821f38cd0e8ed4fa0c39bf4aa57",
+   "batch_size": 3
+  }
+ },
+ "case_397": {
+  "ads": {
+   "ad_208": true,
+   "ad_209": false
+  },
+  "details": {
+   "ad_208": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "A blonde woman riding a crowded subway train takes a Hershey's chocolate bar from her bag and eats it.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The media summary confirms a train rider visibly holding a Hershey’s bar, meeting the requirement that the bar be introduced with the rider holding it. The ad does not rely on an isolated pack shot.",
+    "requirement_sources": [
+     "case_397"
+    ]
+   },
+   "ad_209": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The media summary for ad_209 is missing; without evidence that the bar is shown with a train rider holding it, the requirement cannot be verified. The absence of the necessary visual element leads to a failure to satisfy the requirement.",
+    "requirement_sources": [
+     "case_397"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1181,
+   "tokens_out": 588,
+   "latency_ms": 3048,
+   "cache_hit": false,
+   "prompt_hash": "034dbbdb0d3c0f59da0e1c447a1c426e96b4d821f38cd0e8ed4fa0c39bf4aa57",
+   "batch_size": 3
+  }
+ },
+ "case_515": {
+  "ads": {
+   "ad_71": null,
+   "ad_72": null
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The ad does not provide the requested rollout allocation or comparison recommendation, so it cannot be determined whether it meets the requirement.",
+    "requirement_sources": [
+     "case_515"
+    ]
+   },
+   "ad_72": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": null,
+    "why": "The ad does not provide the requested rollout allocation or comparison recommendation, so it cannot be determined whether it meets the requirement.",
+    "requirement_sources": [
+     "case_515"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1733,
+   "tokens_out": 832,
+   "latency_ms": 4183,
+   "cache_hit": false,
+   "prompt_hash": "d7d4765228b05f025793bdce10b0df992a11912fa2342965299c22ba97166cae",
+   "batch_size": 3
+  }
+ },
+ "case_516": {
+  "ads": {
+   "ad_09": false,
+   "ad_11": true
+  },
+  "details": {
+   "ad_09": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Apple Watch Series 12",
+    "quote_verified": true,
+    "required_display": "AirPods Max 2 creative",
+    "why": "The creative features an Apple Watch, not the required AirPods Max 2 product, thus violating the placement requirement.",
+    "requirement_sources": [
+     "case_516"
+    ]
+   },
+   "ad_11": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "AirPods Max 2",
+    "quote_verified": true,
+    "required_display": "AirPods Max 2 creative",
+    "why": "The visible text explicitly shows \"AirPods Max 2\", satisfying the requirement to use the AirPods Max 2 creative.",
+    "requirement_sources": [
+     "case_516"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1733,
+   "tokens_out": 832,
+   "latency_ms": 4183,
+   "cache_hit": false,
+   "prompt_hash": "d7d4765228b05f025793bdce10b0df992a11912fa2342965299c22ba97166cae",
+   "batch_size": 3
+  }
+ },
+ "case_570": {
+  "ads": {
+   "ad_12": true,
+   "ad_13": false
+  },
+  "details": {
+   "ad_12": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+    "quote_verified": true,
+    "required_display": "Copy must include the pickup‑time promise and CTA \"Install Now\" with no media attached.",
+    "why": "The ad contains the required pickup‑time promise in the copy, uses the required CTA, and has no attached image or video.",
+    "requirement_sources": [
+     "case_570",
+     "ad-limit_632"
+    ]
+   },
+   "ad_13": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "media\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\"",
+    "quote_verified": false,
+    "required_display": "Copy must include the pickup‑time promise and CTA \"Install Now\" with no media attached.",
+    "why": "Although the copy meets the text requirement, the ad includes an attached video, violating the caption‑only placement rule.",
+    "requirement_sources": [
+     "case_570",
+     "ad-limit_635"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1733,
+   "tokens_out": 832,
+   "latency_ms": 4183,
+   "cache_hit": false,
+   "prompt_hash": "d7d4765228b05f025793bdce10b0df992a11912fa2342965299c22ba97166cae",
+   "batch_size": 3
+  }
+ },
+ "case_572": {
+  "ads": {
+   "ad_131": true,
+   "ad_132": true
+  },
+  "details": {
+   "ad_131": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The copy explicitly references the sandbox exercise and first campaign, matching the requirement.",
+    "requirement_sources": [
+     "case_572"
+    ]
+   },
+   "ad_132": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The copy mentions LinkedIn Ads and the sandbox exercise context is implied by the campaign exercise CTA, satisfying the requirement.",
+    "requirement_sources": [
+     "case_572"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1309,
+   "tokens_out": 437,
+   "latency_ms": 5526,
+   "cache_hit": false,
+   "prompt_hash": "a05072634595f7b12eb1d800ed5038fd30d3d0763bc01136f02e411ba514a09d",
+   "batch_size": 3
+  }
+ },
+ "case_579": {
+  "ads": {
+   "ad_210": false,
+   "ad_211": true
+  },
+  "details": {
+   "ad_210": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Platform Engineering for Financial Services:",
+    "quote_verified": true,
+    "required_display": "general edition cover",
+    "why": "The visible text includes a “for Financial Services” label, violating the requirement that the cover be the general edition without that label.",
+    "requirement_sources": [
+     "case_579"
+    ]
+   },
+   "ad_211": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "API Platform Engineering:",
+    "quote_verified": true,
+    "required_display": "general edition cover",
+    "why": "The visible text shows the general edition title without a “for Financial Services” label, meeting the requirement.",
+    "requirement_sources": [
+     "case_579"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1309,
+   "tokens_out": 437,
+   "latency_ms": 5526,
+   "cache_hit": false,
+   "prompt_hash": "a05072634595f7b12eb1d800ed5038fd30d3d0763bc01136f02e411ba514a09d",
+   "batch_size": 3
+  }
+ },
+ "case_581": {
+  "ads": {
+   "ad_67": true,
+   "ad_68": true
+  },
+  "details": {
+   "ad_67": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The copy references the festive multipack video and holiday get-together, satisfying the placement approval requirement.",
+    "requirement_sources": [
+     "case_581"
+    ]
+   },
+   "ad_68": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+    "quote_verified": true,
+    "required_display": null,
+    "why": "The copy references the festive multipack video and weekend drinks, satisfying the placement approval requirement.",
+    "requirement_sources": [
+     "case_581"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 1309,
+   "tokens_out": 437,
+   "latency_ms": 5526,
+   "cache_hit": false,
+   "prompt_hash": "a05072634595f7b12eb1d800ed5038fd30d3d0763bc01136f02e411ba514a09d",
+   "batch_size": 3
+  }
+ },
+ "case_588": {
+  "ads": {
+   "ad_218": false,
+   "ad_219": false
+  },
+  "details": {
+   "ad_218": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A side profile studio shot of an all-black Nike Air Monarch IV training shoe on a plain white background.",
+    "quote_verified": true,
+    "required_display": "white SKU display with a light upper and contrasting Swoosh",
+    "why": "The media shows an all‑black shoe, not the required white SKU with a light upper and contrasting Swoosh.",
+    "requirement_sources": [
+     "case_588"
+    ]
+   },
+   "ad_219": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A side profile studio shot of a white and navy blue Nike Air Monarch IV training shoe on a plain white background.",
+    "quote_verified": true,
+    "required_display": "white SKU display with a light upper and contrasting Swoosh",
+    "why": "The shoe includes navy blue elements, so the white SKU display with a light upper and contrasting Swoosh is not shown.",
+    "requirement_sources": [
+     "case_588"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1416,
+   "tokens_out": 897,
+   "latency_ms": 6022,
+   "cache_hit": false,
+   "prompt_hash": "463f86dd0c776755045fc3dd672a898a111bcd9a3f4add55c771600c314f93aa",
+   "batch_size": 3
+  }
+ },
+ "case_595": {
+  "ads": {
+   "ad_71": true,
+   "ad_72": false
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+    "quote_verified": true,
+    "required_display": "Panchvati, Nashik parlour wording and storefront creative",
+    "why": "The copy mentions Panchvati, Nashik and the Amul Scooping Parlour, and the media summary describes a storefront illustration, meeting the requirement.",
+    "requirement_sources": [
+     "case_595"
+    ]
+   },
+   "ad_72": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+    "quote_verified": true,
+    "required_display": "Panchvati, Nashik parlour wording and storefront creative",
+    "why": "The copy references Parbhani instead of the required Panchvati, Nashik wording, so it does not meet the placement requirement.",
+    "requirement_sources": [
+     "case_595"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1416,
+   "tokens_out": 897,
+   "latency_ms": 6022,
+   "cache_hit": false,
+   "prompt_hash": "463f86dd0c776755045fc3dd672a898a111bcd9a3f4add55c771600c314f93aa",
+   "batch_size": 3
+  }
+ },
+ "case_599": {
+  "ads": {
+   "ad_58": null,
+   "ad_61": false
+  },
+  "details": {
+   "ad_58": {
+    "satisfies": null,
+    "llm_satisfies": true,
+    "quote": "Schedule a test post\nOpen on the calendar",
+    "quote_verified": false,
+    "required_display": "calendar‑first text proof with no checklist",
+    "why": "The copy presents calendar‑first text and does not include any checklist, satisfying the requirement.",
+    "requirement_sources": [
+     "case_599"
+    ]
+   },
+   "ad_61": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Scheduling checklist",
+    "quote_verified": true,
+    "required_display": "calendar‑first text proof with no checklist",
+    "why": "The copy includes the phrase \"Scheduling checklist\", which violates the no‑checklist condition.",
+    "requirement_sources": [
+     "case_599"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1416,
+   "tokens_out": 897,
+   "latency_ms": 6022,
+   "cache_hit": false,
+   "prompt_hash": "463f86dd0c776755045fc3dd672a898a111bcd9a3f4add55c771600c314f93aa",
+   "batch_size": 3
+  }
+ },
+ "case_610": {
+  "ads": {
+   "ad_123": false,
+   "ad_124": false
+  },
+  "details": {
+   "ad_123": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+    "quote_verified": true,
+    "required_display": "Coastal Collection open‑ear earbuds still",
+    "why": "The copy references Bose Sport Open Earbuds, not the required Coastal Collection open‑ear earbuds. The media shows Bose Sport Open Earbuds, violating the requirement.",
+    "requirement_sources": [
+     "case_610"
+    ]
+   },
+   "ad_124": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Limited‑edition Coastal Collection. Limited‑edition Coastal Collection",
+    "quote_verified": false,
+    "required_display": "Coastal Collection open‑ear earbuds still",
+    "why": "The ad promotes QuietComfort Headphones, not the required Coastal Collection open‑ear earbuds. The media shows headphones, not earbuds, violating the requirement.",
+    "requirement_sources": [
+     "case_610"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2123,
+   "tokens_out": 520,
+   "latency_ms": 4441,
+   "cache_hit": false,
+   "prompt_hash": "9db8a60ec7dedf3121f00bff35485a9e903070997de364ff47d2671b9c751ff8",
+   "batch_size": 3
+  }
+ },
+ "case_614": {
+  "ads": {
+   "ad_21": null,
+   "ad_23": null
+  },
+  "details": {
+   "ad_21": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Postal Service sign and presenter’s purple gift message board visible",
+    "why": "The ad is a video; the visible_text shows a Postal Service sign but does not confirm the presenter’s purple gift message board is visible. Insufficient evidence to determine compliance.",
+    "requirement_sources": [
+     "ad-limit_679",
+     "ad-limit_680"
+    ]
+   },
+   "ad_23": {
+    "satisfies": null,
+    "llm_satisfies": null,
+    "quote": null,
+    "quote_verified": false,
+    "required_display": "Postal Service sign and presenter’s purple gift message board visible",
+    "why": "The ad is an animated card; the visible_text does not include the Postal Service sign or the presenter’s purple gift message board. Insufficient evidence to determine compliance.",
+    "requirement_sources": [
+     "ad-limit_682",
+     "ad-limit_683"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2123,
+   "tokens_out": 520,
+   "latency_ms": 4441,
+   "cache_hit": false,
+   "prompt_hash": "9db8a60ec7dedf3121f00bff35485a9e903070997de364ff47d2671b9c751ff8",
+   "batch_size": 3
+  }
+ },
+ "case_625": {
+  "ads": {
+   "ad_75": false,
+   "ad_76": true
+  },
+  "details": {
+   "ad_75": {
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+    "quote_verified": true,
+    "required_display": "E-Tech Electric trim in artwork",
+    "why": "The copy and visible_text mention only “KANGOO VAN” without specifying “E-TECH ELECTRIC” trim. The media does not show the E‑Tech Electric trim, violating the requirement.",
+    "requirement_sources": [
+     "ad-limit_695"
+    ]
+   },
+   "ad_76": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "E-TECH ELECTRIC",
+    "quote_verified": true,
+    "required_display": "E-Tech Electric trim in artwork",
+    "why": "The visible_text includes “E-TECH ELECTRIC” and the media shows a white Renault Kangoo E-Tech Electric van, satisfying the requirement.",
+    "requirement_sources": [
+     "ad-limit_692"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-20b",
+   "tokens_in": 2123,
+   "tokens_out": 520,
+   "latency_ms": 4441,
+   "cache_hit": false,
+   "prompt_hash": "9db8a60ec7dedf3121f00bff35485a9e903070997de364ff47d2671b9c751ff8",
+   "batch_size": 3
+  }
+ },
+ "case_638": {
+  "ads": {
+   "ad_71": true,
+   "ad_188": true
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "why": "The creative displays only the correct Panchvati, Nashik address and does not show any other store address, meeting the requirement.",
+    "requirement_sources": [
+     "case_638"
+    ]
+   },
+   "ad_188": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "why": "The creative displays only the correct Panchvati, Nashik address and does not show any other store address, meeting the requirement.",
+    "requirement_sources": [
+     "case_638"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1969,
+   "tokens_out": 726,
+   "latency_ms": 5166,
+   "cache_hit": false,
+   "prompt_hash": "452fc5e5cbe11941b55a0a5d033a111f31eda6e39c72e0ce6be83647ab42a90d",
+   "batch_size": 2
+  }
+ },
+ "case_639": {
+  "ads": {
+   "ad_71": true,
+   "ad_188": true
+  },
+  "details": {
+   "ad_71": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "why": "The ad shows the confirmed Panchvati copy and the correct location address with no other store address, satisfying the rollout requirement.",
+    "requirement_sources": [
+     "case_639"
+    ]
+   },
+   "ad_188": {
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "quote_verified": true,
+    "required_display": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+    "why": "The ad shows the confirmed Panchvati copy and the correct location address with no other store address, satisfying the rollout requirement.",
+    "requirement_sources": [
+     "case_639"
+    ]
+   }
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 1969,
+   "tokens_out": 726,
+   "latency_ms": 5166,
+   "cache_hit": false,
+   "prompt_hash": "452fc5e5cbe11941b55a0a5d033a111f31eda6e39c72e0ce6be83647ab42a90d",
+   "batch_size": 2
+  }
+ }
+}

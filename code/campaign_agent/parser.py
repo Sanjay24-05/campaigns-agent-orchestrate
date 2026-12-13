@@ -228,6 +228,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--cases", default="")
     ap.add_argument("--batch", type=int, default=5)
+    ap.add_argument("--force", action="store_true", help="re-parse the given --cases even if already stored")
     a = ap.parse_args()
     ds = Dataset.load(CODE_DIR.parent / "dataset")
     reason_labels = json.loads((CODE_DIR / "labels" / "limit_reasons.json").read_text(encoding="utf-8"))
@@ -238,7 +239,7 @@ def main() -> int:
     if a.limit:
         reqs = reqs[:a.limit]
     store = json.loads(SLOTS_FILE.read_text(encoding="utf-8")) if SLOTS_FILE.exists() else {}
-    todo = [r for r in reqs if r["case_id"] not in store]
+    todo = [r for r in reqs if r["case_id"] not in store or (a.force and a.cases)]
     stats = {"ok": 0, "fallback": 0}
     lock = threading.Lock()
     chunks = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]

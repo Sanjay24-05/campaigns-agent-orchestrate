@@ -143,6 +143,13 @@ def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict], c
             add(t["report_id"], f"{ev.ad_id} in {ev.scope_id}: not used ({', '.join(t['tags'])}).")
         for lid in c.ad_cap_sources:
             add(lid, f"{ev.ad_id} in {ev.scope_id}: ad limit ${num(c.ad_cap) if c.ad_cap is not None else 'n/a'}.")
+    for ad, d in sorted((plan.clearance_details or {}).items(), key=lambda kv: id_num(kv[0])):
+        verdict = {True: "satisfies", False: "fails", None: "could not be verified against"}[d.get("satisfies")]
+        q = f" Visible: \"{d['quote'][:120]}\"." if d.get("quote_verified") and d.get("quote") else ""
+        add(ad, f"{ad} creative {verdict} the placement requirement.{q}")
+        for src in d.get("requirement_sources") or []:
+            if src != req["case_id"] and src in ds.all_ids:
+                add(src, f"Placement requirement applied to {ad}.")
     for comp in comparisons:
         if comp.get("comparison_id"):
             add(comp["comparison_id"], f"Completed comparison of {', '.join(comp['arms'])}.")

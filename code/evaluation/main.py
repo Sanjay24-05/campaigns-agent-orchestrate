@@ -222,7 +222,8 @@ def evaluate_case(raw: Raw, req: dict, row: dict, trace: list[dict] | None) -> d
                     rs.append(("FAIL", f"available_for_test_usd {c.get('available_for_test_usd')} != budget - rollout {avail:.2f}"))
                 if c.get("fits_budget") is True and float(c["estimated_cost_usd"]) > avail + 0.01:
                     rs.append(("FAIL", "fits_budget true but cost exceeds available"))
-    if re.search(r"\b(test|comparison|a/b)\b", req["question"], re.I) and not J["comparisons_json"]:
+    q_tests = re.sub(r"test[- ](drive|drives|mode)\b", "", req["question"], flags=re.I)
+    if re.search(r"\b(test|comparison|a/b)\b", q_tests, re.I) and not J["comparisons_json"]:
         rs.append(("WARN", "question mentions a test/comparison but none reported"))
     if not (row.get("rationale") or "").strip():
         rs.append(("FAIL", "empty rationale"))

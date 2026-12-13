@@ -29,6 +29,7 @@ class Plan:
     scope_caps: dict[str, float | None]
     ineligible_scopes: list[str]
     notes: list[str] = field(default_factory=list)
+    clearance_details: dict = field(default_factory=dict)
 
 
 def limit_reason_labels(row: dict, reason_labels: dict[str, list[str]]) -> set[str]:
@@ -122,8 +123,12 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
     slots = slots or {}
     reason_labels = reason_labels or {}
     clearance = clearance or {}
+    clear_details = clearance.get("details") if isinstance(clearance.get("details"), dict) else {}
     if "ads" in clearance and isinstance(clearance.get("ads"), dict):
         clearance = clearance["ads"]
+    # Decision CLEAR (participant, 2026-12-13): a verified "no" excludes; "unknown" is excluded only when
+    # another ad in the case is verified "yes"; with no verified ad, unknown ads stay eligible (flagged).
+    any_verified = any(v is True for v in clearance.values())
     as_of = req["as_of"]
     budget = float(req["budget_usd"])
     op = req["secondary_operator"]
@@ -157,8 +162,10 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
                 c.excluded_reason = f"secondary {ev.sec_rate:.2f}% fails {op} {limit:g}%"
             elif min_out is not None and (ev.outcomes or 0) < int(min_out):
                 c.excluded_reason = f"{ev.outcomes} confirmed outcomes below required minimum {int(min_out)}"
-            elif clearance.get(ad) is False or (ad in clearance and clearance[ad] is None):
+            elif clearance.get(ad) is False:
                 c.excluded_reason = "creative clearance not satisfied"
+            elif ad in clearance and clearance[ad] is None and any_verified:
+                c.excluded_reason = "creative clearance unverified while another ad is verified"
             else:
                 c.score = score(ev, req, slots)
                 if c.score is None:
@@ -169,11 +176,15 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
                 elif req["objective"] == "net_value" and c.score <= 0:
                     c.excluded_reason = "net value not positive"
             cap, ids, flags = ad_cap_for(ds, sid, ad, as_of, ev, reason_labels)
+            if ad in clearance and clearance[ad] is None and not any_verified:
+                flags = flags + ["creative clearance unverified (no ad verified); eligible by rule CLEAR"]
             c.ad_cap, c.ad_cap_sources, c.flags = cap, ids, flags
             cands.append(c)
 
     if slots.get("blocks") and (slots.get("_family") == "full_budget_blocks" or req["objective"] == "net_value"):
-        return _plan_blocks(cands, req, slots, budget, scope_caps, inel)
+        bp = _plan_blocks(cands, req, slots, budget, scope_caps, inel)
+        bp.clearance_details = clear_details
+        return bp
 
     # Greedy fill, ranked globally (R1-Q5b). Ties: more outcomes, less spend, numeric ad_id, numeric scope.
     live = [c for c in cands if c.excluded_reason is None]
@@ -205,7 +216,7 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
                 sc["used"] += room
     allocs = [{"ad_variant_id": c.ev.ad_id, "scope": {"scope_id": c.ev.scope_id}, "allocation_usd": num(c.allocation)}
               for c in live if c.allocation > EPS]
-    return Plan(cands, allocs, num(round(remaining, 2)), scope_caps, inel)
+    return Plan(cands, allocs, num(round(remaining, 2)), scope_caps, inel, clearance_details=clear_details)
 
 
 def num(x: float):

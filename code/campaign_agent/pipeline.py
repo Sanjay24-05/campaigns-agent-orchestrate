@@ -15,7 +15,7 @@ from .data import Dataset
 from .rows import HEADER, build_row
 from .testplan import feasibility, wants_test
 from .verify import verify_row
-from .writer import best_segment, facts, facts_hash
+from .writer import best_segment, facts, facts_hash, well_formed
 
 TRACE_DIR = CODE_DIR / "evaluation" / "traces"
 
@@ -63,16 +63,19 @@ def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list
            excluded={f"{c.ev.ad_id}/{c.ev.scope_id}": c.excluded_reason for c in plan.candidates if c.excluded_reason},
            flags=[f for c in plan.candidates for f in c.flags])
     w = ctx.get("writer", {}).get(req["case_id"]) or {}
-    stale = bool(w) and w.get("_facts_hash") != facts_hash(facts(ds, plan, req, slots))
+    stale = bool(w) and w.get("_facts_hash") != facts_hash(facts(ds, plan, req, slots, ctx.get("clearance", {}).get(req["case_id"])))
     if stale:  # plan changed since the text was written: fall back to templated text rather than mismatch
         tr.log("write:stale", reason="writer facts hash differs from current plan; using template text")
+        w = {}
+    elif w and well_formed(w):
+        tr.log("write:malformed", reason=well_formed(w) + "; using template text")
         w = {}
     llm_text = {"rationale": w.get("rationale"),
                 "comparisons": {f.get("comparison_id"): {"finding": f.get("finding")}
                                 for f in (w.get("comparison_findings") or []) if f.get("finding")}}
     proposed = []
     if wants_test(req, slots):
-        pt = w.get("proposed_test") or {}
+        pt = w.get("proposed_test") if isinstance(w.get("proposed_test"), dict) else {}
         fz = feasibility(req, slots, plan, ds.briefs.get(req["campaign_id"], ""))
         proposed.append({
             "status": "proposed", "comparison_id": None,
@@ -85,7 +88,7 @@ def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list
             **fz})
     creative = []
     seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations], set(plan.scope_caps), req["as_of"])
-    cr = w.get("creative") or {}
+    cr = w.get("creative") if isinstance(w.get("creative"), dict) else {}
     if cr.get("proposed_change") and cr.get("ad_variant_id") in ds.ads:
         rec = {"ad_variant_id": cr["ad_variant_id"], "element": cr.get("element") or "creative",
                "proposed_change": cr["proposed_change"], "reason": cr.get("reason")}
