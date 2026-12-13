@@ -1,0 +1,61 @@
+{
+ "id": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "summary": "A red snowflake-bordered video reveals a toy Country Home dollhouse in a living room setting under the Calico Critters logo.",
+ "visible_text": [
+  {
+   "text": "Calico Critters®",
+   "region": "top",
+   "y_pct": [
+    7,
+    14
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "Calico Critters®",
+   "region": "top",
+   "y_pct": [
+    7,
+    14
+   ],
+   "at": "00:03"
+  }
+ ],
+ "objects": [
+  "toy dollhouse",
+  "wooden-style logo plaque",
+  "snowflakes"
+ ],
+ "people": "none",
+ "background": "A blurred indoor living room framed by top and bottom red banners decorated with white snowflakes.",
+ "product_shown": "Calico Critters Country Home dollhouse",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Out-of-focus view of a red-roofed two-story toy dollhouse sitting on a table between red snowflake borders with the Calico Critters logo at the top."
+  },
+  {
+   "at": "00:03",
+   "scene": "Sharp close-up of the cream and beige Country Home dollhouse showing its balcony with toy figures, arched windows, and front door."
+  }
+ ],
+ "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "ad_ids": [
+  "ad_53",
+  "ad_51"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+   "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+   "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+   "media/red-bull/festive-plans-1-1141689365129194.mp4",
+   "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  ]
+ }
+}

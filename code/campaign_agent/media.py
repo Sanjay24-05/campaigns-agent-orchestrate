@@ -90,6 +90,7 @@ def main() -> int:
     ap.add_argument("--max-requests", type=int, default=17)
     ap.add_argument("--images-per-call", type=int, default=6)
     ap.add_argument("--videos-per-call", type=int, default=5)
+    ap.add_argument("--full-quota", action="store_true", help="use the provider's daily request limit without the safety margin")
     a = ap.parse_args()
     ds = Dataset.load(CODE_DIR.parent / "dataset")
     OUT.mkdir(exist_ok=True)
@@ -100,13 +101,31 @@ def main() -> int:
     todo = [m for m in sorted(by_media) if not out_path(m).exists()]
     imgs = [m for m in todo if m.lower().endswith((".jpg", ".jpeg", ".png"))]
     vids = [m for m in todo if m.lower().endswith(".mp4")]
+    # Priority: videos behind clearance cases, then credited-edit / A-B / peer-benchmark cases.
+    prio_ads: dict[str, int] = {}
+    try:
+        clear = json.loads((CODE_DIR / "cache" / "clearance.json").read_text(encoding="utf-8"))
+        for c in clear.values():
+            for ad in c.get("ads", {}):
+                prio_ads[ad] = 0
+        slots = json.loads((CODE_DIR / "cache" / "slots.json").read_text(encoding="utf-8"))
+        for cid, sl in slots.items():
+            if sl.get("_family") in ("credited_edit_ab", "ab_report_review", "peer_benchmark", "split_draft_test"):
+                for s_ in ds.scopes_by_case.get(cid, []):
+                    for d in ds.deliveries_by_scope.get(s_["scope_id"], []):
+                        prio_ads.setdefault(d["ad_id"], 1)
+    except (OSError, ValueError):
+        pass
+    vids.sort(key=lambda m: (min((prio_ads.get(ad, 2) for ad in by_media[m]), default=2), m))
     batches = [imgs[i:i + a.images_per_call] for i in range(0, len(imgs), a.images_per_call)]
     if ffmpeg():
         batches += [vids[i:i + a.videos_per_call] for i in range(0, len(vids), a.videos_per_call)]
     done = 0
     with tempfile.TemporaryDirectory() as td:
         for batch in batches[:a.max_requests]:
-            if not QUOTA.allows("gemini", MODEL, 20000):
+            from .llm import LIMITS
+            used = QUOTA._bucket("gemini", MODEL)["requests"]
+            if (used >= LIMITS[("gemini", MODEL)]["rpd"]) if a.full_quota else not QUOTA.allows("gemini", MODEL, 20000):
                 print("gemini daily quota guard reached", file=sys.stderr)
                 break
             QUOTA.pace("gemini", MODEL, 20000)

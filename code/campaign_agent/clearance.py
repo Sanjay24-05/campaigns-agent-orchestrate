@@ -55,8 +55,8 @@ def ad_sheet(ds: Dataset, ad: str) -> dict:
     md = media_desc(ds, ad)
     if md:
         sheet["media_summary"] = md.get("summary")
-        sheet["visible_text"] = [{"text": t.get("text"), "region": t.get("region"), "y_pct": t.get("y_pct")}
-                                 for t in (md.get("visible_text") or [])][:12]
+        sheet["visible_text"] = [{k: t.get(k) for k in ("text", "region", "y_pct", "at", "source") if t.get(k) is not None}
+                                 for t in (md.get("visible_text") or [])][:40]
         sheet["places"] = md.get("address_or_place_names")
     return sheet
 
@@ -89,6 +89,13 @@ def check_batch(items: list[dict], rot: int):
 
 
 def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--video-changed", action="store_true",
+                    help="re-check stored cases that gate an ad with video media (after new video descriptions/OCR)")
+    ap.add_argument("--batch", type=int, default=3)
+    ap.add_argument("--workers", type=int, default=3)
+    a = ap.parse_args()
     ds = Dataset.load(CODE_DIR.parent / "dataset")
     slots_all = json.loads((CODE_DIR / "cache" / "slots.json").read_text(encoding="utf-8"))
     rl = json.loads((CODE_DIR / "labels" / "limit_reasons.json").read_text(encoding="utf-8"))
@@ -96,9 +103,10 @@ def main() -> int:
     store = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     work_items = []
     for r in reqs:
-        if r["case_id"] in store:
-            continue
         g = requirements(ds, r, slots_all.get(r["case_id"], {}), rl)
+        has_video = any(".mp4" in (ds.ads[ad]["media_path"] or "") for ad in g)
+        if r["case_id"] in store and not (a.video_changed and has_video):
+            continue
         if g:
             work_items.append({"case_id": r["case_id"], "requirements": {ad: [x["text"][:400] for x in v] for ad, v in g.items()},
                                "_sources": {ad: [x["source"] for x in v] for ad, v in g.items()},
@@ -140,8 +148,8 @@ def main() -> int:
             OUT.write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
             print(f"{len(store)} cases checked", file=sys.stderr, flush=True)
 
-    chunks = [work_items[i:i + 3] for i in range(0, len(work_items), 3)]
-    with ThreadPoolExecutor(max_workers=3) as ex:
+    chunks = [work_items[i:i + a.batch] for i in range(0, len(work_items), a.batch)]
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
         list(ex.map(work, enumerate(chunks)))
     return 0
 

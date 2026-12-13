@@ -21,6 +21,7 @@ from .rows import analyzed_comparisons
 from .testplan import wants_test
 
 WRITER_FILE = CODE_DIR / "cache" / "writer.json"
+OCR_DIR = CODE_DIR / "media_ocr"
 MEDIA_DIR = CODE_DIR / "media_desc"
 
 
@@ -48,15 +49,26 @@ def best_segment(ds: Dataset, ad_ids: list[str], scope_ids: set[str], as_of: str
 
 
 def media_desc(ds: Dataset, ad_id: str) -> dict | None:
-    """Merged cached description(s) of an ad's asset(s); None when none is described yet."""
+    """Merged cached description(s) of an ad's asset(s): VLM description (media_desc/) plus OCR on-screen text
+    (media_ocr/), each visible_text line tagged source=vlm|ocr. None when neither exists yet.
+    The summary stays the VLM summary; an OCR-only asset gets a summary built from its first text lines."""
     a = ds.ads.get(ad_id)
     if not a or not a["media_path"]:
         return None
     descs = []
     for mp in [x.strip() for x in a["media_path"].splitlines() if x.strip()]:
-        p = MEDIA_DIR / (mp.replace("/", "__") + ".json")
-        if p.exists():
-            descs.append(json.loads(p.read_text(encoding="utf-8")))
+        name = mp.replace("/", "__") + ".json"
+        p, q = MEDIA_DIR / name, OCR_DIR / name
+        d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+        o = json.loads(q.read_text(encoding="utf-8")) if q.exists() else None
+        if d is None and o is None:
+            continue
+        if d is None:
+            lines = [t["text"] for t in o.get("visible_text") or []]
+            d = {"summary": ("On-screen text (OCR): " + " | ".join(lines[:6]))[:300] if lines else "", "frames": []}
+        d = dict(d, visible_text=[dict(t, source="vlm") for t in (d.get("visible_text") or [])]
+                 + [dict(t) for t in ((o or {}).get("visible_text") or [])])
+        descs.append(d)
     if not descs:
         return None
     if len(descs) == 1:

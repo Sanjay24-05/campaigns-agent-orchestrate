@@ -1,0 +1,482 @@
+{
+ "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+ "ad_ids": [
+  "ad_82",
+  "ad_84",
+  "ad_220"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "nazon",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    74,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ocery",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    77,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "amazon",
+   "at": "00:00",
+   "last_at": "00:14",
+   "y_pct": [
+    78,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "grocery",
+   "at": "00:00",
+   "last_at": "00:14",
+   "y_pct": [
+    80,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lowprkes",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    46,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "everydak",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    50,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Low prices,",
+   "at": "00:03",
+   "last_at": "00:04",
+   "y_pct": [
+    30,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "every day.",
+   "at": "00:03",
+   "last_at": "00:04",
+   "y_pct": [
+    36,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Spend less.",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    7,
+    15
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Smile more.",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    16,
+    23
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "nazon",
+     "score": 0.774,
+     "y_pct": [
+      74,
+      77
+     ]
+    },
+    {
+     "text": "ocery",
+     "score": 0.755,
+     "y_pct": [
+      77,
+      80
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.811,
+     "y_pct": [
+      78,
+      81
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.863,
+     "y_pct": [
+      80,
+      84
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "nazon",
+     "score": 0.765,
+     "y_pct": [
+      74,
+      78
+     ]
+    },
+    {
+     "text": "ocery",
+     "score": 0.828,
+     "y_pct": [
+      77,
+      80
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.85,
+     "y_pct": [
+      78,
+      82
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.87,
+     "y_pct": [
+      81,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2669,
+   "text": [
+    {
+     "text": "Lowprkes",
+     "score": 0.761,
+     "y_pct": [
+      46,
+      58
+     ]
+    },
+    {
+     "text": "everydak",
+     "score": 0.751,
+     "y_pct": [
+      50,
+      61
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.715,
+     "y_pct": [
+      78,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "amazon",
+     "score": 0.854,
+     "y_pct": [
+      19,
+      26
+     ]
+    },
+    {
+     "text": "Low prices,",
+     "score": 0.817,
+     "y_pct": [
+      30,
+      41
+     ]
+    },
+    {
+     "text": "every day.",
+     "score": 0.831,
+     "y_pct": [
+      36,
+      45
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.813,
+     "y_pct": [
+      65,
+      71
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.871,
+     "y_pct": [
+      68,
+      75
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "amazon",
+     "score": 0.821,
+     "y_pct": [
+      19,
+      26
+     ]
+    },
+    {
+     "text": "Low prices,",
+     "score": 0.806,
+     "y_pct": [
+      30,
+      41
+     ]
+    },
+    {
+     "text": "every day.",
+     "score": 0.823,
+     "y_pct": [
+      36,
+      45
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.644,
+     "y_pct": [
+      65,
+      71
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.867,
+     "y_pct": [
+      68,
+      75
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4900,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6700,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8895,
+   "text": []
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": []
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": []
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "Spend less.",
+     "score": 0.852,
+     "y_pct": [
+      7,
+      15
+     ]
+    },
+    {
+     "text": "Smile more.",
+     "score": 0.885,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.761,
+     "y_pct": [
+      60,
+      65
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.757,
+     "y_pct": [
+      66,
+      72
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Spend less.",
+     "score": 0.852,
+     "y_pct": [
+      7,
+      15
+     ]
+    },
+    {
+     "text": "Smile more.",
+     "score": 0.884,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.761,
+     "y_pct": [
+      60,
+      65
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.756,
+     "y_pct": [
+      66,
+      72
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Spend less.",
+     "score": 0.849,
+     "y_pct": [
+      7,
+      15
+     ]
+    },
+    {
+     "text": "Smile more.",
+     "score": 0.874,
+     "y_pct": [
+      16,
+      23
+     ]
+    },
+    {
+     "text": "amazon",
+     "score": 0.76,
+     "y_pct": [
+      60,
+      65
+     ]
+    },
+    {
+     "text": "grocery",
+     "score": 0.757,
+     "y_pct": [
+      66,
+      72
+     ]
+    }
+   ]
+  }
+ ]
+}

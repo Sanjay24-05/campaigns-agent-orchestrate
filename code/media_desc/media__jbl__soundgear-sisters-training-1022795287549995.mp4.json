@@ -1,0 +1,92 @@
+{
+ "id": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "summary": "A woman runs outdoors in a hydration vest wearing purple open-ear earbuds with caption text about training with her sister, followed by indoor and outdoor clips of the two sisters together.",
+ "visible_text": [
+  {
+   "text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+   "region": "middle",
+   "y_pct": [
+    50,
+    59
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+   "region": "middle",
+   "y_pct": [
+    50,
+    59
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "Signed up for a 5K with my runner sister... accidentally joined training camp",
+   "region": "middle",
+   "y_pct": [
+    50,
+    59
+   ],
+   "at": "00:03"
+  }
+ ],
+ "objects": [
+  "purple open-ear wireless earbuds",
+  "purple earbud charging case",
+  "black running vest",
+  "sunglasses",
+  "smartphone",
+  "signpost",
+  "traffic signal"
+ ],
+ "people": "Two young women (sisters) in athletic wear.",
+ "background": "A sunny tree-lined suburban street (00:00-00:03), a hotel or bedroom interior (00:04), and a commercial parking lot sidewalk (00:31).",
+ "product_shown": "JBL Soundgear purple open-ear wireless earbuds and charging case",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "A woman in a mauve workout set, black running vest, and purple earbuds jogs down a street looking back toward the camera."
+  },
+  {
+   "at": "00:00",
+   "scene": "The woman runs forward holding white-framed sunglasses and a smartphone while smiling."
+  },
+  {
+   "at": "00:01",
+   "scene": "She continues jogging along the residential street beneath green trees with the 5K training caption across the center."
+  },
+  {
+   "at": "00:03",
+   "scene": "She holds her smartphone up while jogging past houses on a sunny morning."
+  },
+  {
+   "at": "00:04",
+   "scene": "Both sisters stand indoors wearing purple open-ear earbuds, smiling and laughing as one holds a phone and the other holds a purple charging case."
+  },
+  {
+   "at": "00:31",
+   "scene": "The two sisters hug and smile outdoors on a sidewalk in front of a commercial sign and parking lot."
+  }
+ ],
+ "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "ad_ids": [
+  "ad_118",
+  "ad_120",
+  "ad_200",
+  "ad_201"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+   "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+   "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+   "media/red-bull/festive-plans-1-1141689365129194.mp4",
+   "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  ]
+ }
+}

@@ -17,12 +17,12 @@
    "tokens": 0
   },
   "gemini|gemini-4-hydrogen": {
-   "requests": 17,
-   "tokens": 139368
+   "requests": 20,
+   "tokens": 163433
   },
   "ollama|qwen2.5:7b": {
-   "requests": 68,
-   "tokens": 216018
+   "requests": 104,
+   "tokens": 313064
   }
  }
 }

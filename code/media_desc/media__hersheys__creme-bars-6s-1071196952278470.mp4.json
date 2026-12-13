@@ -1,0 +1,143 @@
+{
+ "id": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+ "summary": "Close-up shots of a manicured hand holding Hershey's Salted Caramel Creme and Affogato bars cut to women dancing inside a subway car.",
+ "visible_text": [
+  {
+   "text": "HERSHEY'S",
+   "region": "middle",
+   "y_pct": [
+    49,
+    61
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "Salted Caramel Creme",
+   "region": "middle",
+   "y_pct": [
+    58,
+    63
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "milk chocolate with salted caramel creme filling",
+   "region": "middle",
+   "y_pct": [
+    60,
+    65
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "HERSHEY'S",
+   "region": "middle",
+   "y_pct": [
+    50,
+    61
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "Salted Caramel Creme",
+   "region": "middle",
+   "y_pct": [
+    59,
+    64
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "milk chocolate with salted caramel creme filling",
+   "region": "middle",
+   "y_pct": [
+    61,
+    66
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "HERSHEY'S",
+   "region": "middle",
+   "y_pct": [
+    45,
+    57
+   ],
+   "at": "00:02"
+  },
+  {
+   "text": "Affogato",
+   "region": "middle",
+   "y_pct": [
+    54,
+    59
+   ],
+   "at": "00:02"
+  },
+  {
+   "text": "milk chocolate with espresso flavored caramel and vanilla creme filling",
+   "region": "middle",
+   "y_pct": [
+    56,
+    62
+   ],
+   "at": "00:02"
+  },
+  {
+   "text": "KING SIZE",
+   "region": "middle",
+   "y_pct": [
+    49,
+    53
+   ],
+   "at": "00:02"
+  }
+ ],
+ "objects": [
+  "Hershey's Salted Caramel Creme bar",
+  "Hershey's Affogato bar",
+  "subway car handrails",
+  "cooler door"
+ ],
+ "people": "A person's hand with long manicured nails (00:00-00:02) and three women dancing inside a train car (00:02).",
+ "background": "Blurred glass cooler doors at 00:00-00:02, followed by the interior of a brightly lit subway train car.",
+ "product_shown": "Hershey's Salted Caramel Creme and Hershey's Affogato King Size chocolate bars",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "A hand with black-and-pink nails holds up a Hershey's Salted Caramel Creme bar in front of a blurred glass door with a striped decal."
+  },
+  {
+   "at": "00:01",
+   "scene": "The hand tilts the Hershey's Salted Caramel Creme bar slightly in front of a blurred metallic cooler."
+  },
+  {
+   "at": "00:02",
+   "scene": "A hand with lilac nails holds a King Size Hershey's Affogato bar in front of blurred horizontal shelves."
+  },
+  {
+   "at": "00:02",
+   "scene": "Three women dance in the aisle of a subway car, led by a woman in a teal fringed top, grey sweatpants, and a black jacket."
+  }
+ ],
+ "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+ "ad_ids": [
+  "ad_128",
+  "ad_129",
+  "ad_209"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+   "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+   "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+   "media/red-bull/festive-plans-1-1141689365129194.mp4",
+   "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  ]
+ }
+}

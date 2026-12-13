@@ -17,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 CACHE = HERE / "judge_cache"
 UA = "campaign-evaluator/0.1"
 CHAIN = [("https://api.groq.com/openai/v1/chat/completions", "openai/gpt-oss-20b", "groq_api_key"),
+         ("https://api.groq.com/openai/v1/chat/completions", "openai/gpt-oss-120b", "groq_api_key"),
          ("https://api.groq.com/openai/v1/chat/completions", "qwen/qwen3.8-27b", "groq_api_key")]
 SYSTEM = """You audit marketing budget plans. For each case you get the plan's structured fields and its narrative
 (rationale, comparison findings). List narrative claims that contradict or are not supported by the structured
@@ -38,7 +39,8 @@ def _keys() -> dict:
 
 
 def _call(url, model, key, msgs):
-    body = {"model": model, "messages": msgs, "temperature": 0, "max_tokens": 1500,
+    body = {"model": model, "messages": msgs, "temperature": 0,
+            "max_tokens": 900 if "qwen3" in model else 1500,  # qwen3.8 on Groq: 1K output tokens/min
             "response_format": {"type": "json_object"}}
     if "gpt-oss" in model:
         body["reasoning_effort"] = "low"

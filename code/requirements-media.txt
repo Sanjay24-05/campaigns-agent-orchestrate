@@ -1,0 +1,2 @@
+# Only for regenerating media evidence (campaign_agent.ocr); not needed to reproduce output.csv
+rapidocr-onnxruntime==1.2.3

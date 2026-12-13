@@ -1,0 +1,56 @@
+{
+ "id": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "summary": "An animated exterior shot of the Cozy Cottage and animal figurines transitions to two children excitedly playing with the physical dollhouse at a table.",
+ "visible_text": [
+  {
+   "text": "Calico Critters®",
+   "region": "top",
+   "y_pct": [
+    21,
+    35
+   ],
+   "at": "00:00"
+  }
+ ],
+ "objects": [
+  "toy cottage dollhouse",
+  "animal figurines",
+  "trees",
+  "wooden fence",
+  "flower beds",
+  "white table"
+ ],
+ "people": "A young girl in a beige sweater and a young boy in a light green shirt.",
+ "background": "A bright green animated yard with blue sky at 00:00, followed by a sunlit white-walled playroom with curtained windows at 00:01.",
+ "product_shown": "Calico Critters Cozy Cottage dollhouse and animal figurines",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Several dressed animal figurines stand in front of the red-roofed Cozy Cottage on a grassy lawn with the Calico Critters logo overlaid on the left."
+  },
+  {
+   "at": "00:01",
+   "scene": "A girl and a boy sit at a white table smiling and reacting excitedly to the Cozy Cottage dollhouse placed between them."
+  }
+ ],
+ "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "ad_ids": [
+  "ad_52",
+  "ad_50",
+  "ad_159"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+   "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+   "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+   "media/red-bull/festive-plans-1-1141689365129194.mp4",
+   "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  ]
+ }
+}

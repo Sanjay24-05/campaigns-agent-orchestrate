@@ -39,8 +39,8 @@ for the full rules and the dated decision log.
 
 ## Setup
 
-Python 3.11+ (developed on 3.14). No third-party packages: only the standard library.
-`ffmpeg` is needed only to regenerate video keyframes.
+Python 3.11+ (developed on 3.14). Reproducing `output.csv` needs only the standard library.
+Regenerating media evidence also needs `ffmpeg`/`ffprobe` and, for the OCR pass, `pip install -r code/requirements-media.txt`.
 
 ```bash
 cp code/.env.example code/.env      # optional: only needed to call models live
@@ -73,7 +73,8 @@ To regenerate the LLM artifacts from scratch (uses free-tier quota; delete the m
 ```bash
 cd code
 python -m campaign_agent.labels     # labels/*.json   (review before use)
-python -m campaign_agent.media      # media_desc/*.json
+python -m campaign_agent.media      # media_desc/*.json (Gemini, batched)
+python -m campaign_agent.ocr        # media_ocr/*.json  (RapidOCR on video frames, local)
 python -m campaign_agent.parser     # cache/slots.json
 python -m campaign_agent.clearance  # cache/clearance.json
 python -m campaign_agent.writer     # cache/writer.json  (--local: Ollama only; --reverse / --shard i/n to split work)
@@ -112,8 +113,11 @@ claims that the structured fields do not support. Verdict per case: PASS / WARN 
   machine and stays in the chains only as a fail-fast member.
 - Creative clearance (rule CLEAR): an ad whose creative verifiably fails a placement requirement (verbatim quote
   checked in code) is excluded; an unverified ad is excluded only if another ad in the case is verified as meeting
-  it; otherwise unverified ads stay eligible and the case notes it. 18 of 28 videos have no description because the
-  Gemini daily quota ran out, so some verdicts are unverified.
+  it; otherwise unverified ads stay eligible and the case notes it.
+- Media evidence: all 60 images and 16 of 28 videos have a Gemini description; the other 12 videos were not described
+  because the Gemini free-tier daily quota ran out. Every video also has local OCR of its on-screen text (a frame
+  each second plus each reported segment boundary), merged with the description and tagged `source: vlm|ocr`;
+  for the 12 OCR-only videos, scenes without text (people, products, actions) are not described.
 - All free tier or local: actual cost $0. `evaluation/usage_report.md` lists calls and tokens per model and step.
 - Temperature 0 (and seed 42 where supported), but hosted models are not bit-for-bit deterministic. The committed
   cache makes reruns reproducible: same prompts → same cached responses → same `output.csv`.

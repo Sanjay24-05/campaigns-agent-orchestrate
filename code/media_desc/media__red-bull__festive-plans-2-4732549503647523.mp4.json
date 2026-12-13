@@ -1,0 +1,55 @@
+{
+ "id": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "summary": "A holiday cartoon features two winged people dancing with two reindeer under string lights, ending with a reindeer raising an open Red Bull can.",
+ "visible_text": [
+  {
+   "text": "dBull",
+   "region": "top",
+   "y_pct": [
+    12,
+    17
+   ],
+   "at": "00:02"
+  }
+ ],
+ "objects": [
+  "Red Bull can",
+  "holiday string lights",
+  "music notes",
+  "antler headband",
+  "sunglasses",
+  "jingle bells"
+ ],
+ "people": "Two cartoon winged people (a woman in a pink jacket and a man in a yellow sweater).",
+ "background": "A white backdrop decorated with string lights and floating musical notes.",
+ "product_shown": "Red Bull energy drink can",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Two winged people and two reindeer wearing holiday accessories dance together surrounded by musical notes."
+  },
+  {
+   "at": "00:02",
+   "scene": "A reindeer in the foreground lifts an open Red Bull can high with its hoof while the background dancers fade slightly."
+  }
+ ],
+ "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "ad_ids": [
+  "ad_70",
+  "ad_68"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+   "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+   "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+   "media/red-bull/festive-plans-1-1141689365129194.mp4",
+   "media/red-bull/festive-plans-2-4732549503647523.mp4"
+  ]
+ }
+}
