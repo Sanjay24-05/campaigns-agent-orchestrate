@@ -1,0 +1,134 @@
+{
+ "id": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+ "summary": "A Ramp graphic displays AI spend tracking UI cards over a blurred dark green background.",
+ "visible_text": [
+  {
+   "text": "ramp",
+   "region": "top",
+   "y_pct": [
+    5,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "AI costs.",
+   "region": "top",
+   "y_pct": [
+    15,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "Clearer ownership.",
+   "region": "top",
+   "y_pct": [
+    22,
+    30
+   ],
+   "at": null
+  },
+  {
+   "text": "See spend by team, project or key where available.",
+   "region": "middle",
+   "y_pct": [
+    32,
+    36
+   ],
+   "at": null
+  },
+  {
+   "text": "Opus 4.6",
+   "region": "middle",
+   "y_pct": [
+    53,
+    57
+   ],
+   "at": null
+  },
+  {
+   "text": "Highest spend",
+   "region": "middle",
+   "y_pct": [
+    57,
+    59
+   ],
+   "at": null
+  },
+  {
+   "text": "$884K spent this week",
+   "region": "middle",
+   "y_pct": [
+    56,
+    61
+   ],
+   "at": null
+  },
+  {
+   "text": "Claude Opus 4.6",
+   "region": "middle",
+   "y_pct": [
+    64,
+    67
+   ],
+   "at": null
+  },
+  {
+   "text": "$598,400",
+   "region": "middle",
+   "y_pct": [
+    64,
+    67
+   ],
+   "at": null
+  },
+  {
+   "text": "984M",
+   "region": "bottom",
+   "y_pct": [
+    77,
+    81
+   ],
+   "at": null
+  },
+  {
+   "text": "Total tokens consumed",
+   "region": "bottom",
+   "y_pct": [
+    81,
+    83
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "UI dashboard cards",
+  "progress bar"
+ ],
+ "people": "none",
+ "background": "dark green blurred gradient",
+ "product_shown": "Ramp AI cost management software UI",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+ "ad_ids": [
+  "ad_54",
+  "ad_56",
+  "ad_161",
+  "ad_160"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

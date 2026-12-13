@@ -1,0 +1,49 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "summary": "A dark red phone case with a DO logo materializes out of particles against a white background.",
+ "visible_text": [
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    52,
+    60
+   ],
+   "at": "00:02"
+  }
+ ],
+ "objects": [
+  "smartphone case"
+ ],
+ "people": "none",
+ "background": "Black screen transitioning to a plain light gray background",
+ "product_shown": "Burgundy leatherette smartphone case",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Solid black frame."
+  },
+  {
+   "at": "00:02",
+   "scene": "Close-up of the bottom corner of a burgundy phone case forming from particles, showing a circular cutout with a white logo."
+  }
+ ],
+ "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+ "ad_ids": [
+  "ad_32",
+  "ad_35"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+   "media/github/automate-release-notes-1123269653856922.mp4",
+   "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  ]
+ }
+}

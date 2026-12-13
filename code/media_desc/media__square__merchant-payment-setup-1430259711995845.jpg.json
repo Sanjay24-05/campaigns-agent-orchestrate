@@ -1,0 +1,54 @@
+{
+ "id": "media/square/merchant-payment-setup-1430259711995845.jpg",
+ "summary": "A split-layout Square ad with bold black headline text over a white top half and a motion-blurred photo of a busy deli counter checkout on the bottom half.",
+ "visible_text": [
+  {
+   "text": "Easy to set up.",
+   "region": "top",
+   "y_pct": [
+    15,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "Ready to sell.",
+   "region": "top",
+   "y_pct": [
+    22,
+    29
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "Square logo icon",
+  "POS tablet stand",
+  "payment card",
+  "tray of wrapped sandwiches and fries",
+  "cash",
+  "metal shelving"
+ ],
+ "people": "Two food service workers behind a counter and two customers in the foreground",
+ "background": "Solid white top section and warm-lit deli or sandwich shop interior below",
+ "product_shown": "Square point-of-sale hardware",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+ "ad_ids": [
+  "ad_110"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/square/merchant-payment-setup-1430259711995845.jpg",
+   "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+   "media/target/airpods-max-product-still-1136690552479592.jpg",
+   "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+   "media/target/apple-holiday-assortment-1332346628909092.jpg",
+   "media/target/apple-watch-series-12-1413050974101019.jpg"
+  ]
+ }
+}

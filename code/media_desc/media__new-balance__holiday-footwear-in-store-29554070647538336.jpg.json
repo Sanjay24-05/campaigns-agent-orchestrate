@@ -1,0 +1,70 @@
+{
+ "id": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+ "summary": "Three New Balance shopping bags with tissue paper sit beneath a discount headline and offer terms.",
+ "visible_text": [
+  {
+   "text": "NB",
+   "region": "top",
+   "y_pct": [
+    5,
+    11
+   ],
+   "at": null
+  },
+  {
+   "text": "Up to 40% off\nselect styles",
+   "region": "top",
+   "y_pct": [
+    18,
+    35
+   ],
+   "at": null
+  },
+  {
+   "text": "new balance",
+   "region": "middle",
+   "y_pct": [
+    56,
+    63
+   ],
+   "at": null
+  },
+  {
+   "text": "Offer is valid on newbalance.com and in participating stores from\nNovember 19, 2026 through December 28, 2026. Exclusions apply.\nCan't be applied to previous purchases or purchase of gift cards and\ncannot be redeemed for cash or used in combination with any other offer.",
+   "region": "bottom",
+   "y_pct": [
+    87,
+    96
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "white shopping bag",
+  "red shopping bag",
+  "grey shopping bag",
+  "tissue paper"
+ ],
+ "people": "none",
+ "background": "Beige studio backdrop.",
+ "product_shown": "New Balance retail shopping bags",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+ "ad_ids": [
+  "ad_95"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}

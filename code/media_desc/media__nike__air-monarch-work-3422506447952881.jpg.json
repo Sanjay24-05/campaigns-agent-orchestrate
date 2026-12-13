@@ -1,0 +1,53 @@
+{
+ "id": "media/nike/air-monarch-work-3422506447952881.jpg",
+ "summary": "A side profile studio shot of an all-black Nike Air Monarch IV training shoe on a plain white background.",
+ "visible_text": [
+  {
+   "text": "RCH",
+   "region": "middle",
+   "y_pct": [
+    38,
+    41
+   ],
+   "at": null
+  },
+  {
+   "text": "AIR",
+   "region": "bottom",
+   "y_pct": [
+    68,
+    70
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "sneaker",
+  "shoelaces",
+  "Nike Swoosh logo"
+ ],
+ "people": "none",
+ "background": "Plain solid white studio background with a subtle drop shadow beneath the shoe.",
+ "product_shown": "All-black Nike Air Monarch IV sneaker",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+ "ad_ids": [
+  "ad_96",
+  "ad_93",
+  "ad_218"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+   "media/nike/air-monarch-work-3422506447952881.jpg",
+   "media/nvidia/ai-factory-build-1713723466935127.jpg",
+   "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+   "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+   "media/postman/api-platform-guide-908447204974668.jpg"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+ "summary": "Polaroid-style photos displaying a Chagee milk tea cup with cocoa dusting and swirled tea on a textured off-white background.",
+ "visible_text": [
+  {
+   "text": "CHAGEE",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "layered, creamy, indulgent",
+   "region": "top",
+   "y_pct": [
+    15,
+    26
+   ],
+   "at": null
+  },
+  {
+   "text": "Silky cap & cocoa dusting",
+   "region": "top",
+   "y_pct": [
+    26,
+    33
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    50,
+    53
+   ],
+   "at": null
+  },
+  {
+   "text": "Da Hong Pao tea",
+   "region": "bottom",
+   "y_pct": [
+    67,
+    72
+   ],
+   "at": null
+  },
+  {
+   "text": "tiramisu Base",
+   "region": "bottom",
+   "y_pct": [
+    75,
+    80
+   ],
+   "at": null
+  },
+  {
+   "text": "tea'ramisu Da Hong Pao Milk tea with Cap",
+   "region": "bottom",
+   "y_pct": [
+    83,
+    93
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "tea cup",
+  "polaroid frames"
+ ],
+ "people": "none",
+ "background": "Textured off-white paper",
+ "product_shown": "tea'ramisu Da Hong Pao Milk tea with Cap",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+ "ad_ids": [
+  "ad_106"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ]
+ }
+}

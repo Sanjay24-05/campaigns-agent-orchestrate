@@ -1,0 +1,71 @@
+{
+ "id": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+ "summary": "Two workers unload crates from the illuminated cargo area of a white Ford E-Transit Custom van on an evening street above a black promotional banner.",
+ "visible_text": [
+  {
+   "text": "CLOCK IN, FULLY CHARGED",
+   "region": "bottom",
+   "y_pct": [
+    54,
+    81
+   ],
+   "at": null
+  },
+  {
+   "text": "Discover more today",
+   "region": "bottom",
+   "y_pct": [
+    84,
+    88
+   ],
+   "at": null
+  },
+  {
+   "text": "ALL-ELECTRIC FORD E-TRANSIT® CUSTOM™",
+   "region": "bottom",
+   "y_pct": [
+    90,
+    96
+   ],
+   "at": null
+  },
+  {
+   "text": "READY SET Ford™",
+   "region": "bottom",
+   "y_pct": [
+    91,
+    96
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "white commercial electric van",
+  "open rear van doors",
+  "stacked plastic crates",
+  "storefront entrance",
+  "metal street pole"
+ ],
+ "people": "two workers unloading a crate behind the van and an indistinct figure inside the lit shop",
+ "background": "dimly lit urban street outside a storefront in the upper half and a solid black banner in the lower half",
+ "product_shown": "All-Electric Ford E-Transit Custom van",
+ "address_or_place_names": [],
+ "cta_shown": "Discover more today",
+ "frames": [],
+ "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+ "ad_ids": [
+  "ad_78"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/draftkings/football-season-app-1321092556798997.jpg",
+   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+   "media/flipkart/apparel-first-order-2747340085716616.jpg",
+   "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+   "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+   "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+  ]
+ }
+}

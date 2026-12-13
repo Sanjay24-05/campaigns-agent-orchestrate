@@ -1,0 +1,47 @@
+{
+ "id": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+ "summary": "A woman holding a cordless drill stands with crossed arms in front of a white dresser while a young child plays with wooden blocks on the floor behind her.",
+ "visible_text": [
+  {
+   "text": "Anchoring furniture keeps homes safer",
+   "region": "top",
+   "y_pct": [
+    14,
+    24
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "cordless drill",
+  "white dresser",
+  "table lamp",
+  "colorful wooden blocks"
+ ],
+ "people": "Black woman wearing a red cardigan and a young child sitting on the floor",
+ "background": "plain light gray studio wall and floor",
+ "product_shown": "White chest of drawers",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+ "ad_ids": [
+  "ad_02",
+  "ad_01",
+  "ad_143",
+  "ad_144",
+  "ad_213"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+   "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+   "media/ikea/free-kit-family-context-1336231831609815.jpg",
+   "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+  ]
+ }
+}

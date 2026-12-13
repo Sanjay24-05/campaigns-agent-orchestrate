@@ -15,7 +15,7 @@ from .data import Dataset
 from .rows import HEADER, build_row
 from .testplan import feasibility, wants_test
 from .verify import verify_row
-from .writer import best_segment
+from .writer import best_segment, facts, facts_hash
 
 TRACE_DIR = CODE_DIR / "evaluation" / "traces"
 
@@ -63,6 +63,10 @@ def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list
            excluded={f"{c.ev.ad_id}/{c.ev.scope_id}": c.excluded_reason for c in plan.candidates if c.excluded_reason},
            flags=[f for c in plan.candidates for f in c.flags])
     w = ctx.get("writer", {}).get(req["case_id"]) or {}
+    stale = bool(w) and w.get("_facts_hash") != facts_hash(facts(ds, plan, req, slots))
+    if stale:  # plan changed since the text was written: fall back to templated text rather than mismatch
+        tr.log("write:stale", reason="writer facts hash differs from current plan; using template text")
+        w = {}
     llm_text = {"rationale": w.get("rationale"),
                 "comparisons": {f.get("comparison_id"): {"finding": f.get("finding")}
                                 for f in (w.get("comparison_findings") or []) if f.get("finding")}}

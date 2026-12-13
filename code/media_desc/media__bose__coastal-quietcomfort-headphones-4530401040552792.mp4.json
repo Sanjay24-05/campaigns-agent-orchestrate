@@ -1,0 +1,80 @@
+{
+ "id": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "summary": "A Bose ad showcasing light blue limited-edition headphones, earbuds, and a woman wearing the headphones.",
+ "visible_text": [
+  {
+   "text": "BOSE",
+   "region": "top",
+   "y_pct": [
+    2,
+    6
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "COASTAL",
+   "region": "bottom",
+   "y_pct": [
+    73,
+    80
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "LIMITED-EDITION COLLECTION",
+   "region": "bottom",
+   "y_pct": [
+    80,
+    83
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "BOSE",
+   "region": "top",
+   "y_pct": [
+    2,
+    6
+   ],
+   "at": "00:01"
+  }
+ ],
+ "objects": [
+  "over-ear headphones",
+  "earbuds",
+  "charging cases",
+  "denim jacket",
+  "rings"
+ ],
+ "people": "young woman wearing headphones and a denim jacket",
+ "background": "blue gradient studio backdrop with reflective surface",
+ "product_shown": "Bose Coastal limited-edition headphones and earbuds",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Light blue headphones and stacked earbud cases on a reflective blue surface."
+  },
+  {
+   "at": "00:01",
+   "scene": "Front portrait of a woman in a denim jacket wearing light blue headphones."
+  }
+ ],
+ "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "ad_ids": [
+  "ad_124",
+  "ad_126"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+   "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+   "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+   "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+   "media/cursor/demo-first-review-1533986461599660.mp4"
+  ]
+ }
+}

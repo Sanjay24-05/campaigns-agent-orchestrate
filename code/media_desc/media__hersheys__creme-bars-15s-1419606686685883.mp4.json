@@ -1,0 +1,67 @@
+{
+ "id": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+ "summary": "A blonde woman riding a crowded subway train takes a Hershey's chocolate bar from her bag and eats it.",
+ "visible_text": [
+  {
+   "text": "HERSHEY'S",
+   "region": "bottom",
+   "y_pct": [
+    82,
+    94
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "HERSHEY'S",
+   "region": "middle",
+   "y_pct": [
+    40,
+    48
+   ],
+   "at": "00:01"
+  }
+ ],
+ "objects": [
+  "chocolate bar",
+  "black shoulder bag",
+  "glasses",
+  "subway handrails"
+ ],
+ "people": "A young blonde woman in a yellow sweater and black skirt, surrounded by subway passengers",
+ "background": "Interior of a moving subway car with other commuters",
+ "product_shown": "Hershey's chocolate bar",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Woman standing on a subway pulls a Hershey's bar out of her black shoulder bag."
+  },
+  {
+   "at": "00:01",
+   "scene": "She holds up the wrapped Hershey's bar and looks at it."
+  },
+  {
+   "at": "00:02",
+   "scene": "Extreme close-up of a bitten creme-filled chocolate bar near her face, followed by a wider shot of her holding the bar on the train."
+  }
+ ],
+ "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+ "ad_ids": [
+  "ad_130",
+  "ad_127",
+  "ad_183",
+  "ad_208"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+   "media/github/automate-release-notes-1123269653856922.mp4",
+   "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  ]
+ }
+}

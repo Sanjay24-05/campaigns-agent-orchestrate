@@ -1,0 +1,56 @@
+{
+ "id": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+ "summary": "A woman with braided hair slides a textured beige NVIDIA server module into a tall dark data center rack.",
+ "visible_text": [
+  {
+   "text": "NVIDIA",
+   "region": "top",
+   "y_pct": [
+    7,
+    14
+   ],
+   "at": null
+  },
+  {
+   "text": "NVIDIA",
+   "region": "middle",
+   "y_pct": [
+    43,
+    50
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "server rack",
+  "server modules",
+  "earbud",
+  "hoop earring",
+  "headband"
+ ],
+ "people": "Woman with long reddish-brown braided hair wearing a black long-sleeve top, black headband, green earbud, and gold hoop earring",
+ "background": "Dark metal server rack filled with horizontal black server blades.",
+ "product_shown": "NVIDIA data center server modules",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+ "ad_ids": [
+  "ad_49",
+  "ad_46",
+  "ad_158",
+  "ad_157"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+   "media/nike/air-monarch-work-3422506447952881.jpg",
+   "media/nvidia/ai-factory-build-1713723466935127.jpg",
+   "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+   "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+   "media/postman/api-platform-guide-908447204974668.jpg"
+  ]
+ }
+}

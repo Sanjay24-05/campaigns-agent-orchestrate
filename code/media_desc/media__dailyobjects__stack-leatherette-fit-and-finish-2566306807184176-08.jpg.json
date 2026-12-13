@@ -1,0 +1,62 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+ "summary": "Three smartphones wearing navy blue, maroon, and black leatherette cases rest face-down on a round red pedestal table.",
+ "visible_text": [
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    35,
+    37
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    45,
+    48
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    54,
+    56
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "three smartphones",
+  "three phone cases",
+  "round red pedestal table"
+ ],
+ "people": "none",
+ "background": "plain off-white studio background",
+ "product_shown": "Navy blue, maroon, and black leatherette phone cases",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

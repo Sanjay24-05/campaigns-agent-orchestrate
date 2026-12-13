@@ -1,0 +1,115 @@
+{
+ "id": "media/target/apple-watch-series-12-1413050974101019.jpg",
+ "summary": "A product ad for Apple Watch Series 12 showing two views of the dark watch with a mesh band—one highlighting the rear optical sensors and the other displaying a heart rate screen.",
+ "visible_text": [
+  {
+   "text": "New",
+   "region": "top",
+   "y_pct": [
+    0,
+    6
+   ],
+   "at": null
+  },
+  {
+   "text": "The most accurate",
+   "region": "top",
+   "y_pct": [
+    13,
+    18
+   ],
+   "at": null
+  },
+  {
+   "text": "heart rate sensing",
+   "region": "top",
+   "y_pct": [
+    18,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "in a wearable.",
+   "region": "top",
+   "y_pct": [
+    22,
+    26
+   ],
+   "at": null
+  },
+  {
+   "text": "10:09",
+   "region": "middle",
+   "y_pct": [
+    33,
+    35
+   ],
+   "at": null
+  },
+  {
+   "text": "62",
+   "region": "middle",
+   "y_pct": [
+    38,
+    40
+   ],
+   "at": null
+  },
+  {
+   "text": "BPM",
+   "region": "middle",
+   "y_pct": [
+    40,
+    42
+   ],
+   "at": null
+  },
+  {
+   "text": "WATCH SERIES 12",
+   "region": "bottom",
+   "y_pct": [
+    64,
+    67
+   ],
+   "at": null
+  },
+  {
+   "text": "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy",
+   "region": "bottom",
+   "y_pct": [
+    70,
+    75
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "red New badge",
+  "two Apple Watch Series 12 units with Milanese loop bands",
+  "Apple logo"
+ ],
+ "people": "none",
+ "background": "Light off-white solid background",
+ "product_shown": "Apple Watch Series 12",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+ "ad_ids": [
+  "ad_09",
+  "ad_145"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/square/merchant-payment-setup-1430259711995845.jpg",
+   "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+   "media/target/airpods-max-product-still-1136690552479592.jpg",
+   "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+   "media/target/apple-holiday-assortment-1332346628909092.jpg",
+   "media/target/apple-watch-series-12-1413050974101019.jpg"
+  ]
+ }
+}

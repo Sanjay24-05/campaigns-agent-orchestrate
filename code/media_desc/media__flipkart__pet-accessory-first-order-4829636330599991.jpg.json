@@ -1,0 +1,34 @@
+{
+ "id": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "summary": "A product photograph features a red circular waist-twisting exercise disc with textured footprint patterns and small gray magnetic nodes on a white background.",
+ "visible_text": [],
+ "objects": [
+  "red circular plastic waist twister disc",
+  "white base ring",
+  "textured acupressure dots",
+  "gray magnetic nodes"
+ ],
+ "people": "none",
+ "background": "plain white background",
+ "product_shown": "red acupressure waist twisting exercise disc",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+ "ad_ids": [
+  "ad_86",
+  "ad_90"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/draftkings/football-season-app-1321092556798997.jpg",
+   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+   "media/flipkart/apparel-first-order-2747340085716616.jpg",
+   "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+   "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+   "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+  ]
+ }
+}

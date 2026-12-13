@@ -43,7 +43,7 @@ LIMITS = {
 SAFETY = 0.92
 
 CHAINS = {
-    "parse": [("groq", "openai/gpt-oss-20b"), ("groq", "qwen/qwen3.8-27b"), ("groq", "openai/gpt-oss-120b"),
+    "parse": [("groq", "openai/gpt-oss-20b"), ("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"),
               ("github", "openai/gpt-4o-mini"), ("ollama", "qwen2.5:7b")],
     "write": [("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"), ("groq", "openai/gpt-oss-20b"),
               ("github", "openai/gpt-4o-mini"),
@@ -114,7 +114,7 @@ class Quota:
                 win = [(t, n) for t, n in self._recent.get(key, []) if now - t < 60]
                 self._recent[key] = win
                 over_r = lim["rpm"] and len(win) + 1 > lim["rpm"]
-                over_t = lim["tpm"] and sum(n for _, n in win) + est_tokens > lim["tpm"] * SAFETY
+                over_t = lim["tpm"] and sum(n for _, n in win) + est_tokens > lim["tpm"]
                 if not (over_r or over_t) or not win:
                     win.append((now, est_tokens))  # reservation; replaced by actual on record()
                     return
@@ -162,7 +162,7 @@ def _post(url: str, body: dict, headers: dict, timeout: int = 180) -> dict:
 
 def _est_tokens(messages, max_tokens) -> int:
     chars = sum(len(m["content"]) if isinstance(m["content"], str) else 2000 for m in messages)
-    return chars // 4 + min(max_tokens, 1000)  # realistic; 429s are still backed off
+    return chars // 4 + min(max_tokens, 600)  # realistic; 429s are still backed off
 
 
 def _call_openai(provider, model, messages, schema, max_tokens):
@@ -268,12 +268,14 @@ def call_one(provider: str, model: str, messages: list[dict], schema: dict | Non
 
 
 def rotated(step: str, k: int) -> list[tuple[str, str]]:
-    """Rotate the leading Groq models of a chain so parallel workers use separate quota pools."""
+    """Rotate the leading Groq models of a chain so parallel workers use separate quota pools.
+    qwen3.8 (1K output tokens/min) only leads for short outputs, so parse/write keep it last."""
     ch = CHAINS[step]
-    g = [x for x in ch if x[0] == "groq"]
+    g = [x for x in ch if x[0] == "groq" and "qwen3" not in x[1]]
+    q = [x for x in ch if x[0] == "groq" and "qwen3" in x[1]]
     rest = [x for x in ch if x[0] != "groq"]
     k %= max(len(g), 1)
-    return g[k:] + g[:k] + rest
+    return g[k:] + g[:k] + q + rest
 
 
 def call_chain(step: str, messages: list[dict], schema: dict | None = None, max_tokens: int = 1500,

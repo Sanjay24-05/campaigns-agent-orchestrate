@@ -1,0 +1,52 @@
+{
+ "id": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "summary": "A white Renault Kangoo E-Tech Electric van is parked outdoors next to blue and green buildings under a clear sky.",
+ "visible_text": [
+  {
+   "text": "RENAULT KANGOO",
+   "region": "top",
+   "y_pct": [
+    15,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "E-TECH ELECTRIC",
+   "region": "top",
+   "y_pct": [
+    18,
+    22
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "white van",
+  "buildings",
+  "Renault logo"
+ ],
+ "people": "none",
+ "background": "outdoor street with blue and green buildings and blue sky",
+ "product_shown": "Renault Kangoo E-Tech Electric van",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+ "ad_ids": [
+  "ad_76",
+  "ad_80"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

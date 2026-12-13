@@ -1,0 +1,112 @@
+{
+ "id": "media/postman/api-platform-guide-908447204974668.jpg",
+ "summary": "A Postman promotional graphic featuring a headline about taming API sprawl, a 'Read the guide' button, and an ebook titled 'API Platform Engineering'.",
+ "visible_text": [
+  {
+   "text": "POSTMAN",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "A faster way to tame API sprawl.",
+   "region": "top",
+   "y_pct": [
+    20,
+    38
+   ],
+   "at": null
+  },
+  {
+   "text": "Platform engineering tips for a growing API footprint.",
+   "region": "middle",
+   "y_pct": [
+    46,
+    70
+   ],
+   "at": null
+  },
+  {
+   "text": "POSTMAN",
+   "region": "middle",
+   "y_pct": [
+    46,
+    48
+   ],
+   "at": null
+  },
+  {
+   "text": "API Platform Engineering:",
+   "region": "middle",
+   "y_pct": [
+    51,
+    54
+   ],
+   "at": null
+  },
+  {
+   "text": "From API Sprawl to Governed by Default",
+   "region": "middle",
+   "y_pct": [
+    55,
+    60
+   ],
+   "at": null
+  },
+  {
+   "text": "Read the guide",
+   "region": "bottom",
+   "y_pct": [
+    79,
+    82
+   ],
+   "at": null
+  },
+  {
+   "text": "$",
+   "region": "bottom",
+   "y_pct": [
+    81,
+    84
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "Postman logo",
+  "orange CTA button",
+  "ebook mockup",
+  "illustrated bank icon",
+  "illustrated coin",
+  "illustrated bar chart"
+ ],
+ "people": "none",
+ "background": "Soft peach-to-white diagonal gradient background.",
+ "product_shown": "Postman guide 'API Platform Engineering: From API Sprawl to Governed by Default'",
+ "address_or_place_names": [],
+ "cta_shown": "Read the guide",
+ "frames": [],
+ "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+ "ad_ids": [
+  "ad_27",
+  "ad_24",
+  "ad_150",
+  "ad_149",
+  "ad_211"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+   "media/nike/air-monarch-work-3422506447952881.jpg",
+   "media/nvidia/ai-factory-build-1713723466935127.jpg",
+   "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+   "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+   "media/postman/api-platform-guide-908447204974668.jpg"
+  ]
+ }
+}

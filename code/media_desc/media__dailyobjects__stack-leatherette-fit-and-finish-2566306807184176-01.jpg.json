@@ -1,0 +1,106 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+ "summary": "Multiple colored leatherette phone cases arranged diagonally on a plain white background.",
+ "visible_text": [
+  {
+   "text": "Stack Leatherette",
+   "region": "top",
+   "y_pct": [
+    12,
+    16
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "top",
+   "y_pct": [
+    12,
+    15
+   ],
+   "at": null
+  },
+  {
+   "text": "A Finer Way To Stack",
+   "region": "top",
+   "y_pct": [
+    17,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    64,
+    67
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    67,
+    70
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    70,
+    73
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    79,
+    82
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    90,
+    93
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphones",
+  "phone cases"
+ ],
+ "people": "none",
+ "background": "Plain white studio background",
+ "product_shown": "Stack Leatherette phone cases",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ]
+ }
+}

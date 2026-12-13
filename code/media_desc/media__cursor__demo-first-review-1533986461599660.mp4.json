@@ -1,0 +1,49 @@
+{
+ "id": "media/cursor/demo-first-review-1533986461599660.mp4",
+ "summary": "A man in a dark sweater sits at a desk using a laptop and speaking in an office setting.",
+ "visible_text": [],
+ "objects": [
+  "laptop",
+  "wooden desk",
+  "chalkboard",
+  "framed pictures",
+  "potted plants",
+  "books"
+ ],
+ "people": "man in a dark navy sweater",
+ "background": "office wall with chalkboard, framed art, shelves, and houseplants",
+ "product_shown": "none",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Man sits at a desk behind an open dark laptop, looking at the screen."
+  },
+  {
+   "at": "00:02",
+   "scene": "Man continues looking at the laptop from across the desk."
+  },
+  {
+   "at": "00:03",
+   "scene": "Close-up of the man looking down at the screen while speaking."
+  }
+ ],
+ "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+ "ad_ids": [
+  "ad_136",
+  "ad_137",
+  "ad_207"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+   "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+   "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+   "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+   "media/cursor/demo-first-review-1533986461599660.mp4"
+  ]
+ }
+}

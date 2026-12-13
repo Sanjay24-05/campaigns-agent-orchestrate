@@ -1,0 +1,41 @@
+{
+ "id": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+ "summary": "A cluster of metallic purple and gold balloons appears on a plain white background.",
+ "visible_text": [
+  {
+   "text": "s-100891401",
+   "region": "bottom",
+   "y_pct": [
+    93,
+    97
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "purple balloons",
+  "gold balloons"
+ ],
+ "people": "none",
+ "background": "Plain white.",
+ "product_shown": "Metallic purple and gold balloons",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+ "ad_ids": [
+  "ad_88"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}

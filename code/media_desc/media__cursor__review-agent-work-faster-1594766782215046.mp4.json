@@ -1,0 +1,48 @@
+{
+ "id": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+ "summary": "Two men in sweaters sit indoors having a conversation across a desk.",
+ "visible_text": [],
+ "objects": [
+  "wooden desk",
+  "framed artwork",
+  "chalkboard"
+ ],
+ "people": "Two young men wearing casual crewneck sweaters",
+ "background": "Office or studio room with framed wall art and a chalkboard",
+ "product_shown": "none",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "A man in an olive green sweater sits at a desk, smiling and looking right."
+  },
+  {
+   "at": "00:02",
+   "scene": "The same man continues speaking while looking toward the right."
+  },
+  {
+   "at": "00:03",
+   "scene": "Close-up of a second man in a dark sweater speaking."
+  }
+ ],
+ "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+ "ad_ids": [
+  "ad_138",
+  "ad_135",
+  "ad_186",
+  "ad_185",
+  "ad_206"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+   "media/github/automate-release-notes-1123269653856922.mp4",
+   "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  ]
+ }
+}

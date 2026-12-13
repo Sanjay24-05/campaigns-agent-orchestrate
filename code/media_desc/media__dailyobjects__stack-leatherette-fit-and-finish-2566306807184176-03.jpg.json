@@ -1,0 +1,46 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+ "summary": "A woman in dark business attire holding a burgundy leatherette phone case.",
+ "visible_text": [
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    56,
+    59
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphone",
+  "phone case",
+  "watch",
+  "ring"
+ ],
+ "people": "Woman wearing a black blazer and dark trousers",
+ "background": "Dark minimalist indoor setting",
+ "product_shown": "Burgundy leatherette phone case",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_34",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ]
+ }
+}

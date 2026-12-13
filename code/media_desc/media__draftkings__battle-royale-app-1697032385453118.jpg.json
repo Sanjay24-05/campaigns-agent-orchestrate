@@ -1,0 +1,100 @@
+{
+ "id": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+ "summary": "A dark graphic featuring metallic scales introduces DraftKings' Battle Royale game alongside NFL partner branding and responsible gambling disclaimers.",
+ "visible_text": [
+  {
+   "text": "INTRODUCING",
+   "region": "top",
+   "y_pct": [
+    19,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "BATTLE ROYALE",
+   "region": "middle",
+   "y_pct": [
+    34,
+    53
+   ],
+   "at": null
+  },
+  {
+   "text": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+   "region": "middle",
+   "y_pct": [
+    62,
+    69
+   ],
+   "at": null
+  },
+  {
+   "text": "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+   "region": "bottom",
+   "y_pct": [
+    69,
+    73
+   ],
+   "at": null
+  },
+  {
+   "text": "DRAFT KINGS",
+   "region": "middle",
+   "y_pct": [
+    64,
+    68
+   ],
+   "at": null
+  },
+  {
+   "text": "NFL",
+   "region": "middle",
+   "y_pct": [
+    65,
+    67
+   ],
+   "at": null
+  },
+  {
+   "text": "Official Daily Fantasy Partner of the NFL",
+   "region": "bottom",
+   "y_pct": [
+    68,
+    70
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "orange crown icon",
+  "orange horizontal banner",
+  "DraftKings logo",
+  "NFL shield logo"
+ ],
+ "people": "none",
+ "background": "black textured scale pattern",
+ "product_shown": "DraftKings Battle Royale daily fantasy game",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+ "ad_ids": [
+  "ad_66",
+  "ad_63",
+  "ad_165",
+  "ad_164"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

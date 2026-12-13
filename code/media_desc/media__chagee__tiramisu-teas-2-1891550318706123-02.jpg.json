@@ -1,0 +1,140 @@
+{
+ "id": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+ "summary": "A framed photo showing two layered Chagee matcha lattes with ingredient callouts on a textured off-white background.",
+ "visible_text": [
+  {
+   "text": "CHAGEE",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "① tea'ramisu Matcha Latte",
+   "region": "top",
+   "y_pct": [
+    14,
+    20
+   ],
+   "at": null
+  },
+  {
+   "text": "(earthy, creamy, smooth)",
+   "region": "top",
+   "y_pct": [
+    20,
+    23
+   ],
+   "at": null
+  },
+  {
+   "text": "tiramisu base",
+   "region": "middle",
+   "y_pct": [
+    30,
+    35
+   ],
+   "at": null
+  },
+  {
+   "text": "①",
+   "region": "middle",
+   "y_pct": [
+    40,
+    42
+   ],
+   "at": null
+  },
+  {
+   "text": "②",
+   "region": "middle",
+   "y_pct": [
+    44,
+    46
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    49,
+    52
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    53,
+    56
+   ],
+   "at": null
+  },
+  {
+   "text": "Matcha tea base",
+   "region": "bottom",
+   "y_pct": [
+    66,
+    71
+   ],
+   "at": null
+  },
+  {
+   "text": "Silky cap",
+   "region": "bottom",
+   "y_pct": [
+    73,
+    79
+   ],
+   "at": null
+  },
+  {
+   "text": "② tea'ramisu Matcha Latte with Cap",
+   "region": "bottom",
+   "y_pct": [
+    83,
+    92
+   ],
+   "at": null
+  },
+  {
+   "text": "(layered, creamy, indulgent)",
+   "region": "bottom",
+   "y_pct": [
+    90,
+    93
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "two tea cups",
+  "photo frame"
+ ],
+ "people": "none",
+ "background": "Textured off-white paper",
+ "product_shown": "tea'ramisu Matcha Latte and tea'ramisu Matcha Latte with Cap",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+ "ad_ids": [
+  "ad_106"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ]
+ }
+}

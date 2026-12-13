@@ -1,0 +1,36 @@
+{
+ "id": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+ "summary": "A perspective view down a data center aisle lined with black server racks holding gold-toned server modules leading toward glass double doors.",
+ "visible_text": [],
+ "objects": [
+  "server racks",
+  "server modules",
+  "cables",
+  "overhead linear lights",
+  "perforated floor tiles",
+  "glass double doors"
+ ],
+ "people": "none",
+ "background": "Indoor data center corridor with illuminated ceiling and perforated raised flooring.",
+ "product_shown": "NVIDIA AI data center server racks and modules",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+ "ad_ids": [
+  "ad_47",
+  "ad_48"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+   "media/nike/air-monarch-work-3422506447952881.jpg",
+   "media/nvidia/ai-factory-build-1713723466935127.jpg",
+   "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+   "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+   "media/postman/api-platform-guide-908447204974668.jpg"
+  ]
+ }
+}

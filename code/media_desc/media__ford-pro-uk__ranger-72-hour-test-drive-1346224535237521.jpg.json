@@ -1,0 +1,90 @@
+{
+ "id": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+ "summary": "An orange Ford Ranger Plug-In Hybrid pickup truck sits on wet pavement reflecting misty green mountains above a black banner advertising a 72-hour test drive.",
+ "visible_text": [
+  {
+   "text": "2026 Ford Ranger PHEV",
+   "region": "top",
+   "y_pct": [
+    22,
+    28
+   ],
+   "at": null
+  },
+  {
+   "text": "WHAT CAR? VAN OF THE YEAR AWARDS 2026",
+   "region": "top",
+   "y_pct": [
+    29,
+    36
+   ],
+   "at": null
+  },
+  {
+   "text": "DO MORE. BOOK A 72HR TEST DRIVE.",
+   "region": "middle",
+   "y_pct": [
+    42,
+    55
+   ],
+   "at": null
+  },
+  {
+   "text": "FORD RANGER® PLUG-IN HYBRID",
+   "region": "middle",
+   "y_pct": [
+    58,
+    62
+   ],
+   "at": null
+  },
+  {
+   "text": "Colour coded door handles not UK specification",
+   "region": "middle",
+   "y_pct": [
+    63,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "READY SET Ford™",
+   "region": "middle",
+   "y_pct": [
+    59,
+    63
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "orange pickup truck",
+  "award badges",
+  "wet asphalt puddles",
+  "small blue roadside sign"
+ ],
+ "people": "none",
+ "background": "misty green mountains under an overcast sky in the upper half and a solid black graphic panel below",
+ "product_shown": "Ford Ranger Plug-In Hybrid pickup truck",
+ "address_or_place_names": [
+  "UK"
+ ],
+ "cta_shown": "DO MORE. BOOK A 72HR TEST DRIVE.",
+ "frames": [],
+ "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+ "ad_ids": [
+  "ad_77"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/draftkings/football-season-app-1321092556798997.jpg",
+   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+   "media/flipkart/apparel-first-order-2747340085716616.jpg",
+   "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+   "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+   "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+  ]
+ }
+}

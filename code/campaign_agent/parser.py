@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 import re
 import sys
 
@@ -276,7 +277,7 @@ def main() -> int:
                 stats["fallback" if c.get("_parse_failed") else "ok"] += 1
             SLOTS_FILE.parent.mkdir(parents=True, exist_ok=True)
             SLOTS_FILE.write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
-            print(f"{stats['ok'] + stats['fallback']}/{len(todo)} {stats}", file=sys.stderr, flush=True)
+            print(f"{time.strftime('%H:%M:%S')} {stats['ok'] + stats['fallback']}/{len(todo)} {stats}", file=sys.stderr, flush=True)
 
     with ThreadPoolExecutor(max_workers=3) as ex:
         list(ex.map(work, enumerate(chunks)))

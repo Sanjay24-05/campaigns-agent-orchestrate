@@ -1,0 +1,47 @@
+{
+ "id": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+ "summary": "Three mint-colored drinks are displayed on a light blue surface surrounded by chocolate sandwich cookies, mint leaves, and festive red and blue holiday ornaments.",
+ "visible_text": [
+  {
+   "text": "Mint",
+   "region": "top",
+   "y_pct": [
+    9,
+    35
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "three glasses of mint drinks",
+  "chocolate sandwich cookies",
+  "mint leaves",
+  "red paper Christmas tree",
+  "red ornament",
+  "blue star ornament",
+  "blue glitter bauble",
+  "red ribbon"
+ ],
+ "people": "none",
+ "background": "light blue studio surface and gradient backdrop",
+ "product_shown": "Mint-flavored iced beverages topped with cookie crumbs and tapioca pearls",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+ "ad_ids": [
+  "ad_105"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+   "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+   "media/ikea/free-kit-family-context-1336231831609815.jpg",
+   "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+  ]
+ }
+}

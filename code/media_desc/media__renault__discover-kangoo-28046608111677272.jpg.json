@@ -1,0 +1,62 @@
+{
+ "id": "media/renault/discover-kangoo-28046608111677272.jpg",
+ "summary": "A white Renault Kangoo Van is displayed on a neutral grey studio backdrop alongside the Renault diamond logo.",
+ "visible_text": [
+  {
+   "text": "RENAULT",
+   "region": "top",
+   "y_pct": [
+    15,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "KANGOO VAN",
+   "region": "top",
+   "y_pct": [
+    18,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "KANGOO VAN",
+   "region": "middle",
+   "y_pct": [
+    46,
+    48
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "white van",
+  "Renault logo"
+ ],
+ "people": "none",
+ "background": "grey studio backdrop",
+ "product_shown": "Renault Kangoo Van",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+ "ad_ids": [
+  "ad_79",
+  "ad_75",
+  "ad_168",
+  "ad_169"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

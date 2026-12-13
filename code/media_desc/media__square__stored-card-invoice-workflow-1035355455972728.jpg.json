@@ -1,0 +1,64 @@
+{
+ "id": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+ "summary": "A Square ad featuring the Square logo and serif headline over a warm-toned photo of a bartender accepting a card payment from a customer at a wooden bar.",
+ "visible_text": [
+  {
+   "text": "Square",
+   "region": "top",
+   "y_pct": [
+    10,
+    15
+   ],
+   "at": null
+  },
+  {
+   "text": "Switch to Square and",
+   "region": "top",
+   "y_pct": [
+    21,
+    28
+   ],
+   "at": null
+  },
+  {
+   "text": "get paid faster.",
+   "region": "top",
+   "y_pct": [
+    28,
+    35
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "Square logo",
+  "Square Stand tablet POS",
+  "Square Terminal card reader",
+  "payment card",
+  "beer taps",
+  "glass of beer",
+  "glassware"
+ ],
+ "people": "A smiling bartender in glasses behind the bar, two women customers in the foreground, and a person pouring beer in the background",
+ "background": "Solid white upper half and a wooden bar interior with draft taps and glassware",
+ "product_shown": "Square Stand and Square Terminal",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+ "ad_ids": [
+  "ad_109"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/square/merchant-payment-setup-1430259711995845.jpg",
+   "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+   "media/target/airpods-max-product-still-1136690552479592.jpg",
+   "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+   "media/target/apple-holiday-assortment-1332346628909092.jpg",
+   "media/target/apple-watch-series-12-1413050974101019.jpg"
+  ]
+ }
+}

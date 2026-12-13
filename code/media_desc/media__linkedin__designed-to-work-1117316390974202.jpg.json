@@ -1,0 +1,54 @@
+{
+ "id": "media/linkedin/designed-to-work-1117316390974202.jpg",
+ "summary": "A man reclines upside-down in a curved green chair holding a laptop, overlaid with LinkedIn ad copy.",
+ "visible_text": [
+  {
+   "text": "Cut the\nbull$pend.",
+   "region": "middle",
+   "y_pct": [
+    37,
+    56
+   ],
+   "at": null
+  },
+  {
+   "text": "LinkedIn",
+   "region": "middle",
+   "y_pct": [
+    60,
+    66
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "green curved armchair",
+  "laptop",
+  "watch",
+  "shoes"
+ ],
+ "people": "One man in a red sweater and blue pants",
+ "background": "Modern office interior with windows.",
+ "product_shown": "LinkedIn",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+ "ad_ids": [
+  "ad_133",
+  "ad_131",
+  "ad_184"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+ "summary": "A bearded young man looks down while holding a Dunkin' breakfast croissant sandwich in a branded wrapper and a large iced coffee with an orange straw.",
+ "visible_text": [
+  {
+   "text": "trying Dunkin’s $6 Meal Deal",
+   "region": "middle",
+   "y_pct": [
+    40,
+    51
+   ],
+   "at": null
+  },
+  {
+   "text": "DUNKIN'",
+   "region": "bottom",
+   "y_pct": [
+    68,
+    74
+   ],
+   "at": null
+  },
+  {
+   "text": "JOE",
+   "region": "bottom",
+   "y_pct": [
+    75,
+    77
+   ],
+   "at": null
+  },
+  {
+   "text": "DUNKIN'",
+   "region": "bottom",
+   "y_pct": [
+    77,
+    98
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "croissant breakfast sandwich",
+  "branded paper food wrapper",
+  "clear plastic cup of iced coffee",
+  "orange drinking straw",
+  "silver chain necklace with cross pendant"
+ ],
+ "people": "one young man with short dark hair and a beard wearing a blue t-shirt",
+ "background": "beige paneled exterior door and wall",
+ "product_shown": "Dunkin' $6 Meal Deal breakfast sandwich and iced coffee",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+ "ad_ids": [
+  "ad_17"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/draftkings/football-season-app-1321092556798997.jpg",
+   "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+   "media/flipkart/apparel-first-order-2747340085716616.jpg",
+   "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+   "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+   "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg"
+  ]
+ }
+}

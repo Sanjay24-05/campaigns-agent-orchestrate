@@ -1,0 +1,38 @@
+{
+ "id": "media/puma/app-early-access-1829335934289583.jpg",
+ "summary": "Two models in Puma apparel and red sneakers pose in a retro-styled room with a boombox, posters, and a white Puma logo.",
+ "visible_text": [],
+ "objects": [
+  "boombox",
+  "wooden bench",
+  "red speaker",
+  "rolling cart",
+  "electric fan",
+  "wall posters",
+  "Puma logo"
+ ],
+ "people": "a man seated on a speaker and a woman standing behind him",
+ "background": "warm yellow room with framed wall posters",
+ "product_shown": "Puma sneakers, tracksuit, crop top, skirt, and cap",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+ "ad_ids": [
+  "ad_100",
+  "ad_97",
+  "ad_174"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

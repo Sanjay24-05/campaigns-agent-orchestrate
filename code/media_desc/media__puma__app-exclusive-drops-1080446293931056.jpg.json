@@ -1,0 +1,44 @@
+{
+ "id": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "summary": "A woman in a black-and-white Puma track jacket leans on a white block while holding a smartphone in a purple-lit studio.",
+ "visible_text": [
+  {
+   "text": "PUMA",
+   "region": "middle",
+   "y_pct": [
+    53,
+    55
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphone",
+  "white block",
+  "studio light stand",
+  "Puma logo"
+ ],
+ "people": "one woman holding a smartphone",
+ "background": "studio backdrop with purple lighting",
+ "product_shown": "Puma track jacket",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+ "ad_ids": [
+  "ad_99",
+  "ad_98"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

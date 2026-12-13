@@ -1,0 +1,87 @@
+{
+ "id": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+ "summary": "Stacked Polaroid photos of a patterned Chagee hot cup with a black lid on an off-white lace-edged background.",
+ "visible_text": [
+  {
+   "text": "CHAGEE",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "velvety, full-bodied, smooth",
+   "region": "top",
+   "y_pct": [
+    13,
+    21
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    47,
+    52
+   ],
+   "at": null
+  },
+  {
+   "text": "tiramisu Base",
+   "region": "bottom",
+   "y_pct": [
+    74,
+    79
+   ],
+   "at": null
+  },
+  {
+   "text": "Da Hong Pao tea",
+   "region": "bottom",
+   "y_pct": [
+    74,
+    80
+   ],
+   "at": null
+  },
+  {
+   "text": "tea'ramisu Da Hong Pao Milk tea",
+   "region": "bottom",
+   "y_pct": [
+    85,
+    95
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "hot tea cup",
+  "lid",
+  "polaroid frames"
+ ],
+ "people": "none",
+ "background": "Textured off-white paper with lace border",
+ "product_shown": "tea'ramisu Da Hong Pao Milk tea",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+ "ad_ids": [
+  "ad_106"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-02.jpg",
+   "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ]
+ }
+}

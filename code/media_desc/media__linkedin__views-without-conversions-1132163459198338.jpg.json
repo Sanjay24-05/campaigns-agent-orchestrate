@@ -1,0 +1,55 @@
+{
+ "id": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "summary": "A woman waves away smoke at a counter holding a mug, overlaid with LinkedIn ad copy.",
+ "visible_text": [
+  {
+   "text": "Cut the\nbull$pend.",
+   "region": "middle",
+   "y_pct": [
+    37,
+    55
+   ],
+   "at": null
+  },
+  {
+   "text": "LinkedIn",
+   "region": "middle",
+   "y_pct": [
+    59,
+    65
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "white mug",
+  "glass flask",
+  "wooden tray",
+  "coffee beans",
+  "pastry",
+  "necklace"
+ ],
+ "people": "One woman in a red top and one blurred person in the background",
+ "background": "Glass-walled office lounge with smoke.",
+ "product_shown": "LinkedIn",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+ "ad_ids": [
+  "ad_132",
+  "ad_134"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}

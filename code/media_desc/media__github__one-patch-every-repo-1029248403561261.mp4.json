@@ -1,0 +1,77 @@
+{
+ "id": "media/github/one-patch-every-repo-1029248403561261.mp4",
+ "summary": "A screen recording showcases the GitHub Copilot App interface with repository selection and recent pull requests.",
+ "visible_text": [
+  {
+   "text": "GITHUB COPILOT APP",
+   "region": "top",
+   "y_pct": [
+    21,
+    23
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "GITHUB COPILOT APP",
+   "region": "top",
+   "y_pct": [
+    11,
+    13
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "A single change, scaled across the stack.",
+   "region": "top",
+   "y_pct": [
+    16,
+    25
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "Up next",
+   "region": "middle",
+   "y_pct": [
+    61,
+    64
+   ],
+   "at": "00:01"
+  }
+ ],
+ "objects": [
+  "desktop application window",
+  "mouse cursor"
+ ],
+ "people": "none",
+ "background": "White header area above a pastel purple and green gradient",
+ "product_shown": "GitHub Copilot App",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Overview of the GitHub Copilot App home screen showing the prompt bar and Up next feed."
+  },
+  {
+   "at": "00:01",
+   "scene": "Headline text appears as the view zooms in on the prompt controls and repository list."
+  }
+ ],
+ "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+ "ad_ids": [
+  "ad_141",
+  "ad_140"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+   "media/github/automate-release-notes-1123269653856922.mp4",
+   "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  ]
+ }
+}

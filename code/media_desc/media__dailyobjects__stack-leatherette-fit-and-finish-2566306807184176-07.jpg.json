@@ -1,0 +1,84 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+ "summary": "Five smartphones in colorful Stack cases are arranged with modular accessories including a green lanyard, kickstand, pop-out grip, and card wallet stand.",
+ "visible_text": [
+  {
+   "text": "Do More With Stack",
+   "region": "top",
+   "y_pct": [
+    12,
+    16
+   ],
+   "at": null
+  },
+  {
+   "text": "Mix. Match. Make It Yours!",
+   "region": "top",
+   "y_pct": [
+    17,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "top",
+   "y_pct": [
+    12,
+    15
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    70,
+    72
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "bottom",
+   "y_pct": [
+    71,
+    73
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphones",
+  "phone cases",
+  "green lanyard strap",
+  "blue kickstand",
+  "orange grip",
+  "magnetic wallet stand",
+  "payment card"
+ ],
+ "people": "none",
+ "background": "smooth light grey gradient studio surface",
+ "product_shown": "DailyObjects Stack modular phone cases and accessories",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

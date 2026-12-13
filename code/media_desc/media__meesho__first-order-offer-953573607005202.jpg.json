@@ -1,0 +1,43 @@
+{
+ "id": "media/meesho/first-order-offer-953573607005202.jpg",
+ "summary": "A traditional children's red embroidered top, white-and-gold skirt, and folded cloth are displayed flat.",
+ "visible_text": [
+  {
+   "text": "s-10022669",
+   "region": "bottom",
+   "y_pct": [
+    95,
+    99
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "red blouse",
+  "white skirt with gold and red trim",
+  "tassels",
+  "folded cloth"
+ ],
+ "people": "none",
+ "background": "Plain white.",
+ "product_shown": "Kids traditional ethnic skirt and top set",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+ "ad_ids": [
+  "ad_91"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}

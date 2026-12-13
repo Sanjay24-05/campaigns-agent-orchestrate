@@ -1,0 +1,115 @@
+{
+ "id": "media/github/automate-release-notes-1123269653856922.mp4",
+ "summary": "A screen recording demonstrates creating and running a weekly changelog draft automation in the GitHub Copilot App.",
+ "visible_text": [
+  {
+   "text": "GITHUB COPILOT APP",
+   "region": "top",
+   "y_pct": [
+    26,
+    30
+   ],
+   "at": "00:00"
+  },
+  {
+   "text": "GITHUB COPILOT APP",
+   "region": "top",
+   "y_pct": [
+    8,
+    12
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "Put repetitive work on auto-repeat.",
+   "region": "top",
+   "y_pct": [
+    15,
+    31
+   ],
+   "at": "00:01"
+  },
+  {
+   "text": "New automation",
+   "region": "middle",
+   "y_pct": [
+    43,
+    48
+   ],
+   "at": "00:02"
+  },
+  {
+   "text": "Set up automations",
+   "region": "bottom",
+   "y_pct": [
+    74,
+    78
+   ],
+   "at": "00:02"
+  },
+  {
+   "text": "Start automating",
+   "region": "bottom",
+   "y_pct": [
+    90,
+    96
+   ],
+   "at": "00:02"
+  }
+ ],
+ "objects": [
+  "desktop application window",
+  "mouse cursor",
+  "modal dialog"
+ ],
+ "people": "none",
+ "background": "White top banner above a pastel purple and green gradient backdrop",
+ "product_shown": "GitHub Copilot App",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [
+  {
+   "at": "00:00",
+   "scene": "Full view of the GitHub Copilot App Automations dashboard under the app header."
+  },
+  {
+   "at": "00:01",
+   "scene": "Headline text appears above a zoomed-in view of the Automations screen."
+  },
+  {
+   "at": "00:02",
+   "scene": "Cursor hovers over the green New automation button."
+  },
+  {
+   "at": "00:03",
+   "scene": "A New automation modal opens with fields filled for a weekly Changelog Draft."
+  },
+  {
+   "at": "00:05",
+   "scene": "Prompt text is entered into the modal form."
+  },
+  {
+   "at": "00:08",
+   "scene": "The automation session output displays a summarized list of merged pull requests."
+  }
+ ],
+ "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+ "ad_ids": [
+  "ad_142",
+  "ad_139",
+  "ad_187",
+  "ad_202",
+  "ad_203"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+   "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+   "media/github/automate-release-notes-1123269653856922.mp4",
+   "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "media/hersheys/creme-bars-15s-1419606686685883.mp4"
+  ]
+ }
+}

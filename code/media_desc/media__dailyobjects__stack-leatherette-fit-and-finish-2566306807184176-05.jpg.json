@@ -1,0 +1,110 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+ "summary": "An exploded technical diagram illustrates the five internal layers of a maroon phone case's camera control button alongside material labels.",
+ "visible_text": [
+  {
+   "text": "Always In Control",
+   "region": "top",
+   "y_pct": [
+    12,
+    16
+   ],
+   "at": null
+  },
+  {
+   "text": "Intuitive Camera Control For Effortless Interaction.",
+   "region": "top",
+   "y_pct": [
+    17,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "top",
+   "y_pct": [
+    12,
+    15
+   ],
+   "at": null
+  },
+  {
+   "text": "Matte Glass",
+   "region": "middle",
+   "y_pct": [
+    43,
+    46
+   ],
+   "at": null
+  },
+  {
+   "text": "Metal Frame",
+   "region": "middle",
+   "y_pct": [
+    52,
+    55
+   ],
+   "at": null
+  },
+  {
+   "text": "Silicone",
+   "region": "middle",
+   "y_pct": [
+    60,
+    62
+   ],
+   "at": null
+  },
+  {
+   "text": "Printed Circuit Board",
+   "region": "middle",
+   "y_pct": [
+    65,
+    68
+   ],
+   "at": null
+  },
+  {
+   "text": "Silicone Coating",
+   "region": "bottom",
+   "y_pct": [
+    71,
+    74
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "phone case",
+  "matte glass layer",
+  "metal frame",
+  "silicone layer",
+  "printed circuit board",
+  "silicone coating"
+ ],
+ "people": "none",
+ "background": "plain off-white studio background",
+ "product_shown": "Maroon phone case with multi-layer camera control button",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

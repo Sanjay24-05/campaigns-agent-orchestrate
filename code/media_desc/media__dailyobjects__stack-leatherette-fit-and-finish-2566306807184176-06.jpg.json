@@ -1,0 +1,47 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+ "summary": "A person seated in a grey blazer, dark trousers, and black Chelsea boots holds a smartphone fitted with a black protective case.",
+ "visible_text": [
+  {
+   "text": "DO",
+   "region": "middle",
+   "y_pct": [
+    33,
+    35
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphone",
+  "phone case",
+  "blazer",
+  "trousers",
+  "Chelsea boots",
+  "stool frame"
+ ],
+ "people": "One person seated, visible from the torso down to the boots, holding a phone in one hand",
+ "background": "plain light grey studio background",
+ "product_shown": "Black leatherette phone case",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "id": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "summary": "A Ramp graphic showcases an AI token spend analytics dashboard card over a blurred dark green background.",
+ "visible_text": [
+  {
+   "text": "ramp",
+   "region": "top",
+   "y_pct": [
+    5,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "AI spend changed.",
+   "region": "top",
+   "y_pct": [
+    15,
+    22
+   ],
+   "at": null
+  },
+  {
+   "text": "Know why.",
+   "region": "top",
+   "y_pct": [
+    22,
+    30
+   ],
+   "at": null
+  },
+  {
+   "text": "Trace changes by provider and model.",
+   "region": "top",
+   "y_pct": [
+    31,
+    35
+   ],
+   "at": null
+  },
+  {
+   "text": "Cursor",
+   "region": "middle",
+   "y_pct": [
+    47,
+    50
+   ],
+   "at": null
+  },
+  {
+   "text": "$1,090",
+   "region": "middle",
+   "y_pct": [
+    47,
+    50
+   ],
+   "at": null
+  },
+  {
+   "text": "Insights",
+   "region": "middle",
+   "y_pct": [
+    53,
+    55
+   ],
+   "at": null
+  },
+  {
+   "text": "AI token spend",
+   "region": "middle",
+   "y_pct": [
+    56,
+    60
+   ],
+   "at": null
+  },
+  {
+   "text": "Overview",
+   "region": "middle",
+   "y_pct": [
+    62,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "Briefing",
+   "region": "middle",
+   "y_pct": [
+    62,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "API keys",
+   "region": "middle",
+   "y_pct": [
+    62,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "People",
+   "region": "middle",
+   "y_pct": [
+    62,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "2.46B",
+   "region": "middle",
+   "y_pct": [
+    58,
+    62
+   ],
+   "at": null
+  },
+  {
+   "text": "Output tokens",
+   "region": "middle",
+   "y_pct": [
+    62,
+    65
+   ],
+   "at": null
+  },
+  {
+   "text": "Total spend",
+   "region": "bottom",
+   "y_pct": [
+    70,
+    72
+   ],
+   "at": null
+  },
+  {
+   "text": "$106K →",
+   "region": "bottom",
+   "y_pct": [
+    73,
+    76
+   ],
+   "at": null
+  },
+  {
+   "text": "Price per million tokens",
+   "region": "bottom",
+   "y_pct": [
+    70,
+    72
+   ],
+   "at": null
+  },
+  {
+   "text": "$9.51 →",
+   "region": "bottom",
+   "y_pct": [
+    73,
+    76
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "UI analytics cards",
+  "progress bar"
+ ],
+ "people": "none",
+ "background": "dark green blurred gradient",
+ "product_shown": "Ramp AI token spend software UI",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+ "ad_ids": [
+  "ad_57",
+  "ad_55"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/puma/app-early-access-1829335934289583.jpg",
+   "media/puma/app-exclusive-drops-1080446293931056.jpg",
+   "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+   "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+   "media/renault/discover-kangoo-28046608111677272.jpg",
+   "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+  ]
+ }
+}

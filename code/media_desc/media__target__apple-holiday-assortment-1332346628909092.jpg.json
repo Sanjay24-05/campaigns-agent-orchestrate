@@ -1,0 +1,44 @@
+{
+ "id": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+ "summary": "A holiday gift assortment graphic showcasing three colorful iPhones above two dark green tiles featuring an iPad with keyboard and an AirTag.",
+ "visible_text": [
+  {
+   "text": "Give the gift of whoa!",
+   "region": "top",
+   "y_pct": [
+    18,
+    22
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "three smartphones in orange, black, and neon yellow",
+  "tablet with white keyboard folio",
+  "AirTag tracker",
+  "two dark green rounded-square tiles"
+ ],
+ "people": "none",
+ "background": "Soft cream solid background",
+ "product_shown": "Apple iPhone models, iPad with keyboard, and AirTag",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+ "ad_ids": [
+  "ad_08",
+  "ad_06"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/square/merchant-payment-setup-1430259711995845.jpg",
+   "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+   "media/target/airpods-max-product-still-1136690552479592.jpg",
+   "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+   "media/target/apple-holiday-assortment-1332346628909092.jpg",
+   "media/target/apple-watch-series-12-1413050974101019.jpg"
+  ]
+ }
+}

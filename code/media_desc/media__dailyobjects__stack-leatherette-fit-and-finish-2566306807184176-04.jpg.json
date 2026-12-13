@@ -1,0 +1,62 @@
+{
+ "id": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+ "summary": "A close-up shot highlights a tan leatherette smartphone case with a raised protective bezel surrounding three rear camera lenses.",
+ "visible_text": [
+  {
+   "text": "Elevated Protection",
+   "region": "top",
+   "y_pct": [
+    12,
+    16
+   ],
+   "at": null
+  },
+  {
+   "text": "Raised Camera Bezel For Everyday Protection.",
+   "region": "top",
+   "y_pct": [
+    17,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "DO",
+   "region": "top",
+   "y_pct": [
+    12,
+    15
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphone",
+  "phone case",
+  "camera lenses"
+ ],
+ "people": "none",
+ "background": "plain off-white studio background",
+ "product_shown": "Tan leatherette phone case with raised camera bezel",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+ "ad_ids": [
+  "ad_36",
+  "ad_33",
+  "ad_153"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+   "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "media/draftkings/battle-royale-app-1697032385453118.jpg"
+  ]
+ }
+}

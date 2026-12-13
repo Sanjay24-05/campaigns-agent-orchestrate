@@ -108,6 +108,11 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
     }
 
 
+def facts_hash(f: dict) -> str:
+    import hashlib
+    return hashlib.sha256(json.dumps(f, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 SCHEMA = {"type": "object", "properties": {"cases": {"type": "array", "items": {"type": "object", "properties": {
     "case_id": {"type": "string"},
     "rationale": {"type": "string"},
@@ -161,8 +166,10 @@ def main() -> int:
     ap.add_argument("--cases", default="")
     ap.add_argument("--batch", type=int, default=5)
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--only-parsed", action="store_true", help="skip cases without parsed slots yet")
+    ap.add_argument("--reverse", action="store_true", help="process cases from the end")
     ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
-    ap.add_argument("--shard", default="", help="i/n: process only cases whose index % n == i")
+    ap.add_argument("--shard", default="", help="i/n: process only cases whose index mod n == i")
     a = ap.parse_args()
     global FORCE_CHAIN
     if a.local:
@@ -179,26 +186,30 @@ def main() -> int:
     if a.shard:
         i, n = map(int, a.shard.split("/"))
         reqs = [r for k, r in enumerate(reqs) if k % n == i]
+    if a.only_parsed:
+        reqs = [r for r in reqs if r["case_id"] in ctx.get("slots", {})]
+    if a.reverse:
+        reqs = reqs[::-1]
     store = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
-    todo = [r for r in reqs if r["case_id"] not in store]
+    fmap = {}
+    for r in reqs:
+        slots = ctx.get("slots", {}).get(r["case_id"], {})
+        plan = build_plan(ds, r, slots, ctx.get("def_labels"), ctx.get("reason_labels"),
+                          ctx.get("clearance", {}).get(r["case_id"]))
+        fmap[r["case_id"]] = facts(ds, plan, r, slots)
+    todo = [r for r in reqs if store.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])]
     lock = threading.Lock()
     stats = {"ok": 0, "failed": 0}
 
     def work(ic):
         i, chunk = ic
-        fs = []
-        for r in chunk:
-            slots = ctx.get("slots", {}).get(r["case_id"], {})
-            plan = build_plan(ds, r, slots, ctx.get("def_labels"), ctx.get("reason_labels"),
-                              ctx.get("clearance", {}).get(r["case_id"]))
-            fs.append(facts(ds, plan, r, slots))
+        fs = [fmap[r["case_id"]] for r in chunk]
         try:
             got, res = write_batch(fs, i)
             meta = {"provider": res.provider, "model": res.model, "tokens_in": res.tokens_in,
                     "tokens_out": res.tokens_out, "latency_ms": res.latency_ms, "cache_hit": res.cache_hit,
                     "prompt_hash": res.prompt_hash, "attempts": res.attempts, "batch_size": len(chunk)}
-            out = {cid: dict(v, _meta=meta, _facts_segment=next(f["best_video_segment"] for f in fs if f["case_id"] == cid))
-                   for cid, v in got.items()}
+            out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid])) for cid, v in got.items()}
         except LLMError as e:
             out = {}
             print(f"batch {i} failed: {str(e)[:200]}", file=sys.stderr)
@@ -206,7 +217,7 @@ def main() -> int:
             if WRITER_FILE.exists():
                 try:
                     disk = json.loads(WRITER_FILE.read_text(encoding="utf-8"))
-                    store.update({k: v for k, v in disk.items() if k not in store})
+                    store.update({k: v for k, v in disk.items() if k not in out})
                 except ValueError:
                     pass
             store.update(out)

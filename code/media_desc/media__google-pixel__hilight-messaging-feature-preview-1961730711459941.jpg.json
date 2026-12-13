@@ -1,0 +1,51 @@
+{
+ "id": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+ "summary": "A close-up of a smartphone camera module with a glowing cyan light inside is overlaid with a dark green chat message bubble.",
+ "visible_text": [
+  {
+   "text": "You're glowing",
+   "region": "bottom",
+   "y_pct": [
+    67,
+    71
+   ],
+   "at": null
+  },
+  {
+   "text": "10:01 AM",
+   "region": "bottom",
+   "y_pct": [
+    69,
+    72
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphone camera module",
+  "glowing cyan oval light",
+  "green chat bubble"
+ ],
+ "people": "none",
+ "background": "solid coral pink backdrop",
+ "product_shown": "Smartphone camera bar",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+ "ad_ids": [
+  "ad_44"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+   "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+   "media/ikea/free-kit-family-context-1336231831609815.jpg",
+   "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+   "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+  ]
+ }
+}

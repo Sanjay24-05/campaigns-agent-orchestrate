@@ -1,0 +1,64 @@
+{
+ "id": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+ "summary": "A lit Christmas tree wrapped in red ribbon sits above wrapped gift boxes with gold promotional text.",
+ "visible_text": [
+  {
+   "text": "Lindt",
+   "region": "top",
+   "y_pct": [
+    17,
+    32
+   ],
+   "at": null
+  },
+  {
+   "text": "Chocolate Gifts\nDelivered\nto your Door",
+   "region": "middle",
+   "y_pct": [
+    40,
+    63
+   ],
+   "at": null
+  },
+  {
+   "text": "Lindt",
+   "region": "middle",
+   "y_pct": [
+    38,
+    67
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "Christmas tree",
+  "star topper",
+  "ornaments",
+  "red ribbon",
+  "gift boxes",
+  "red bows",
+  "garland"
+ ],
+ "people": "none",
+ "background": "Red paneled wall and red curtain.",
+ "product_shown": "Lindt chocolate gift boxes",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+ "ad_ids": [
+  "ad_20"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+   "media/linkedin/designed-to-work-1117316390974202.jpg",
+   "media/linkedin/views-without-conversions-1132163459198338.jpg",
+   "media/meesho/first-order-offer-953573607005202.jpg",
+   "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+   "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ]
+ }
+}
