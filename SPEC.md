@@ -248,6 +248,7 @@ Cut order: media VLM first, then LLM writer; keep the parser.
 | 2026-12-13 | R2-Q6 | Element credit needs single diff + held-fixed delivery dims match + randomized; language arms check copy and scope language. |
 | 2026-12-13 | R2-Q7 | Use whatever small/flash models each console lists, for parse and write chains; record real limits. |
 | 2026-12-13 | LIMITS | Real console limits recorded (§5); chains re-planned: parse gpt-oss-20b→qwen3.8-27b→gpt-oss-120b→gpt-4o-mini→Ollama; write gpt-oss-120b/qwen3.8-27b→gpt-4o-mini→Ollama; media Ollama qwen2.5vl primary; judge Gemini Hydrogen. Supersedes R1-Q1/R2-Q7 model names. |
+| 2026-12-13 | MEDIA | Cut-order applied to the local VLM: qwen2.5vl pull ~80 min at 1.2 MB/s, GitHub Models unreachable. Substitute: Gemini gemini-4-hydrogen native API, several assets per request (≈17 of 20 RPD), videos as ffmpeg keyframes at video_segment_metrics boundaries. LLM judge moves to leftover Groq quota (Gemini RPD spent on media). If Gemini stays overloaded (503s seen), clearance runs on copy + CTA + filename + restriction notes; unverifiable claims ⇒ satisfies=null ⇒ not funded. |
 | 2026-12-13 | GIT | Remote layout, commit/push cadence and pre-push secret check as in §9. |
 | 2026-12-13 | R2-Q8 | User installs Ollama via winget; pulls qwen2.5:7b and qwen2.5vl:7b start once `ollama --version` works. |
 

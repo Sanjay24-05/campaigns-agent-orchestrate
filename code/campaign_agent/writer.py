@@ -1,0 +1,196 @@
+"""LLM write step (SPEC §2 step 4): rationale, comparison text, proposed-test design text and creative edit text,
+written ONLY from engine facts. Code keeps every number; cited IDs come from code.
+
+Run: python -m campaign_agent.writer [--limit N] [--cases a,b]   (from code/)
+Output: code/cache/writer.json  {case_id: {...}}
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
+
+from .allocate import Plan, build_plan
+from .config import CODE_DIR
+from .data import Dataset, id_num, load_requests
+from .evidence import round2
+from .llm import LLMError, call_chain, rotated
+from .rows import analyzed_comparisons
+from .testplan import wants_test
+
+WRITER_FILE = CODE_DIR / "cache" / "writer.json"
+MEDIA_DIR = CODE_DIR / "media_desc"
+
+
+def ms(x: int) -> str:
+    s = x // 1000
+    return f"{s // 60:02d}:{s % 60:02d}"
+
+
+def best_segment(ds: Dataset, ad_ids: list[str], scope_ids: set[str], as_of: str) -> dict | None:
+    """Video segment with the highest CTA clicks per playback for the given ads (in-case deliveries, by as_of)."""
+    best = None
+    for d in ds.tables["delivery_report"]:
+        if d["ad_id"] not in ad_ids or d["scope_id"] not in scope_ids:
+            continue
+        for sg in ds.segments_by_delivery.get(d["delivery_id"], []):
+            if sg["reported_on"] > as_of or not sg["playbacks_at_start"]:
+                continue
+            rate = (sg["cta_clicks"] or 0) / sg["playbacks_at_start"]
+            if best is None or rate > best["rate"]:
+                best = {"rate": rate, "segment_id": sg["segment_report_id"], "delivery_id": d["delivery_id"],
+                        "ad_id": d["ad_id"], "window": f"{ms(sg['segment_start_ms'])}–{ms(sg['segment_end_ms'])}",
+                        "cta_clicks": sg["cta_clicks"], "playbacks_at_start": sg["playbacks_at_start"],
+                        "playbacks_at_end": sg["playbacks_at_end"]}
+    return best
+
+
+def media_desc(ds: Dataset, ad_id: str) -> dict | None:
+    a = ds.ads.get(ad_id)
+    if not a or not a["media_path"]:
+        return None
+    p = MEDIA_DIR / (a["media_path"].replace("/", "__") + ".json")
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:
+    """Compact, number-complete fact sheet the writer may use (nothing else)."""
+    cands = []
+    for c in plan.candidates:
+        if c.excluded_reason == "scope not eligible":
+            continue
+        ev = c.ev
+        f = {"ad": ev.ad_id, "scope": ev.scope_id, "spend": round2(ev.spend), "outcomes": ev.outcomes,
+             "cpo": round2(ev.cpo), "secondary_pct": round2(ev.sec_rate), "secondary_status": ev.sec_status,
+             "funded_usd": round2(c.allocation) or 0}
+        if c.excluded_reason:
+            f["excluded"] = c.excluded_reason
+        if c.projection:
+            f["projection"] = c.projection
+        cands.append(f)
+    ads = sorted({c["ad"] for c in cands}, key=id_num)
+    copy = {}
+    for ad in ads:
+        a = ds.ads.get(ad, {})
+        copy[ad] = {"copy": (a.get("ad_copy") or "")[:220], "cta": a.get("cta"), "media": a.get("media_path")}
+        md = media_desc(ds, ad)
+        if md:
+            copy[ad]["visible"] = md.get("summary", "")[:200]
+    comps = []
+    for cp in analyzed_comparisons(ds, plan, req):
+        comps.append({"comparison_id": cp["comparison_id"], "varied": cp["varied"][0][:200],
+                      "arms": [{k: ar[k] for k in ("arm_id", "ad_ids", "spend_usd", "qualifying_outcomes",
+                                                  "cost_per_outcome", "secondary_rate_pct", "meets_limit")}
+                               for ar in cp["arm_results"]]})
+    seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations] or ads,
+                       set(plan.scope_caps), req["as_of"])
+    return {
+        "case_id": req["case_id"], "question": req["question"][:700],
+        "objective": req["objective"], "budget": float(req["budget_usd"]), "as_of": req["as_of"],
+        "secondary": f"{req['secondary_metric']} {req['secondary_operator']} {req['secondary_limit_pct']}%",
+        "allocations": plan.allocations, "unallocated": plan.unallocated,
+        "candidates": cands, "ads": copy, "completed_tests": comps,
+        "best_video_segment": seg, "needs_test_design": wants_test(req, slots),
+    }
+
+
+SCHEMA = {"type": "object", "properties": {"cases": {"type": "array", "items": {"type": "object", "properties": {
+    "case_id": {"type": "string"},
+    "rationale": {"type": "string"},
+    "comparison_findings": {"type": "array", "items": {"type": "object", "properties": {
+        "comparison_id": {"type": "string"}, "finding": {"type": "string"}}}},
+    "proposed_test": {"type": ["object", "null"], "properties": {
+        "arms": {"type": "array", "items": {"type": "string"}}, "varied": {"type": "array", "items": {"type": "string"}},
+        "held_fixed": {"type": "array", "items": {"type": "string"}}, "decision_rule": {"type": "string"}}},
+    "creative": {"type": ["object", "null"], "properties": {
+        "ad_variant_id": {"type": "string"}, "element": {"type": "string"}, "proposed_change": {"type": "string"},
+        "reason": {"type": "string"}}}},
+    "required": ["case_id", "rationale"]}}}, "required": ["cases"]}
+
+SYSTEM = """You write the narrative fields of a marketing budget plan from a FACTS sheet. The plan is already decided.
+Rules:
+- Use only numbers, IDs and quotes present in FACTS. Never change or recompute allocations.
+- rationale: 2-4 plain sentences: what is funded where and why (objective metric + secondary limit), what is left unallocated and why, and what pending or excluded evidence could change the plan.
+- comparison_findings: one per completed test: what changed, both arms' primary and secondary results, which met the limit, what is pending, and whether it changes the recommendation. Give a specific element credit only if only that element changed.
+- proposed_test: only when needs_test_design is true. Two descriptive arm names (e.g. "current opening", "product demo first"), what varies (one element), what stays fixed (audience, placement, offer, CTA, spend per arm), and decision_rule as one sentence: "Switch if <arm> lowers/raises <primary metric> and <secondary metric> stays <op> <limit>% after both arms settle."
+- creative: one keep/edit suggestion for a funded ad (element such as "video opening", "headline", "CTA", "image"); cite the best_video_segment window or a copy line from FACTS when you use it.
+Return {"cases":[...]} with one object per case_id."""
+
+
+def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
+    msgs = [{"role": "system", "content": SYSTEM},
+            {"role": "user", "content": "\n\n".join("FACTS " + json.dumps(f, ensure_ascii=False, separators=(",", ":"))
+                                                    for f in fs)}]
+    want = {f["case_id"] for f in fs}
+
+    def validate(d):
+        if not isinstance(d, dict) or not isinstance(d.get("cases"), list):
+            return "missing cases"
+        got = {c.get("case_id") for c in d["cases"]}
+        if got != want:
+            return f"case ids {sorted(got)} != {sorted(want)}"
+        bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
+        return f"empty rationale {bad}" if bad else None
+
+    r = call_chain("write", msgs, SCHEMA, max_tokens=2200, validate=validate, chain=rotated("write", rot))
+    return {c["case_id"]: c for c in r.data["cases"]}, r
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--requests", default=str(CODE_DIR.parent / "dataset" / "marketing_requests.csv"))
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--cases", default="")
+    ap.add_argument("--batch", type=int, default=5)
+    ap.add_argument("--workers", type=int, default=2)
+    a = ap.parse_args()
+    sys.path.insert(0, str(CODE_DIR))
+    from main import load_ctx
+    ds = Dataset.load(CODE_DIR.parent / "dataset")
+    ctx = load_ctx()
+    reqs = load_requests(a.requests)
+    if a.cases:
+        reqs = [r for r in reqs if r["case_id"] in set(a.cases.split(","))]
+    if a.limit:
+        reqs = reqs[:a.limit]
+    store = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
+    todo = [r for r in reqs if r["case_id"] not in store]
+    lock = threading.Lock()
+    stats = {"ok": 0, "failed": 0}
+
+    def work(ic):
+        i, chunk = ic
+        fs = []
+        for r in chunk:
+            slots = ctx.get("slots", {}).get(r["case_id"], {})
+            plan = build_plan(ds, r, slots, ctx.get("def_labels"), ctx.get("reason_labels"),
+                              ctx.get("clearance", {}).get(r["case_id"]))
+            fs.append(facts(ds, plan, r, slots))
+        try:
+            got, res = write_batch(fs, i)
+            meta = {"provider": res.provider, "model": res.model, "tokens_in": res.tokens_in,
+                    "tokens_out": res.tokens_out, "latency_ms": res.latency_ms, "cache_hit": res.cache_hit,
+                    "prompt_hash": res.prompt_hash, "attempts": res.attempts, "batch_size": len(chunk)}
+            out = {cid: dict(v, _meta=meta, _facts_segment=next(f["best_video_segment"] for f in fs if f["case_id"] == cid))
+                   for cid, v in got.items()}
+        except LLMError as e:
+            out = {}
+            print(f"batch {i} failed: {str(e)[:200]}", file=sys.stderr)
+        with lock:
+            store.update(out)
+            stats["ok"] += len(out)
+            stats["failed"] += len(chunk) - len(out)
+            WRITER_FILE.write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+            print(f"{stats['ok'] + stats['failed']}/{len(todo)} {stats}", file=sys.stderr, flush=True)
+
+    chunks = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
+        list(ex.map(work, enumerate(chunks)))
+    print(json.dumps(stats))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

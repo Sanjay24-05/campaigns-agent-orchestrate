@@ -189,7 +189,7 @@ def ground(slots: dict, ids: set[str], source: str) -> list[str]:
                 errs.append(f"{path}={v} date not in text")
 
     for k, v in slots.items():
-        if k not in ("case_id", "family") and not k.endswith("_requirement") and k != "followup_condition":
+        if k in SLOT_PROPS and not k.endswith("_requirement") and k != "followup_condition":
             walk(v, k)
     return errs
 

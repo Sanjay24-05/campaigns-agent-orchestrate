@@ -113,7 +113,7 @@ def analyzed_comparisons(ds: Dataset, plan: Plan, req: dict) -> list[dict]:
     return out
 
 
-def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict]) -> list[dict]:
+def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict], creative: list[dict] | None = None) -> list[dict]:
     refs = [{"source_id": req["case_id"],
              "detail": f"Budget ${num(float(req['budget_usd']))}, objective {req['objective']}, cutoff {req['as_of']}, "
                        f"{req['secondary_metric']} {req['secondary_operator']} {req['secondary_limit_pct']}%."},
@@ -144,6 +144,12 @@ def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict]) -
     for comp in comparisons:
         if comp.get("comparison_id"):
             add(comp["comparison_id"], f"Completed comparison of {', '.join(comp['arms'])}.")
+            for ar in comp.get("arm_results", []):
+                for d in ar["deliveries"]:
+                    add(d, f"{ar['arm_id']} delivery ({', '.join(ar['ad_ids'])}).")
+    for cr in creative or []:
+        if cr.get("source_id"):
+            add(cr["source_id"], f"{cr['ad_variant_id']} video segment {cr.get('reference', '')}: {cr.get('reason') or ''}".strip())
     return refs
 
 
@@ -174,6 +180,6 @@ def build_row(ds: Dataset, plan: Plan, req: dict, llm_text: dict | None = None,
         "decision_metrics_json": cj(decision_metrics(plan, req)),
         "creative_recommendations_json": cj(creative_recs or []),
         "comparisons_json": cj(comps),
-        "evidence_refs_json": cj(evidence_refs(ds, plan, req, comps)),
+        "evidence_refs_json": cj(evidence_refs(ds, plan, req, comps, creative_recs)),
         "rationale": llm_text.get("rationale") or template_rationale(plan, req),
     }

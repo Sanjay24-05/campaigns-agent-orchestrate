@@ -1,0 +1,143 @@
+{
+ "case_46": {
+  "case_id": "case_46",
+  "rationale": "The full budget of $135 is allocated to ad_58 in scope_1082 because it meets the primary objective (cost_per_outcome) with 75 outcomes at $4.14 CPO and satisfies the secondary limit (two_channel_publication_failure_rate 10.42% ≤ 12%). No budget remains unallocated. No pending evidence exists that would alter the allocation.",
+  "comparison_findings": [],
+  "proposed_test": null,
+  "creative": {
+   "ad_variant_id": "ad_58",
+   "element": "headline",
+   "proposed_change": "Keep the current headline \"Schedule a test post\" as it aligns with the confirmed low failure rate.",
+   "reason": "The copy line \"Schedule a test post\" contributed to a secondary failure rate of 10.42%, well under the 12% limit."
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2919,
+   "tokens_out": 1379,
+   "latency_ms": 3840,
+   "cache_hit": false,
+   "prompt_hash": "15a1146089892694d7274906a6161da8917e9a11e58ada5bb61d89aea9123b49",
+   "attempts": [],
+   "batch_size": 5
+  },
+  "_facts_segment": null
+ },
+ "case_59": {
+  "case_id": "case_59",
+  "rationale": "All $135 is allocated to ad_101 (scope_340) because its projected net value ($46.65) is positive and higher than the alternative, while its secondary metric (paid_pickup_cancellation_rate 6.19% ≤ 8%) meets the limit. No budget is left unallocated and no pending data could change the choice.",
+  "comparison_findings": [],
+  "proposed_test": null,
+  "creative": {
+   "ad_variant_id": "ad_101",
+   "element": "image",
+   "proposed_change": "Keep the current image \"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\" as it supports the funded ad with a confirmed low cancellation rate.",
+   "reason": "The selected image is paired with the funded ad that meets the secondary limit."
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2919,
+   "tokens_out": 1379,
+   "latency_ms": 3840,
+   "cache_hit": false,
+   "prompt_hash": "15a1146089892694d7274906a6161da8917e9a11e58ada5bb61d89aea9123b49",
+   "attempts": [],
+   "batch_size": 5
+  },
+  "_facts_segment": null
+ },
+ "case_82": {
+  "case_id": "case_82",
+  "rationale": "The $110 shared cap is split between ad_135 ($72) and ad_136 ($38) because both meet the secondary limit (9.09% and 10.47% ≤ 12%). $15 remains unallocated due to the shared cap ceiling. A future test is needed to evaluate a second variant before full rollout.",
+  "comparison_findings": [],
+  "proposed_test": {
+   "arms": [
+    "arm_A",
+    "arm_B"
+   ],
+   "varied": [
+    "copy"
+   ],
+   "held_fixed": [
+    "audience",
+    "placement",
+    "offer",
+    "CTA",
+    "spend per arm"
+   ],
+   "decision_rule": "primary metric = cost_per_outcome, secondary limit = first_exercise_test_failure_rate <= 12%"
+  },
+  "creative": {
+   "ad_variant_id": "ad_135",
+   "element": "video opening",
+   "proposed_change": "Keep the current opening segment as it already supports a low failure rate (9.09%).",
+   "reason": "The video for ad_135 meets the secondary limit, so no change is required."
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2919,
+   "tokens_out": 1379,
+   "latency_ms": 3840,
+   "cache_hit": false,
+   "prompt_hash": "15a1146089892694d7274906a6161da8917e9a11e58ada5bb61d89aea9123b49",
+   "attempts": [],
+   "batch_size": 5
+  },
+  "_facts_segment": null
+ },
+ "case_85": {
+  "case_id": "case_85",
+  "rationale": "The entire $130 budget funds ad_97, which meets the primary CPO target (5.68) and the secondary uninstall limit (9.47% ≤ 10%). No budget is left unallocated. The pending arm (ad_174) cannot be funded until its uninstall rate is confirmed.",
+  "comparison_findings": [
+   {
+    "comparison_id": "ab-test_85",
+    "finding": "Arm 01 (ad_97) achieved 84 qualifying outcomes at $5.68 CPO and met the uninstall limit (9.47%). Arm 02 (ad_174) achieved 147 outcomes at $3.24 CPO but its uninstall rate is pending; therefore the recommendation remains to fund only ad_97 until the secondary metric is confirmed."
+   }
+  ],
+  "proposed_test": null,
+  "creative": {
+   "ad_variant_id": "ad_97",
+   "element": "copy",
+   "proposed_change": "Keep the current copy \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\"",
+   "reason": "The copy contributed to a verified uninstall rate of 9.47%, satisfying the secondary constraint."
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2919,
+   "tokens_out": 1379,
+   "latency_ms": 3840,
+   "cache_hit": false,
+   "prompt_hash": "15a1146089892694d7274906a6161da8917e9a11e58ada5bb61d89aea9123b49",
+   "attempts": [],
+   "batch_size": 5
+  },
+  "_facts_segment": null
+ },
+ "case_91": {
+  "case_id": "case_91",
+  "rationale": "Funding follows mature evidence: $83 goes to ad_58 in scope_313 (secondary 9.43% ≤ 12%) and $64 to ad_61 in scope_314 (secondary 10.0% ≤ 12%). $27 remains unallocated because ad_61 in scope_313 fails the secondary limit (14.75%). No pending data would alter these allocations.",
+  "comparison_findings": [],
+  "proposed_test": null,
+  "creative": {
+   "ad_variant_id": "ad_58",
+   "element": "CTA",
+   "proposed_change": "Keep the CTA \"Schedule a test post\" as it is part of the funded variant that meets the failure-rate limit.",
+   "reason": "The funded ad_58 meets the two_channel_publication_failure_rate limit, so its CTA should remain unchanged."
+  },
+  "_meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "tokens_in": 2919,
+   "tokens_out": 1379,
+   "latency_ms": 3840,
+   "cache_hit": false,
+   "prompt_hash": "15a1146089892694d7274906a6161da8917e9a11e58ada5bb61d89aea9123b49",
+   "attempts": [],
+   "batch_size": 5
+  },
+  "_facts_segment": null
+ }
+}

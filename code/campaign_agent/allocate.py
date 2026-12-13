@@ -119,6 +119,8 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
     slots = slots or {}
     reason_labels = reason_labels or {}
     clearance = clearance or {}
+    if "ads" in clearance and isinstance(clearance.get("ads"), dict):
+        clearance = clearance["ads"]
     as_of = req["as_of"]
     budget = float(req["budget_usd"])
     op = req["secondary_operator"]

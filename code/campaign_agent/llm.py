@@ -44,7 +44,8 @@ SAFETY = 0.92
 CHAINS = {
     "parse": [("groq", "openai/gpt-oss-20b"), ("groq", "qwen/qwen3.8-27b"), ("groq", "openai/gpt-oss-120b"),
               ("github", "openai/gpt-4o-mini"), ("ollama", "qwen2.5:7b")],
-    "write": [("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"), ("github", "openai/gpt-4o-mini"),
+    "write": [("groq", "openai/gpt-oss-120b"), ("groq", "qwen/qwen3.8-27b"), ("groq", "openai/gpt-oss-20b"),
+              ("github", "openai/gpt-4o-mini"),
               ("ollama", "qwen2.5:7b")],
     "judge": [("gemini", "gemini-4-hydrogen"), ("groq", "openai/gpt-oss-20b"), ("groq", "qwen/qwen3.8-27b"),
               ("ollama", "qwen2.5:7b")],
