@@ -1,0 +1,981 @@
+{
+ "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+ "ad_ids": [
+  "ad_30",
+  "ad_29",
+  "ad_196",
+  "ad_197"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Same phones.",
+   "at": "00:01",
+   "last_at": "00:02",
+   "y_pct": [
+    38,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "New plan.",
+   "at": "00:01",
+   "last_at": "00:03",
+   "y_pct": [
+    50,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Same",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    39,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "phones.",
+   "at": "00:02",
+   "last_at": "00:04",
+   "y_pct": [
+    37,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "New",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    50,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Iplan.",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    49,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AT&T",
+   "at": "00:07",
+   "last_at": "00:11",
+   "y_pct": [
+    6,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Learn howto get",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    15,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AT&Tunlimited",
+   "at": "00:07",
+   "last_at": "00:11",
+   "y_pct": [
+    21,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "starting at",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    29,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Learnhowto get",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    15,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AT&T unlimited",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    21,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "mo",
+   "at": "00:08",
+   "last_at": "00:09",
+   "y_pct": [
+    37,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "perline",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    43,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Learnhowtoget",
+   "at": "00:08",
+   "last_at": "00:11",
+   "y_pct": [
+    15,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$25",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    35,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "per line",
+   "at": "00:08",
+   "last_at": "00:11",
+   "y_pct": [
+    43,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "for4lines",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    50,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AT&Tmaytempororlyslowdataspeeds ifthenetwork Isbusy.faxes&feesextra",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    57,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Termssrestsappy",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    60,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "startingat",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    28,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "25",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    37,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "for 4lines",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    50,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AT&Tmaytempororlyslowdataspeeds ifthenetwork Isbusy.Taxes&feesextra",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    57,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Terms&restsapply",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    60,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "for 4 lines",
+   "at": "00:10",
+   "last_at": "00:11",
+   "y_pct": [
+    50,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Terms&rest'sapply",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    60,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Terms&rest'sapply.",
+   "at": "00:10",
+   "last_at": "00:11",
+   "y_pct": [
+    60,
+    63
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1267,
+   "text": [
+    {
+     "text": "Same phones.",
+     "score": 0.851,
+     "y_pct": [
+      38,
+      50
+     ]
+    },
+    {
+     "text": "New plan.",
+     "score": 0.799,
+     "y_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1700,
+   "text": [
+    {
+     "text": "Same phones.",
+     "score": 0.848,
+     "y_pct": [
+      38,
+      50
+     ]
+    },
+    {
+     "text": "New plan.",
+     "score": 0.878,
+     "y_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "Same phones.",
+     "score": 0.847,
+     "y_pct": [
+      38,
+      50
+     ]
+    },
+    {
+     "text": "New plan.",
+     "score": 0.878,
+     "y_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2883,
+   "text": [
+    {
+     "text": "Same",
+     "score": 0.693,
+     "y_pct": [
+      39,
+      48
+     ]
+    },
+    {
+     "text": "phones.",
+     "score": 0.849,
+     "y_pct": [
+      37,
+      50
+     ]
+    },
+    {
+     "text": "New plan.",
+     "score": 0.856,
+     "y_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "Same",
+     "score": 0.692,
+     "y_pct": [
+      39,
+      48
+     ]
+    },
+    {
+     "text": "phones.",
+     "score": 0.849,
+     "y_pct": [
+      37,
+      50
+     ]
+    },
+    {
+     "text": "New plan.",
+     "score": 0.857,
+     "y_pct": [
+      50,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Same",
+     "score": 0.791,
+     "y_pct": [
+      39,
+      48
+     ]
+    },
+    {
+     "text": "phones.",
+     "score": 0.826,
+     "y_pct": [
+      37,
+      50
+     ]
+    },
+    {
+     "text": "New",
+     "score": 0.734,
+     "y_pct": [
+      50,
+      60
+     ]
+    },
+    {
+     "text": "Iplan.",
+     "score": 0.74,
+     "y_pct": [
+      49,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4326,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.786,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learn howto get",
+     "score": 0.805,
+     "y_pct": [
+      15,
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7200,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.779,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learn howto get",
+     "score": 0.803,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.855,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "starting at",
+     "score": 0.835,
+     "y_pct": [
+      29,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.775,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowto get",
+     "score": 0.814,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&T unlimited",
+     "score": 0.887,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "starting at",
+     "score": 0.833,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "mo",
+     "score": 0.628,
+     "y_pct": [
+      37,
+      42
+     ]
+    },
+    {
+     "text": "perline",
+     "score": 0.839,
+     "y_pct": [
+      43,
+      47
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8607,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.775,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowtoget",
+     "score": 0.874,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.882,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "starting at",
+     "score": 0.833,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "$25",
+     "score": 0.749,
+     "y_pct": [
+      35,
+      51
+     ]
+    },
+    {
+     "text": "mo",
+     "score": 0.635,
+     "y_pct": [
+      37,
+      42
+     ]
+    },
+    {
+     "text": "per line",
+     "score": 0.803,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "for4lines",
+     "score": 0.801,
+     "y_pct": [
+      50,
+      54
+     ]
+    },
+    {
+     "text": "AT&Tmaytempororlyslowdataspeeds ifthenetwork Isbusy.faxes&feesextra",
+     "score": 0.87,
+     "y_pct": [
+      57,
+      60
+     ]
+    },
+    {
+     "text": "Termssrestsappy",
+     "score": 0.745,
+     "y_pct": [
+      60,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.775,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowtoget",
+     "score": 0.876,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.883,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "startingat",
+     "score": 0.741,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "25",
+     "score": 0.655,
+     "y_pct": [
+      37,
+      49
+     ]
+    },
+    {
+     "text": "mo",
+     "score": 0.65,
+     "y_pct": [
+      37,
+      42
+     ]
+    },
+    {
+     "text": "per line",
+     "score": 0.754,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "for 4lines",
+     "score": 0.781,
+     "y_pct": [
+      50,
+      54
+     ]
+    },
+    {
+     "text": "AT&Tmaytempororlyslowdataspeeds ifthenetwork Isbusy.Taxes&feesextra",
+     "score": 0.892,
+     "y_pct": [
+      57,
+      60
+     ]
+    },
+    {
+     "text": "Terms&restsapply",
+     "score": 0.746,
+     "y_pct": [
+      60,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.763,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowtoget",
+     "score": 0.87,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.88,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "startingat",
+     "score": 0.801,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "25",
+     "score": 0.646,
+     "y_pct": [
+      37,
+      49
+     ]
+    },
+    {
+     "text": "per line",
+     "score": 0.797,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "for 4 lines",
+     "score": 0.81,
+     "y_pct": [
+      50,
+      54
+     ]
+    },
+    {
+     "text": "Terms&rest'sapply",
+     "score": 0.819,
+     "y_pct": [
+      60,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10323,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.763,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowtoget",
+     "score": 0.87,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.88,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "startingat",
+     "score": 0.801,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "25",
+     "score": 0.64,
+     "y_pct": [
+      37,
+      49
+     ]
+    },
+    {
+     "text": "per line",
+     "score": 0.798,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "for 4 lines",
+     "score": 0.809,
+     "y_pct": [
+      50,
+      54
+     ]
+    },
+    {
+     "text": "Terms&rest'sapply.",
+     "score": 0.82,
+     "y_pct": [
+      60,
+      63
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "AT&T",
+     "score": 0.763,
+     "y_pct": [
+      6,
+      11
+     ]
+    },
+    {
+     "text": "Learnhowtoget",
+     "score": 0.87,
+     "y_pct": [
+      15,
+      19
+     ]
+    },
+    {
+     "text": "AT&Tunlimited",
+     "score": 0.88,
+     "y_pct": [
+      21,
+      27
+     ]
+    },
+    {
+     "text": "startingat",
+     "score": 0.801,
+     "y_pct": [
+      28,
+      36
+     ]
+    },
+    {
+     "text": "25",
+     "score": 0.64,
+     "y_pct": [
+      37,
+      49
+     ]
+    },
+    {
+     "text": "per line",
+     "score": 0.798,
+     "y_pct": [
+      43,
+      47
+     ]
+    },
+    {
+     "text": "for 4 lines",
+     "score": 0.809,
+     "y_pct": [
+      50,
+      54
+     ]
+    },
+    {
+     "text": "Terms&rest'sapply.",
+     "score": 0.821,
+     "y_pct": [
+      60,
+      63
+     ]
+    }
+   ]
+  }
+ ]
+}

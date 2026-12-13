@@ -1,0 +1,313 @@
+{
+ "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+ "ad_ids": [
+  "ad_130",
+  "ad_127",
+  "ad_183",
+  "ad_208"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "RSHEY",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    86,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HERSHEYS",
+   "at": "00:01",
+   "last_at": "00:14",
+   "y_pct": [
+    40,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HERSHEY'S",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    40,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CremeBas",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    59,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "NEW",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    36,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CremeBans",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    58,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CiemeBans",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    58,
+    64
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "RSHEY",
+     "score": 0.711,
+     "y_pct": [
+      86,
+      93
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.882,
+     "y_pct": [
+      40,
+      49
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2219,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2544,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.823,
+     "y_pct": [
+      53,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": []
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": []
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": []
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.875,
+     "y_pct": [
+      13,
+      22
+     ]
+    },
+    {
+     "text": "HERSHEYS",
+     "score": 0.873,
+     "y_pct": [
+      18,
+      26
+     ]
+    },
+    {
+     "text": "HERSHEY'S",
+     "score": 0.828,
+     "y_pct": [
+      40,
+      61
+     ]
+    },
+    {
+     "text": "CremeBas",
+     "score": 0.682,
+     "y_pct": [
+      59,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.881,
+     "y_pct": [
+      13,
+      22
+     ]
+    },
+    {
+     "text": "HERSHEYS",
+     "score": 0.877,
+     "y_pct": [
+      18,
+      26
+     ]
+    },
+    {
+     "text": "NEW",
+     "score": 0.636,
+     "y_pct": [
+      36,
+      41
+     ]
+    },
+    {
+     "text": "HERSHEY'S",
+     "score": 0.848,
+     "y_pct": [
+      40,
+      61
+     ]
+    },
+    {
+     "text": "CremeBans",
+     "score": 0.815,
+     "y_pct": [
+      58,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.832,
+     "y_pct": [
+      13,
+      22
+     ]
+    },
+    {
+     "text": "HERSHEYS",
+     "score": 0.822,
+     "y_pct": [
+      17,
+      26
+     ]
+    },
+    {
+     "text": "NEW",
+     "score": 0.743,
+     "y_pct": [
+      36,
+      41
+     ]
+    },
+    {
+     "text": "HERSHEY'S",
+     "score": 0.855,
+     "y_pct": [
+      40,
+      61
+     ]
+    },
+    {
+     "text": "CiemeBans",
+     "score": 0.774,
+     "y_pct": [
+      58,
+      64
+     ]
+    }
+   ]
+  }
+ ]
+}

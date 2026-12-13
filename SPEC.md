@@ -131,6 +131,27 @@ All human-reviewed before the full run.
 - 2-decimal values; measured zero = 0; undefined CPO = null/unavailable; partial_window ⇒ meets_limit null;
   projected ⇒ computed.
 
+### 3.10 Creative recommendations
+
+- **Keep / edit / make.** One recommendation per case: *keep* or *edit* an element of an existing ad (`ad_variant_id`
+  set, `element` = the part kept or changed), or *make* a new creative (`ad_variant_id: null`) when the request asks
+  for a new ad or a brief.
+- **Every recommendation cites a checkable detail** in `reference` plus its `source_id`, and that source is listed in
+  `evidence_refs_json`. Accepted references: a segment window (`mm:ss–mm:ss`, source = the `video-segment_*` row),
+  a verbatim copy, CTA or on-image text line (source = the ad), or an image detail paraphrasing the ad's media
+  description (≥60% of its content words found there). Code checks this; if the writer's reference fails, code
+  picks one (segment window for video elements, CTA for CTA edits, else the ad's first copy sentence) and the trace
+  logs `write:creative_ref`. The verifier rejects a row whose recommendation lacks a reference or an evidence ref.
+- **Segment metrics choose what to TEST; qualifying outcomes decide FUNDING.** CTA clicks per playbacks and the
+  window bounds (`video_segment_metrics`) pick the opening or element worth testing; they never move budget, which
+  follows only the outcome-based ranking (§3.5).
+- **New-creative briefs** give scene, headline/copy and CTA (`Scene: …; Headline: …; CTA: …`) with the inspiring
+  detail cited as above.
+- **Peer ads** (`ad_source = peer`, named reference delivery) are benchmarks only when code finds them comparable:
+  same qualifying event (goal), same audience and country as a case scope, and a settled report of that event by
+  `as_of` (measurement window). Otherwise the writer must say which check fails and may borrow the peer creative only
+  as an idea, citing the peer detail. In the scored set 4 of 57 peer references are comparable.
+
 ## 4. Parsing (LLM step 1)
 
 - 21 families: 17 verbatim templates (peer_benchmark, efficient_breakdown, commit_min_outcomes,
@@ -279,6 +300,8 @@ at 17:00 is stopped; unfinished cases ship with template text (logged per case i
 | 2026-12-13 | R2-Q8 | User installs Ollama via winget; pulls qwen2.5:7b and qwen2.5vl:7b start once `ollama --version` works. |
 
 ## 13. Changelog
+
+- 2026-12-13 — §3.10 creative rules enforced in code: writer schema gains `reference`/`source_id` and nullable ad id; `peer_info` comparability check in writer facts (peer cases only); new-creative flag; `creative_rec` verifies references and falls back; verifier requires reference + evidence ref. Judge chain ends in Ollama. Writers restarted (two local workers + a Groq-first worker ending in Ollama).
 
 - 2026-12-13 — VERIFY step now checks writer text: every number in an LLM rationale must equal a number in the engine facts it was given (or a total of the allocations); otherwise the templated rationale is used and `write:ungrounded` is traced. Media VLM cut (qwen2.5vl download ETA too late); 18 videos stay undescribed.
 

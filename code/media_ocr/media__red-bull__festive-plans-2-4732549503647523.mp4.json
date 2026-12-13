@@ -1,0 +1,196 @@
+{
+ "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+ "ad_ids": [
+  "ad_70",
+  "ad_68"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "dBull",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    11,
+    17
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Bull",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    88,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "THE",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    35,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RedBt",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    34,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PINK",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    38,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Forest Fruny",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ENERGYD",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    61,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Bull gives you wilings.",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    88,
+    93
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2680,
+   "text": [
+    {
+     "text": "dBull",
+     "score": 0.655,
+     "y_pct": [
+      11,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Red Bull",
+     "score": 0.804,
+     "y_pct": [
+      88,
+      93
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "THE",
+     "score": 0.744,
+     "y_pct": [
+      35,
+      39
+     ]
+    },
+    {
+     "text": "RedBt",
+     "score": 0.759,
+     "y_pct": [
+      34,
+      42
+     ]
+    },
+    {
+     "text": "PINK",
+     "score": 0.791,
+     "y_pct": [
+      38,
+      46
+     ]
+    },
+    {
+     "text": "Forest Fruny",
+     "score": 0.75,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "ENERGYD",
+     "score": 0.767,
+     "y_pct": [
+      61,
+      64
+     ]
+    },
+    {
+     "text": "Red Bull gives you wilings.",
+     "score": 0.88,
+     "y_pct": [
+      88,
+      93
+     ]
+    }
+   ]
+  }
+ ]
+}

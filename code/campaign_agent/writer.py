@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
@@ -79,6 +80,28 @@ def media_desc(ds: Dataset, ad_id: str) -> dict | None:
             "frames": [f for d in descs for f in (d.get("frames") or [])]}
 
 
+def peer_info(ds: Dataset, req: dict, delivery_id: str) -> dict:
+    """Peer reference delivery and a code-side comparability check (goal, audience, measurement window)."""
+    d = next((x for x in ds.tables["delivery_report"] if x["delivery_id"] == delivery_id), None)
+    if not d:
+        return {"delivery_id": delivery_id, "found": False, "benchmark_ok": False}
+    ad = ds.ads.get(d["ad_id"], {})
+    sc = ds.scopes.get(d["scope_id"], {})
+    events = {o["event"]: o for o in ds.outcomes_by_delivery.get(delivery_id, [])}
+    same_goal = req["success_event"] in events
+    case_scopes = ds.scopes_by_case.get(req["case_id"], [])
+    same_aud = any(s["audience"] == sc.get("audience") and s["country"] == sc.get("country") for s in case_scopes)
+    o = events.get(req["success_event"])
+    same_window = bool(o) and o["reported_on"] <= req["as_of"] and o.get("count") is not None
+    md = media_desc(ds, d["ad_id"]) or {}
+    return {"delivery_id": delivery_id, "peer_ad": d["ad_id"], "brand": ad.get("brand"),
+            "copy": (ad.get("ad_copy") or "")[:220], "cta": ad.get("cta"), "visible": (md.get("summary") or "")[:200],
+            "on_image_text": [t["text"] for t in (md.get("visible_text") or [])][:6],
+            "audience": sc.get("audience"), "peer_events": sorted(events),
+            "same_goal": same_goal, "same_audience": same_aud, "same_window": same_window,
+            "benchmark_ok": same_goal and same_aud and same_window}
+
+
 def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = None) -> dict:
     """Compact, number-complete fact sheet the writer may use (nothing else)."""
     cands = []
@@ -115,6 +138,12 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = 
                       "arms": [{k: ar[k] for k in ("arm_id", "ad_ids", "spend_usd", "qualifying_outcomes",
                                                   "cost_per_outcome", "secondary_rate_pct", "meets_limit")}
                                for ar in cp["arm_results"]]})
+    extra = {}
+    ref = slots.get("reference_delivery")
+    if ref and slots.get("_family") == "peer_benchmark":
+        extra["peer"] = peer_info(ds, req, ref)
+    if re.search(r"\bnew (still|still-image|image|video|ad|creative)\b|\bbrief for\b", req["question"], re.I):
+        extra["wants_new_creative"] = True
     seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations] or ads,
                        set(plan.scope_caps), req["as_of"])
     return {
@@ -123,7 +152,7 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = 
         "secondary": f"{req['secondary_metric']} {req['secondary_operator']} {req['secondary_limit_pct']}%",
         "allocations": plan.allocations, "unallocated": plan.unallocated,
         "candidates": cands, "ads": copy, "completed_tests": comps,
-        "best_video_segment": seg, "needs_test_design": wants_test(req, slots),
+        "best_video_segment": seg, "needs_test_design": wants_test(req, slots), **extra,
     }
 
 
@@ -154,7 +183,8 @@ SCHEMA = {"type": "object", "properties": {"cases": {"type": "array", "items": {
         "arms": {"type": "array", "items": {"type": "string"}}, "varied": {"type": "array", "items": {"type": "string"}},
         "held_fixed": {"type": "array", "items": {"type": "string"}}, "decision_rule": {"type": "string"}}},
     "creative": {"type": ["object", "null"], "properties": {
-        "ad_variant_id": {"type": "string"}, "element": {"type": "string"}, "proposed_change": {"type": "string"},
+        "ad_variant_id": {"type": ["string", "null"]}, "element": {"type": "string"}, "proposed_change": {"type": "string"},
+        "reference": {"type": ["string", "null"]}, "source_id": {"type": ["string", "null"]},
         "reason": {"type": "string"}}}},
     "required": ["case_id", "rationale"]}}}, "required": ["cases"]}
 
@@ -164,7 +194,9 @@ Rules:
 - rationale: 2-4 plain sentences: what is funded where and why (objective metric + secondary limit), what is left unallocated and why, and what pending or excluded evidence could change the plan.
 - comparison_findings: one per completed test: what changed, both arms' primary and secondary results, which met the limit, what is pending, and whether it changes the recommendation. Give a specific element credit only if only that element changed.
 - proposed_test: only when needs_test_design is true. Two descriptive arm names (e.g. "current opening", "product demo first"), what varies (one element), what stays fixed (audience, placement, offer, CTA, spend per arm), and decision_rule as one sentence: "Switch if <arm> lowers/raises <primary metric> and <secondary metric> stays <op> <limit>% after both arms settle."
-- creative: one keep/edit suggestion for a funded ad (element such as "video opening", "headline", "CTA", "image"); cite the best_video_segment window or a copy line from FACTS when you use it.
+- creative: one keep/edit/make suggestion. element = the part kept or changed ("video opening", "headline", "CTA", "image"). reference = the exact detail it rests on: a best_video_segment window (source_id = its segment_id), a verbatim copy/CTA line or on-image text line from FACTS (source_id = that ad), or an image detail from an ad's "visible" summary (source_id = that ad). Segment metrics only choose what to TEST; only qualifying outcomes justify FUNDING, so never say a segment result earns budget.
+- If FACTS has wants_new_creative, set ad_variant_id null and write proposed_change as a brief: "Scene: ...; Headline: ...; CTA: ..." with reference/source_id naming the detail that inspired it.
+- If FACTS has peer: use the peer ad as a benchmark only when peer.benchmark_ok is true; otherwise say it is not comparable (name the failing check: goal, audience or window) and borrow it as an idea only, citing the peer detail (source_id = peer ad).
 Return {"cases":[...]} with one object per case_id."""
 
 

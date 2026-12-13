@@ -1,0 +1,233 @@
+{
+ "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+ "ad_ids": [
+  "ad_67",
+  "ad_69",
+  "ad_166"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "dBu",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    28,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Bul",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    77,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ZIRO CALORIES",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    24,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "THE",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RedBu",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    37,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PINK",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    40,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "edBull",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    47,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ForestFraits",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    51,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ENERGYPO",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    57,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Bull gives you wilings.",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    77,
+    81
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": []
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2680,
+   "text": [
+    {
+     "text": "dBu",
+     "score": 0.693,
+     "y_pct": [
+      28,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Red Bul",
+     "score": 0.859,
+     "y_pct": [
+      77,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "ZIRO CALORIES",
+     "score": 0.849,
+     "y_pct": [
+      24,
+      28
+     ]
+    },
+    {
+     "text": "THE",
+     "score": 0.74,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "RedBu",
+     "score": 0.767,
+     "y_pct": [
+      37,
+      43
+     ]
+    },
+    {
+     "text": "PINK",
+     "score": 0.762,
+     "y_pct": [
+      40,
+      45
+     ]
+    },
+    {
+     "text": "edBull",
+     "score": 0.773,
+     "y_pct": [
+      47,
+      59
+     ]
+    },
+    {
+     "text": "ForestFraits",
+     "score": 0.728,
+     "y_pct": [
+      51,
+      53
+     ]
+    },
+    {
+     "text": "ENERGYPO",
+     "score": 0.679,
+     "y_pct": [
+      57,
+      60
+     ]
+    },
+    {
+     "text": "Red Bull gives you wilings.",
+     "score": 0.911,
+     "y_pct": [
+      77,
+      81
+     ]
+    }
+   ]
+  }
+ ]
+}

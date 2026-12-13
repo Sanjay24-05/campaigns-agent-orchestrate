@@ -1,0 +1,278 @@
+{
+ "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+ "ad_ids": [
+  "ad_128",
+  "ad_129",
+  "ad_209"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "SIZE",
+   "at": "00:00",
+   "last_at": "00:02",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HERSHEY'S",
+   "at": "00:00",
+   "last_at": "00:06",
+   "y_pct": [
+    49,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SalledCamelreme",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    58,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HERSHEY",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    49,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SaltedCaramel Creme",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    58,
+    65
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "HERSHEYS",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    45,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "KING",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Aijfogato",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    54,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CremeBars",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    58,
+    64
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "emeBars",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    59,
+    64
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "SIZE",
+     "score": 0.65,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "HERSHEY'S",
+     "score": 0.788,
+     "y_pct": [
+      49,
+      61
+     ]
+    },
+    {
+     "text": "SalledCamelreme",
+     "score": 0.752,
+     "y_pct": [
+      58,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "HERSHEY",
+     "score": 0.787,
+     "y_pct": [
+      49,
+      63
+     ]
+    },
+    {
+     "text": "SaltedCaramel Creme",
+     "score": 0.765,
+     "y_pct": [
+      58,
+      65
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.854,
+     "y_pct": [
+      45,
+      58
+     ]
+    },
+    {
+     "text": "KING",
+     "score": 0.71,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Aijfogato",
+     "score": 0.657,
+     "y_pct": [
+      54,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2220,
+   "text": [
+    {
+     "text": "HERSHEYS",
+     "score": 0.837,
+     "y_pct": [
+      45,
+      58
+     ]
+    },
+    {
+     "text": "SIZE",
+     "score": 0.696,
+     "y_pct": [
+      52,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2753,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "HERSHEY'S",
+     "score": 0.852,
+     "y_pct": [
+      40,
+      61
+     ]
+    },
+    {
+     "text": "CremeBars",
+     "score": 0.814,
+     "y_pct": [
+      58,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "HERSHEY'S",
+     "score": 0.865,
+     "y_pct": [
+      40,
+      61
+     ]
+    },
+    {
+     "text": "emeBars",
+     "score": 0.615,
+     "y_pct": [
+      59,
+      64
+     ]
+    }
+   ]
+  }
+ ]
+}

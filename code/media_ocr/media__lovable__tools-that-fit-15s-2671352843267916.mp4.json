@@ -1,0 +1,5713 @@
+{
+ "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+ "ad_ids": [
+  "ad_116",
+  "ad_113",
+  "ad_114",
+  "ad_179",
+  "ad_180",
+  "ad_199",
+  "ad_198"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Still",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    25,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Damson&Ryecrew·10",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Maya",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Anyone take my Thu close?",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    53,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sam",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Running10late",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    63,
+    67
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Priya",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OffFri-Mon?",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    72,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Still sorting shifts",
+   "at": "00:01",
+   "last_at": "00:05",
+   "y_pct": [
+    25,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "in the group chat?",
+   "at": "00:01",
+   "last_at": "00:05",
+   "y_pct": [
+    31,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AskLovable...",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    48,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Createl",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    46,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Create a sharl",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    46,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Still sortingshifts",
+   "at": "00:03",
+   "last_at": "00:04",
+   "y_pct": [
+    25,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Createasharedshiftschedule",
+   "at": "00:03",
+   "last_at": "00:05",
+   "y_pct": [
+    47,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "wil",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    52,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Stillsortingshifts",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    25,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "withattendance",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    52,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "with attendance and lel",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    52,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "withattendanceand leave",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    52,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ashared with10",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    17,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Damson&RyeShifts",
+   "at": "00:06",
+   "last_at": "00:08",
+   "y_pct": [
+    17,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thisweek",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    23,
+    26
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thu,Nov12toSun,Nov.15",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    27,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fri13",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sat 14",
+   "at": "00:06",
+   "last_at": "00:08",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Th12",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sun 15",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "3-10p",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    36,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "6a-1p",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    36,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Maya Chen",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "10a-4p",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    36,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Close",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    38,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Shilead",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Open",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    38,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Leo Ramos",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chose",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    45,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Berista",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    45,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "98-3p",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sam whitfield",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "7a-2p",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Batista",
+   "at": "00:06",
+   "last_at": "00:09",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Mid",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "100-4p",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Priya Nair",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FroMofnouse",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Today",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Timeoff",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Irequest",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ins5-58a",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fti, Nov13toMon,Nov36-4days",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Check in",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dectine",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    78,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Approve",
+   "at": "00:06",
+   "last_at": "00:08",
+   "y_pct": [
+    78,
+    81
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Shared with10",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    16,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thu,Nov12toSun,Nov15",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    26,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thu 12",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fn13",
+   "at": "00:06",
+   "last_at": "00:09",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sun15",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ba-1p",
+   "at": "00:06",
+   "last_at": "00:09",
+   "y_pct": [
+    36,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "LeoRamos",
+   "at": "00:06",
+   "last_at": "00:08",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Burista",
+   "at": "00:06",
+   "last_at": "00:09",
+   "y_pct": [
+    45,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "9a-3p",
+   "at": "00:06",
+   "last_at": "00:12",
+   "y_pct": [
+    49,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SamWhitfield",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ope",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "68-1p",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Feormofhouse",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    59,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Time off",
+   "at": "00:06",
+   "last_at": "00:09",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tregoest",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In5:58a",
+   "at": "00:06",
+   "last_at": "00:11",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fei,Nov13boMon,Now15-4day",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Decline",
+   "at": "00:06",
+   "last_at": "00:08",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sharedwith0",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    16,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thu12",
+   "at": "00:07",
+   "last_at": "00:11",
+   "y_pct": [
+    31,
+    33
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cise",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Betista",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Md",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Frormofhouse",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    59,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Opes",
+   "at": "00:07",
+   "last_at": "00:09",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Trequest",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In5:58s",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fi,Nov13toMon,No54days",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Checkin",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fi,Nov13toMon,No154days",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sharedwitn 0",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    16,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Damson&Rye Shifts",
+   "at": "00:09",
+   "last_at": "00:12",
+   "y_pct": [
+    17,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sat14",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    31,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Stint load",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Off",
+   "at": "00:09",
+   "last_at": "00:12",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fromofhouse",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    59,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Loave",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Leave",
+   "at": "00:09",
+   "last_at": "00:12",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "2012",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    66,
+    67
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Allcaughtup",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    65,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In5-58a",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fi,Nov13toMon,NovE4day",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    72,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In9:10a",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Appeoved",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Oneschedulethe",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    8,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "wholeteamcansee",
+   "at": "00:09",
+   "last_at": "00:12",
+   "y_pct": [
+    14,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "-shared with10",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    26,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tody",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    41,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Shift lead",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    48,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Barista",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    55,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ciose",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    55,
+    57
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ga-3p",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    59,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Front ofhouso",
+   "at": "00:09",
+   "last_at": "00:10",
+   "y_pct": [
+    68,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Leavo",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    69,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "All caughtup",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    75,
+    78
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fei,Nov13toMonNob-4dsy",
+   "at": "00:09",
+   "last_at": "00:10",
+   "y_pct": [
+    82,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In9:10",
+   "at": "00:09",
+   "last_at": "00:10",
+   "y_pct": [
+    88,
+    90
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Approved",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    88,
+    90
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fromtofhouto",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    69,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fei,Nov13toMonNo-4dsy",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    82,
+    84
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In9:100",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    88,
+    90
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "One schedulethe",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    8,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "GRASharedwith10",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    36,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Thu,Nov.121oSun,Nov15",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    45,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Yha12",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Fr13",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Orew",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    50,
+    52
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ga-1p",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    55,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "10-4p",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    55,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dathta",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "108-4p",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Famwhitfield",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    69,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "78-2p",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    68,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Darista",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    71,
+    73
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Frontof heeise",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    78,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Yime off",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    84,
+    87
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "All eaught up",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    84,
+    87
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "m 5-58a",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    90,
+    92
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Frn,Nov13teMon,Nov4days",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    91,
+    93
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sam Whitfiold",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    96,
+    98
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "In9:108",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    97,
+    99
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OApproved",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    97,
+    100
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Build what",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    38,
+    43
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "you need with",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    44,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Lovable",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    55,
+    62
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "Still",
+     "score": 0.826,
+     "y_pct": [
+      25,
+      30
+     ]
+    },
+    {
+     "text": "Damson&Ryecrew·10",
+     "score": 0.886,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Maya",
+     "score": 0.709,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Anyone take my Thu close?",
+     "score": 0.9,
+     "y_pct": [
+      53,
+      58
+     ]
+    },
+    {
+     "text": "Sam",
+     "score": 0.729,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Running10late",
+     "score": 0.85,
+     "y_pct": [
+      63,
+      67
+     ]
+    },
+    {
+     "text": "Priya",
+     "score": 0.753,
+     "y_pct": [
+      68,
+      71
+     ]
+    },
+    {
+     "text": "OffFri-Mon?",
+     "score": 0.878,
+     "y_pct": [
+      72,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "Still sorting shifts",
+     "score": 0.886,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.903,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "AskLovable...",
+     "score": 0.9,
+     "y_pct": [
+      48,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1663,
+   "text": [
+    {
+     "text": "Still sorting shifts",
+     "score": 0.885,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.87,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Createl",
+     "score": 0.825,
+     "y_pct": [
+      46,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "Still sorting shifts",
+     "score": 0.88,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.867,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Create a sharl",
+     "score": 0.805,
+     "y_pct": [
+      46,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "Still sortingshifts",
+     "score": 0.869,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.891,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Createasharedshiftschedule",
+     "score": 0.911,
+     "y_pct": [
+      47,
+      50
+     ]
+    },
+    {
+     "text": "wil",
+     "score": 0.693,
+     "y_pct": [
+      52,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3691,
+   "text": [
+    {
+     "text": "Stillsortingshifts",
+     "score": 0.874,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.894,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Createasharedshiftschedule",
+     "score": 0.892,
+     "y_pct": [
+      47,
+      50
+     ]
+    },
+    {
+     "text": "withattendance",
+     "score": 0.909,
+     "y_pct": [
+      52,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Still sortingshifts",
+     "score": 0.922,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.852,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Createasharedshiftschedule",
+     "score": 0.926,
+     "y_pct": [
+      46,
+      50
+     ]
+    },
+    {
+     "text": "with attendance and lel",
+     "score": 0.926,
+     "y_pct": [
+      52,
+      57
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "Still sorting shifts",
+     "score": 0.91,
+     "y_pct": [
+      25,
+      31
+     ]
+    },
+    {
+     "text": "in the group chat?",
+     "score": 0.909,
+     "y_pct": [
+      31,
+      37
+     ]
+    },
+    {
+     "text": "Createasharedshiftschedule",
+     "score": 0.913,
+     "y_pct": [
+      46,
+      50
+     ]
+    },
+    {
+     "text": "withattendanceand leave",
+     "score": 0.875,
+     "y_pct": [
+      52,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "ashared with10",
+     "score": 0.778,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Damson&RyeShifts",
+     "score": 0.853,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.801,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov.15",
+     "score": 0.831,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "Fri13",
+     "score": 0.702,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sat 14",
+     "score": 0.826,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Th12",
+     "score": 0.744,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.745,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.82,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.814,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.768,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.827,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.689,
+     "y_pct": [
+      38,
+      41
+     ]
+    },
+    {
+     "text": "Shilead",
+     "score": 0.613,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.666,
+     "y_pct": [
+      38,
+      41
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.784,
+     "y_pct": [
+      43,
+      46
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.699,
+     "y_pct": [
+      43,
+      46
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.815,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.826,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Chose",
+     "score": 0.634,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Berista",
+     "score": 0.636,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.779,
+     "y_pct": [
+      45,
+      48
+     ]
+    },
+    {
+     "text": "98-3p",
+     "score": 0.701,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.726,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Sam whitfield",
+     "score": 0.792,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.703,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Batista",
+     "score": 0.735,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Mid",
+     "score": 0.645,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.749,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.792,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.787,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "100-4p",
+     "score": 0.729,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.768,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.818,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "FroMofnouse",
+     "score": 0.77,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Chose",
+     "score": 0.719,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.635,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.752,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Timeoff",
+     "score": 0.829,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Irequest",
+     "score": 0.774,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.837,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.787,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "Ins5-58a",
+     "score": 0.708,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fti, Nov13toMon,Nov36-4days",
+     "score": 0.735,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.853,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Check in",
+     "score": 0.729,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Dectine",
+     "score": 0.775,
+     "y_pct": [
+      78,
+      81
+     ]
+    },
+    {
+     "text": "Approve",
+     "score": 0.859,
+     "y_pct": [
+      78,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6300,
+   "text": [
+    {
+     "text": "Shared with10",
+     "score": 0.747,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "Damson&RyeShifts",
+     "score": 0.878,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.866,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.862,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Thu 12",
+     "score": 0.7,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Fn13",
+     "score": 0.643,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sun15",
+     "score": 0.825,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.81,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Ba-1p",
+     "score": 0.703,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.781,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.794,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.709,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.826,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.787,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "LeoRamos",
+     "score": 0.875,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.785,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Burista",
+     "score": 0.737,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Chose",
+     "score": 0.702,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.703,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.668,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.803,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.752,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "SamWhitfield",
+     "score": 0.836,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.819,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Batista",
+     "score": 0.799,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Mid",
+     "score": 0.623,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Ope",
+     "score": 0.726,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.827,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "68-1p",
+     "score": 0.629,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.751,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.839,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.844,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Feormofhouse",
+     "score": 0.801,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Chose",
+     "score": 0.703,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.704,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Time off",
+     "score": 0.787,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Tregoest",
+     "score": 0.686,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.848,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.804,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.691,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fei,Nov13boMon,Now15-4day",
+     "score": 0.698,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.787,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Check in",
+     "score": 0.739,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Decline",
+     "score": 0.837,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Approve",
+     "score": 0.831,
+     "y_pct": [
+      78,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "Sharedwith0",
+     "score": 0.748,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "Damson&RyeShifts",
+     "score": 0.89,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.811,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.861,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Fn13",
+     "score": 0.704,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.682,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "Sat 14",
+     "score": 0.638,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.709,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.709,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.84,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.799,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.678,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.795,
+     "y_pct": [
+      41,
+      44
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.79,
+     "y_pct": [
+      42,
+      45
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.784,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "LeoRamos",
+     "score": 0.865,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.749,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Cise",
+     "score": 0.653,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Burista",
+     "score": 0.737,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.72,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.682,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.817,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.766,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "SamWhitfield",
+     "score": 0.836,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.817,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Betista",
+     "score": 0.726,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Md",
+     "score": 0.644,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.705,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.825,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.735,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.776,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.811,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Frormofhouse",
+     "score": 0.787,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Chose",
+     "score": 0.687,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Opes",
+     "score": 0.752,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Time off",
+     "score": 0.836,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Trequest",
+     "score": 0.752,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.841,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "In5:58s",
+     "score": 0.676,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fi,Nov13toMon,No54days",
+     "score": 0.773,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.796,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Check in",
+     "score": 0.733,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Decline",
+     "score": 0.832,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Approve",
+     "score": 0.848,
+     "y_pct": [
+      78,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7963,
+   "text": [
+    {
+     "text": "Sharedwith0",
+     "score": 0.748,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "Damson&RyeShifts",
+     "score": 0.885,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.811,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.861,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Fn13",
+     "score": 0.704,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.68,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "Sat 14",
+     "score": 0.638,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.709,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.72,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.839,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.799,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.692,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.75,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.752,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.784,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "LeoRamos",
+     "score": 0.875,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.749,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Burista",
+     "score": 0.737,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.747,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.697,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.8,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.817,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "SamWhitfield",
+     "score": 0.836,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.816,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Betista",
+     "score": 0.726,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Md",
+     "score": 0.644,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.705,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.825,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.735,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.777,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.811,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Frormofhouse",
+     "score": 0.79,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.686,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Opes",
+     "score": 0.752,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Time off",
+     "score": 0.787,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Trequest",
+     "score": 0.779,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.842,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.722,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fi,Nov13toMon,No54days",
+     "score": 0.773,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.798,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Checkin",
+     "score": 0.837,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Decline",
+     "score": 0.743,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Approve",
+     "score": 0.834,
+     "y_pct": [
+      78,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "Sharedwith0",
+     "score": 0.748,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "Damson&RyeShifts",
+     "score": 0.885,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.811,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.861,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Fn13",
+     "score": 0.704,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.68,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "Sat 14",
+     "score": 0.638,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.709,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.72,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.839,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.799,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.695,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.75,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.753,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.784,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "LeoRamos",
+     "score": 0.875,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.749,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Burista",
+     "score": 0.737,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.749,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.697,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.8,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.817,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "SamWhitfield",
+     "score": 0.836,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.816,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Betista",
+     "score": 0.726,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Md",
+     "score": 0.644,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.705,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.825,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.735,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.778,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.811,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Frormofhouse",
+     "score": 0.79,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.686,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Opes",
+     "score": 0.752,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Time off",
+     "score": 0.787,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Trequest",
+     "score": 0.779,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.842,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.838,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.722,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fi,Nov13toMon,No154days",
+     "score": 0.771,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.798,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Checkin",
+     "score": 0.797,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Decline",
+     "score": 0.743,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Approve",
+     "score": 0.834,
+     "y_pct": [
+      78,
+      81
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "Sharedwitn 0",
+     "score": 0.705,
+     "y_pct": [
+      16,
+      20
+     ]
+    },
+    {
+     "text": "Damson&Rye Shifts",
+     "score": 0.829,
+     "y_pct": [
+      17,
+      20
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.803,
+     "y_pct": [
+      23,
+      26
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.878,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Fn13",
+     "score": 0.669,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.676,
+     "y_pct": [
+      31,
+      33
+     ]
+    },
+    {
+     "text": "Sat14",
+     "score": 0.656,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.709,
+     "y_pct": [
+      31,
+      34
+     ]
+    },
+    {
+     "text": "Ba-1p",
+     "score": 0.729,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.766,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.794,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Stint load",
+     "score": 0.618,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.737,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.751,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.821,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.785,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.828,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.786,
+     "y_pct": [
+      42,
+      46
+     ]
+    },
+    {
+     "text": "Burista",
+     "score": 0.702,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.739,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.697,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.814,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.813,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Samwhitfield",
+     "score": 0.822,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.82,
+     "y_pct": [
+      49,
+      52
+     ]
+    },
+    {
+     "text": "Batista",
+     "score": 0.788,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Md",
+     "score": 0.647,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.684,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.732,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.609,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.836,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.672,
+     "y_pct": [
+      56,
+      59
+     ]
+    },
+    {
+     "text": "Fromofhouse",
+     "score": 0.81,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "Opes",
+     "score": 0.742,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Loave",
+     "score": 0.626,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.725,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Time off",
+     "score": 0.823,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "2012",
+     "score": 0.709,
+     "y_pct": [
+      66,
+      67
+     ]
+    },
+    {
+     "text": "Allcaughtup",
+     "score": 0.826,
+     "y_pct": [
+      65,
+      68
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.873,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.834,
+     "y_pct": [
+      70,
+      73
+     ]
+    },
+    {
+     "text": "In5-58a",
+     "score": 0.689,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Fi,Nov13toMon,NovE4day",
+     "score": 0.752,
+     "y_pct": [
+      72,
+      74
+     ]
+    },
+    {
+     "text": "Sam Whitfield",
+     "score": 0.776,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "In9:10a",
+     "score": 0.822,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Appeoved",
+     "score": 0.843,
+     "y_pct": [
+      78,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9991,
+   "text": [
+    {
+     "text": "Oneschedulethe",
+     "score": 0.859,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "wholeteamcansee",
+     "score": 0.894,
+     "y_pct": [
+      14,
+      19
+     ]
+    },
+    {
+     "text": "Damson&Rye Shifts",
+     "score": 0.86,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "-shared with10",
+     "score": 0.761,
+     "y_pct": [
+      26,
+      30
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.852,
+     "y_pct": [
+      32,
+      36
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.803,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.78,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Fri13",
+     "score": 0.692,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sat14",
+     "score": 0.731,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Tody",
+     "score": 0.632,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.807,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.779,
+     "y_pct": [
+      46,
+      49
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.819,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.796,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "Shift lead",
+     "score": 0.765,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.698,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.77,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.778,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.694,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.849,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.788,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.797,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.722,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.667,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.773,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Ciose",
+     "score": 0.714,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.751,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.785,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Samwhitfield",
+     "score": 0.81,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.809,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.794,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.786,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.782,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.611,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.656,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.781,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.627,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Front ofhouso",
+     "score": 0.685,
+     "y_pct": [
+      68,
+      70
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.664,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leavo",
+     "score": 0.667,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.789,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.739,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.83,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Timeoff",
+     "score": 0.867,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "All caughtup",
+     "score": 0.868,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.828,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.819,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.677,
+     "y_pct": [
+      81,
+      83
+     ]
+    },
+    {
+     "text": "Fei,Nov13toMonNob-4dsy",
+     "score": 0.763,
+     "y_pct": [
+      82,
+      84
+     ]
+    },
+    {
+     "text": "Sam whitfield",
+     "score": 0.848,
+     "y_pct": [
+      86,
+      89
+     ]
+    },
+    {
+     "text": "In9:10",
+     "score": 0.688,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.652,
+     "y_pct": [
+      88,
+      91
+     ]
+    },
+    {
+     "text": "Approved",
+     "score": 0.869,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "Oneschedulethe",
+     "score": 0.859,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "wholeteamcansee",
+     "score": 0.894,
+     "y_pct": [
+      14,
+      19
+     ]
+    },
+    {
+     "text": "Damson&Rye Shifts",
+     "score": 0.86,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "-shared with10",
+     "score": 0.761,
+     "y_pct": [
+      26,
+      30
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.852,
+     "y_pct": [
+      32,
+      36
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.803,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.78,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Fri13",
+     "score": 0.692,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sat14",
+     "score": 0.731,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Tody",
+     "score": 0.632,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.807,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.779,
+     "y_pct": [
+      46,
+      49
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.819,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.796,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "Shift lead",
+     "score": 0.765,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.698,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.77,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.778,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.694,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.849,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.788,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.797,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.722,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.667,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.773,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Ciose",
+     "score": 0.714,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.751,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.785,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Samwhitfield",
+     "score": 0.81,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.809,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.794,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.786,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.782,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.611,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.656,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.781,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.627,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Front ofhouso",
+     "score": 0.685,
+     "y_pct": [
+      68,
+      70
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.664,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leavo",
+     "score": 0.667,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.789,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.739,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.83,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Timeoff",
+     "score": 0.867,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "All caughtup",
+     "score": 0.868,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.828,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.819,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.677,
+     "y_pct": [
+      81,
+      83
+     ]
+    },
+    {
+     "text": "Fei,Nov13toMonNob-4dsy",
+     "score": 0.763,
+     "y_pct": [
+      82,
+      84
+     ]
+    },
+    {
+     "text": "Sam whitfield",
+     "score": 0.848,
+     "y_pct": [
+      86,
+      89
+     ]
+    },
+    {
+     "text": "In9:10",
+     "score": 0.688,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.652,
+     "y_pct": [
+      88,
+      91
+     ]
+    },
+    {
+     "text": "Approved",
+     "score": 0.869,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "Oneschedulethe",
+     "score": 0.855,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "wholeteamcansee",
+     "score": 0.882,
+     "y_pct": [
+      14,
+      19
+     ]
+    },
+    {
+     "text": "Damson&Rye Shifts",
+     "score": 0.86,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "-shared with10",
+     "score": 0.761,
+     "y_pct": [
+      26,
+      30
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.852,
+     "y_pct": [
+      32,
+      36
+     ]
+    },
+    {
+     "text": "Thu,Nov12toSun,Nov15",
+     "score": 0.819,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Thu12",
+     "score": 0.776,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Fri13",
+     "score": 0.7,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sat14",
+     "score": 0.734,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Tody",
+     "score": 0.632,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "Sun 15",
+     "score": 0.807,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.756,
+     "y_pct": [
+      46,
+      49
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.819,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.796,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "Shift lead",
+     "score": 0.765,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.708,
+     "y_pct": [
+      48,
+      50
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.749,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.776,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.693,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.849,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.754,
+     "y_pct": [
+      52,
+      55
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.797,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Close",
+     "score": 0.73,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.773,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "Ciose",
+     "score": 0.692,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.742,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "10a-4p",
+     "score": 0.785,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Samwhitfield",
+     "score": 0.81,
+     "y_pct": [
+      60,
+      62
+     ]
+    },
+    {
+     "text": "7a-2p",
+     "score": 0.729,
+     "y_pct": [
+      59,
+      62
+     ]
+    },
+    {
+     "text": "Barista",
+     "score": 0.794,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.786,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "6a-1p",
+     "score": 0.779,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.622,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.677,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.781,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Off",
+     "score": 0.616,
+     "y_pct": [
+      66,
+      69
+     ]
+    },
+    {
+     "text": "Fromtofhouto",
+     "score": 0.738,
+     "y_pct": [
+      69,
+      70
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.605,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leavo",
+     "score": 0.675,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.726,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.831,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Timeoff",
+     "score": 0.867,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "All caughtup",
+     "score": 0.868,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.828,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.819,
+     "y_pct": [
+      80,
+      82
+     ]
+    },
+    {
+     "text": "In5:58a",
+     "score": 0.676,
+     "y_pct": [
+      81,
+      83
+     ]
+    },
+    {
+     "text": "Fei,Nov13toMonNo-4dsy",
+     "score": 0.783,
+     "y_pct": [
+      82,
+      84
+     ]
+    },
+    {
+     "text": "Sam whitfield",
+     "score": 0.848,
+     "y_pct": [
+      86,
+      89
+     ]
+    },
+    {
+     "text": "In9:100",
+     "score": 0.622,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "ga-3p",
+     "score": 0.652,
+     "y_pct": [
+      88,
+      91
+     ]
+    },
+    {
+     "text": "Approved",
+     "score": 0.868,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "One schedulethe",
+     "score": 0.818,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "wholeteamcansee",
+     "score": 0.875,
+     "y_pct": [
+      14,
+      19
+     ]
+    },
+    {
+     "text": "Damson&Rye Shifts",
+     "score": 0.841,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "GRASharedwith10",
+     "score": 0.751,
+     "y_pct": [
+      36,
+      39
+     ]
+    },
+    {
+     "text": "Thisweek",
+     "score": 0.873,
+     "y_pct": [
+      41,
+      45
+     ]
+    },
+    {
+     "text": "Thu,Nov.121oSun,Nov15",
+     "score": 0.719,
+     "y_pct": [
+      45,
+      48
+     ]
+    },
+    {
+     "text": "Yha12",
+     "score": 0.665,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Fr13",
+     "score": 0.643,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Orew",
+     "score": 0.641,
+     "y_pct": [
+      50,
+      52
+     ]
+    },
+    {
+     "text": "Sun15",
+     "score": 0.663,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "Ga-1p",
+     "score": 0.606,
+     "y_pct": [
+      55,
+      58
+     ]
+    },
+    {
+     "text": "Maya Chen",
+     "score": 0.849,
+     "y_pct": [
+      55,
+      57
+     ]
+    },
+    {
+     "text": "10-4p",
+     "score": 0.65,
+     "y_pct": [
+      55,
+      58
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.761,
+     "y_pct": [
+      57,
+      60
+     ]
+    },
+    {
+     "text": "Mid",
+     "score": 0.708,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.801,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.767,
+     "y_pct": [
+      61,
+      64
+     ]
+    },
+    {
+     "text": "Ga-1p",
+     "score": 0.615,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Leo Ramos",
+     "score": 0.811,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "3-10p",
+     "score": 0.765,
+     "y_pct": [
+      62,
+      64
+     ]
+    },
+    {
+     "text": "Dathta",
+     "score": 0.658,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.682,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "108-4p",
+     "score": 0.82,
+     "y_pct": [
+      68,
+      71
+     ]
+    },
+    {
+     "text": "98-3p",
+     "score": 0.678,
+     "y_pct": [
+      68,
+      71
+     ]
+    },
+    {
+     "text": "Famwhitfield",
+     "score": 0.707,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "78-2p",
+     "score": 0.678,
+     "y_pct": [
+      68,
+      71
+     ]
+    },
+    {
+     "text": "Darista",
+     "score": 0.672,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Mid",
+     "score": 0.701,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.651,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "Ga-1p",
+     "score": 0.659,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.621,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "off",
+     "score": 0.625,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.818,
+     "y_pct": [
+      75,
+      78
+     ]
+    },
+    {
+     "text": "Frontof heeise",
+     "score": 0.624,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Open",
+     "score": 0.668,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.745,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Leave",
+     "score": 0.696,
+     "y_pct": [
+      78,
+      80
+     ]
+    },
+    {
+     "text": "Today",
+     "score": 0.785,
+     "y_pct": [
+      84,
+      87
+     ]
+    },
+    {
+     "text": "Yime off",
+     "score": 0.824,
+     "y_pct": [
+      84,
+      87
+     ]
+    },
+    {
+     "text": "All eaught up",
+     "score": 0.737,
+     "y_pct": [
+      84,
+      87
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.778,
+     "y_pct": [
+      89,
+      92
+     ]
+    },
+    {
+     "text": "Priya Nair",
+     "score": 0.825,
+     "y_pct": [
+      89,
+      91
+     ]
+    },
+    {
+     "text": "m 5-58a",
+     "score": 0.621,
+     "y_pct": [
+      90,
+      92
+     ]
+    },
+    {
+     "text": "Frn,Nov13teMon,Nov4days",
+     "score": 0.617,
+     "y_pct": [
+      91,
+      93
+     ]
+    },
+    {
+     "text": "Sam Whitfiold",
+     "score": 0.859,
+     "y_pct": [
+      96,
+      98
+     ]
+    },
+    {
+     "text": "In9:108",
+     "score": 0.636,
+     "y_pct": [
+      97,
+      99
+     ]
+    },
+    {
+     "text": "9a-3p",
+     "score": 0.79,
+     "y_pct": [
+      98,
+      100
+     ]
+    },
+    {
+     "text": "OApproved",
+     "score": 0.794,
+     "y_pct": [
+      97,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Build what",
+     "score": 0.838,
+     "y_pct": [
+      38,
+      43
+     ]
+    },
+    {
+     "text": "you need with",
+     "score": 0.823,
+     "y_pct": [
+      44,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Build what",
+     "score": 0.816,
+     "y_pct": [
+      38,
+      43
+     ]
+    },
+    {
+     "text": "you need with",
+     "score": 0.756,
+     "y_pct": [
+      44,
+      50
+     ]
+    },
+    {
+     "text": "Lovable",
+     "score": 0.825,
+     "y_pct": [
+      55,
+      62
+     ]
+    }
+   ]
+  }
+ ]
+}

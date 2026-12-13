@@ -15,7 +15,7 @@ from .data import Dataset
 from .rows import HEADER, build_row
 from .testplan import feasibility, wants_test
 from .verify import verify_row
-from .writer import best_segment, facts, facts_hash, ungrounded_numbers, well_formed
+from .writer import best_segment, facts, facts_hash, media_desc, ungrounded_numbers, well_formed
 
 TRACE_DIR = CODE_DIR / "evaluation" / "traces"
 
@@ -41,6 +41,72 @@ class Tracer:
         with open(TRACE_DIR / f"{self.case_id}.jsonl", "w", encoding="utf-8", newline="\n") as f:
             for ln in self.lines:
                 f.write(json.dumps(ln, ensure_ascii=False) + "\n")
+
+
+def _norm(t: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9%$.]+", " ", (t or "").lower()).strip()
+
+
+def _ref_ok(ds: Dataset, ref: str | None, sid: str | None, seg: dict | None, wf: dict) -> bool:
+    """A creative reference must be checkable against its cited source (SPEC 3.10)."""
+    if not ref or not sid or sid not in ds.all_ids:
+        return False
+    if seg and sid == seg["segment_id"]:
+        return _norm(ref) == _norm(seg["window"])
+    peer = wf.get("peer") or {}
+    texts = []
+    if sid in ds.ads:
+        a = ds.ads[sid]
+        md = media_desc(ds, sid) or {}
+        texts = [a.get("ad_copy") or "", a.get("cta") or "", md.get("summary") or ""] + \
+                [t.get("text") or "" for t in md.get("visible_text") or []]
+    elif sid == peer.get("delivery_id"):
+        texts = [peer.get("copy") or "", peer.get("cta") or "", peer.get("visible") or ""] + peer.get("on_image_text", [])
+    r = _norm(ref)
+    if any(r and r in _norm(t) for t in texts):
+        return True  # verbatim copy / CTA / on-image text
+    words = {w for w in r.split() if len(w) > 3}
+    pool = set(" ".join(_norm(t) for t in texts).split())
+    return bool(words) and len(words & pool) / len(words) >= 0.6  # image detail paraphrasing the description
+
+
+def creative_rec(ds: Dataset, plan, cr: dict, seg: dict | None, wf: dict) -> dict | None:
+    """Writer's keep/edit/make suggestion with a verified reference; code falls back to a checkable one."""
+    new_idea = cr.get("ad_variant_id") is None and wf.get("wants_new_creative") and cr.get("proposed_change")
+    if not (cr.get("proposed_change") and (cr.get("ad_variant_id") in ds.ads or new_idea)):
+        if not seg:
+            return None
+        return {"ad_variant_id": seg["ad_id"], "element": "video segment",
+                "proposed_change": f"Keep the {seg['window']} segment and test opening with it.",
+                "reference": seg["window"], "source_id": seg["segment_id"],
+                "reason": f"{seg['cta_clicks']} CTA clicks from {seg['playbacks_at_start']} playbacks, the best CTA rate "
+                          f"among this ad's measured segments; a test decides whether it earns budget."}
+    rec = {"ad_variant_id": cr.get("ad_variant_id"), "element": cr.get("element") or "creative",
+           "proposed_change": cr["proposed_change"], "reason": cr.get("reason")}
+    ref, sid = cr.get("reference"), cr.get("source_id")
+    if sid == wf.get("peer", {}).get("peer_ad"):
+        sid = sid  # peer ad id is a valid ads-table id
+    if _ref_ok(ds, ref, sid, seg, wf):
+        rec["reference"], rec["source_id"] = ref, sid
+        return rec
+    rec["_ref_fallback"] = True
+    ad = rec["ad_variant_id"]
+    el = (rec["element"] or "").lower()
+    if seg and (ad is None or seg["ad_id"] == ad) and any(k in el for k in ("video", "opening", "segment", "shot", "scene")):
+        rec["reference"], rec["source_id"] = seg["window"], seg["segment_id"]
+    elif ad in ds.ads and "cta" in el and ds.ads[ad].get("cta"):
+        rec["reference"], rec["source_id"] = ds.ads[ad]["cta"], ad
+    elif ad in ds.ads and ds.ads[ad].get("ad_copy"):
+        import re
+        first = re.split(r"(?<=[.!?])\s+", ds.ads[ad]["ad_copy"].strip())[0]
+        rec["reference"], rec["source_id"] = first, ad
+    elif seg:
+        rec["reference"], rec["source_id"] = seg["window"], seg["segment_id"]
+    elif wf.get("peer", {}).get("peer_ad"):
+        p = wf["peer"]
+        rec["reference"], rec["source_id"] = (p.get("copy") or "").split(". ")[0], p["peer_ad"]
+    return rec
 
 
 def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list[str]]:
@@ -94,18 +160,13 @@ def run_case(ds: Dataset, req: dict, run_id: str, ctx: dict) -> tuple[dict, list
     creative = []
     seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations], set(plan.scope_caps), req["as_of"])
     cr = w.get("creative") if isinstance(w.get("creative"), dict) else {}
-    if cr.get("proposed_change") and cr.get("ad_variant_id") in ds.ads:
-        rec = {"ad_variant_id": cr["ad_variant_id"], "element": cr.get("element") or "creative",
-               "proposed_change": cr["proposed_change"], "reason": cr.get("reason")}
-        if seg and seg["ad_id"] == cr["ad_variant_id"]:
-            rec["reference"] = seg["window"]
-            rec["source_id"] = seg["segment_id"]
+    creative = []
+    rec = creative_rec(ds, plan, cr, seg, wf)
+    if rec:
         creative.append(rec)
-    elif seg:
-        creative.append({"ad_variant_id": seg["ad_id"], "element": "video segment",
-                         "proposed_change": f"Keep the {seg['window']} segment and test opening with it.",
-                         "reference": seg["window"], "source_id": seg["segment_id"],
-                         "reason": f"{seg['cta_clicks']} CTA clicks from {seg['playbacks_at_start']} playbacks, the best CTA rate among this ad's measured segments."})
+        if rec.pop("_ref_fallback", None):
+            tr.log("write:creative_ref", reason="writer reference not verifiable against its source; code chose the reference",
+                   reference=rec.get("reference"), source_id=rec.get("source_id"))
     row = build_row(ds, plan, req, llm_text, proposed, creative)
     tr.log("write", source="llm" if w else "template",
            llm={k: w["_meta"].get(k) for k in ("provider", "model", "tokens_in", "tokens_out", "latency_ms",

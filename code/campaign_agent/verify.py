@@ -68,9 +68,14 @@ def verify_row(ds: Dataset, plan: Plan, req: dict, row: dict) -> list[str]:
     for comp in parsed.get("comparisons_json", []):
         if comp.get("comparison_id"):
             cited.append(comp["comparison_id"])
+    refs_ids = {r.get("source_id") for r in parsed.get("evidence_refs_json", [])}
     for cr in parsed.get("creative_recommendations_json", []):
         if cr.get("source_id"):
             cited.append(cr["source_id"])
+        if not cr.get("reference") or not cr.get("source_id"):
+            errs.append(f"creative recommendation without reference/source_id ({cr.get('ad_variant_id')})")
+        elif cr["source_id"] not in refs_ids:
+            errs.append(f"creative source {cr['source_id']} not in evidence_refs_json")
     for sid in cited:
         if sid not in ds.all_ids and sid != req["case_id"]:
             errs.append(f"cited ID does not exist: {sid}")

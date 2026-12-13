@@ -158,7 +158,9 @@ def evidence_refs(ds: Dataset, plan: Plan, req: dict, comparisons: list[dict], c
                     add(d, f"{ar['arm_id']} delivery ({', '.join(ar['ad_ids'])}).")
     for cr in creative or []:
         if cr.get("source_id"):
-            add(cr["source_id"], f"{cr['ad_variant_id']} video segment {cr.get('reference', '')}: {cr.get('reason') or ''}".strip())
+            kind = "video segment" if str(cr["source_id"]).startswith("video-segment") else "creative"
+            add(cr["source_id"], f"{cr.get('ad_variant_id') or 'new creative'} {cr.get('element', '')}: {kind} detail "
+                                 f"\"{str(cr.get('reference', ''))[:140]}\".".strip())
     return refs
 
 

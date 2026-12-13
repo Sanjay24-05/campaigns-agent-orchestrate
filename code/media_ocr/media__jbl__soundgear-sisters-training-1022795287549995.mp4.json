@@ -1,0 +1,973 @@
+{
+ "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+ "ad_ids": [
+  "ad_118",
+  "ad_120",
+  "ad_200",
+  "ad_201"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Signedupfora 5Kwithmy",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersister...accidentally",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Jainedtraining camp",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Signedupfora5Kwithmy",
+   "at": "00:00",
+   "last_at": "00:03",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersister...accidentall",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtrainingcamp",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SignedupforaSkuultry",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersister...accidentalty",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtraining canip",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Signedupfora5K withmy",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtraining camp",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runner sster...accidentally",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "jained taining camp",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersister.accidetally",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtrainingcan",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SignedupforaSKwithmy",
+   "at": "00:03",
+   "last_at": "00:04",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersisteraccidentally",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtrafaingcamp",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "runnersister.accidentally",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    53,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "joinedtraningcamp",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    56,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "hertwo secondslater",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    51,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "hertwo seconds later",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    51,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CEL",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    33,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FreshB",
+   "at": "00:31",
+   "last_at": "00:31",
+   "y_pct": [
+    6,
+    12
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CSSTKAS",
+   "at": "00:31",
+   "last_at": "00:31",
+   "y_pct": [
+    50,
+    53
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SALTY",
+   "at": "00:40",
+   "last_at": "00:41",
+   "y_pct": [
+    38,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "TNA PU",
+   "at": "00:40",
+   "last_at": "00:40",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "NUNA PUBL",
+   "at": "00:41",
+   "last_at": "00:41",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PioneerDy",
+   "at": "00:44",
+   "last_at": "00:44",
+   "y_pct": [
+    53,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "JBL",
+   "at": "00:44",
+   "last_at": "00:44",
+   "y_pct": [
+    69,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "NOUR",
+   "at": "00:45",
+   "last_at": "00:45",
+   "y_pct": [
+    32,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MARVE",
+   "at": "00:48",
+   "last_at": "00:48",
+   "y_pct": [
+    7,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "UBL",
+   "at": "00:51",
+   "last_at": "00:51",
+   "y_pct": [
+    12,
+    23
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "Signedupfora 5Kwithmy",
+     "score": 0.838,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister...accidentally",
+     "score": 0.912,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "Jainedtraining camp",
+     "score": 0.844,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:00",
+   "t_ms": 400,
+   "text": [
+    {
+     "text": "Signedupfora5Kwithmy",
+     "score": 0.874,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister...accidentall",
+     "score": 0.833,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtrainingcamp",
+     "score": 0.939,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "SignedupforaSkuultry",
+     "score": 0.821,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister...accidentalty",
+     "score": 0.86,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtraining canip",
+     "score": 0.874,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1679,
+   "text": [
+    {
+     "text": "Signedupfora5K withmy",
+     "score": 0.838,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister...accidentally",
+     "score": 0.906,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtraining camp",
+     "score": 0.879,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "Signedupfora5Kwithmy",
+     "score": 0.875,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runner sster...accidentally",
+     "score": 0.892,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "jained taining camp",
+     "score": 0.843,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "Signedupfora5Kwithmy",
+     "score": 0.872,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister.accidetally",
+     "score": 0.911,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtrainingcan",
+     "score": 0.871,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3239,
+   "text": [
+    {
+     "text": "SignedupforaSKwithmy",
+     "score": 0.849,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersisteraccidentally",
+     "score": 0.941,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtrafaingcamp",
+     "score": 0.893,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "SignedupforaSKwithmy",
+     "score": 0.884,
+     "y_pct": [
+      50,
+      53
+     ]
+    },
+    {
+     "text": "runnersister.accidentally",
+     "score": 0.924,
+     "y_pct": [
+      53,
+      56
+     ]
+    },
+    {
+     "text": "joinedtraningcamp",
+     "score": 0.789,
+     "y_pct": [
+      56,
+      59
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4400,
+   "text": []
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": []
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": []
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": []
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": []
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": []
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "hertwo secondslater",
+     "score": 0.867,
+     "y_pct": [
+      51,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "hertwo seconds later",
+     "score": 0.851,
+     "y_pct": [
+      51,
+      54
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": []
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": []
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": []
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": []
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": []
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": []
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": []
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": []
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": []
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": []
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": [
+    {
+     "text": "CEL",
+     "score": 0.628,
+     "y_pct": [
+      33,
+      37
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:26",
+   "t_ms": 26000,
+   "text": []
+  },
+  {
+   "at": "00:27",
+   "t_ms": 27000,
+   "text": []
+  },
+  {
+   "at": "00:28",
+   "t_ms": 28000,
+   "text": []
+  },
+  {
+   "at": "00:29",
+   "t_ms": 29000,
+   "text": []
+  },
+  {
+   "at": "00:30",
+   "t_ms": 30000,
+   "text": []
+  },
+  {
+   "at": "00:31",
+   "t_ms": 31000,
+   "text": []
+  },
+  {
+   "at": "00:31",
+   "t_ms": 31700,
+   "text": [
+    {
+     "text": "FreshB",
+     "score": 0.795,
+     "y_pct": [
+      6,
+      12
+     ]
+    },
+    {
+     "text": "CSSTKAS",
+     "score": 0.643,
+     "y_pct": [
+      50,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:32",
+   "t_ms": 32000,
+   "text": []
+  },
+  {
+   "at": "00:33",
+   "t_ms": 33000,
+   "text": []
+  },
+  {
+   "at": "00:33",
+   "t_ms": 33011,
+   "text": []
+  },
+  {
+   "at": "00:34",
+   "t_ms": 34000,
+   "text": []
+  },
+  {
+   "at": "00:34",
+   "t_ms": 34610,
+   "text": []
+  },
+  {
+   "at": "00:35",
+   "t_ms": 35000,
+   "text": []
+  },
+  {
+   "at": "00:36",
+   "t_ms": 36000,
+   "text": []
+  },
+  {
+   "at": "00:37",
+   "t_ms": 37000,
+   "text": []
+  },
+  {
+   "at": "00:38",
+   "t_ms": 38000,
+   "text": []
+  },
+  {
+   "at": "00:39",
+   "t_ms": 39000,
+   "text": []
+  },
+  {
+   "at": "00:40",
+   "t_ms": 40000,
+   "text": [
+    {
+     "text": "SALTY",
+     "score": 0.812,
+     "y_pct": [
+      38,
+      42
+     ]
+    },
+    {
+     "text": "TNA PU",
+     "score": 0.668,
+     "y_pct": [
+      38,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:41",
+   "t_ms": 41000,
+   "text": [
+    {
+     "text": "NUNA PUBL",
+     "score": 0.721,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "SALTY",
+     "score": 0.807,
+     "y_pct": [
+      36,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:42",
+   "t_ms": 42000,
+   "text": []
+  },
+  {
+   "at": "00:43",
+   "t_ms": 43000,
+   "text": []
+  },
+  {
+   "at": "00:44",
+   "t_ms": 44000,
+   "text": [
+    {
+     "text": "PioneerDy",
+     "score": 0.764,
+     "y_pct": [
+      53,
+      61
+     ]
+    },
+    {
+     "text": "JBL",
+     "score": 0.622,
+     "y_pct": [
+      69,
+      74
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:45",
+   "t_ms": 45000,
+   "text": [
+    {
+     "text": "NOUR",
+     "score": 0.681,
+     "y_pct": [
+      32,
+      41
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:46",
+   "t_ms": 46000,
+   "text": []
+  },
+  {
+   "at": "00:47",
+   "t_ms": 47000,
+   "text": []
+  },
+  {
+   "at": "00:48",
+   "t_ms": 48000,
+   "text": [
+    {
+     "text": "MARVE",
+     "score": 0.766,
+     "y_pct": [
+      7,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:49",
+   "t_ms": 49000,
+   "text": []
+  },
+  {
+   "at": "00:50",
+   "t_ms": 50000,
+   "text": []
+  },
+  {
+   "at": "00:51",
+   "t_ms": 51000,
+   "text": [
+    {
+     "text": "UBL",
+     "score": 0.603,
+     "y_pct": [
+      12,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:52",
+   "t_ms": 52000,
+   "text": []
+  },
+  {
+   "at": "00:53",
+   "t_ms": 53000,
+   "text": []
+  }
+ ]
+}
