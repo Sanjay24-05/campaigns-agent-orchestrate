@@ -166,13 +166,22 @@ No llama-3.1-8b / 70b on Groq (allam, prompt-guard ignored).
 
 **Smoke test 2026-12-13** (`code/tests/smoke_llm.py`): Groq gpt-oss-20b OK 3.6 s, qwen3.8-27b OK 0.9 s, gpt-oss-120b OK 2.3 s; Gemini `gemini-4-hydrogen` OK 26 s (rejects `seed`; omitted); **GitHub Models unreachable from this machine** (models.github.ai answers `200 OK` text/plain for any path, later DNS failure) — kept in chains, fails fast and falls through; Ollama pending model pull. Groq requires a User-Agent header (403 otherwise).
 
-| Step | Chain |
-| --- | --- |
-| Parse | Groq gpt-oss-20b → qwen3.8-27b → gpt-oss-120b (escalation) → GitHub gpt-4o-mini → Ollama qwen2.5:7b. Spread load across the three Groq pools; lean prompts (8K TPM). |
-| Write | Groq gpt-oss-120b / qwen3.8-27b → GitHub gpt-4o-mini → Ollama qwen2.5:7b |
-| Media | Ollama qwen2.5vl:7b primary (no quota) → GitHub gpt-4o-mini (images) backup; Gemini only for a few spot checks. Video = keyframes at video_segment_metrics boundaries. |
-| LLM judge | Gemini Hydrogen batches of ~10 → leftover Groq |
-| Labels | Parse chain, once |
+**Chains as actually used in the submitted run** (all fall through on 429 / daily cap / validation failure and end
+in local Ollama, so nothing is skipped for quota):
+
+| Step | Chain | What happened |
+| --- | --- | --- |
+| Parse | Groq gpt-oss-20b ⇄ gpt-oss-120b (rotated per worker) → qwen3.8-27b → GitHub gpt-4o-mini → Ollama qwen2.5:7b | 500/500 parsed, 0 fallbacks; almost all on the two gpt-oss pools |
+| Labels | parse chain, once | Groq gpt-oss-20b |
+| Clearance | parse chain, 3 cases/call (re-check: 1 case/call) | Groq gpt-oss; video re-check falls back to Ollama when Groq is spent |
+| Write | `--local` Ollama qwen2.5:7b workers (two, from both ends of the case list); Groq gpt-oss-120b / qwen3.8-27b where quota remained | most writer text is local Ollama; a few early cases Groq |
+| Media | Gemini `gemini-4-hydrogen`, batched (6 images or 5–6 videos per request) + RapidOCR on video frames (local CPU) | 60/60 images and 16/28 videos described by Gemini before its 20/day cap; 28/28 videos OCR'd |
+| LLM judge | Groq gpt-oss-20b → gpt-oss-120b → qwen3.8-27b → Ollama qwen2.5:7b (WARN-only) | leftover Groq, then Ollama |
+
+- **GitHub Models is unreachable** from the build machine (models.github.ai answers `200 OK` text/plain for any path,
+  later DNS failure; possibly the local network proxy). It stays in the chains as a fail-fast member.
+- **qwen2.5vl was not used:** the 6 GB download would not have finished in time (cut order, logged).
+- qwen3.8-27b on Groq has a 1,000 output-tokens-per-minute limit; its requests are capped at 950 output tokens.
 
 - One OpenAI-compatible client (Groq, GitHub Models, Gemini OpenAI endpoint) + Ollama native `/api/chat` with
   JSON-schema `format`, temperature 0, seed 42, num_ctx 8192, one model loaded at a time (keep_alive=0 when switching).
@@ -182,10 +191,18 @@ No llama-3.1-8b / 70b on Groq (allam, prompt-guard ignored).
 
 ## 6. Media
 
-- VLM description per file (cached JSON): visible text verbatim with position (top/middle/bottom + approx
-  vertical % of height), objects, background, people, CTA, and for video: keyframes at
-  `video_segment_metrics` boundaries with timestamps (ms from start of original video).
-- Runs in background at the start. Verifier checks each quoted creative detail exists in the cached description.
+- **Gemini description** per file (cached JSON in `code/media_desc/`): summary, visible text verbatim with position
+  (region + approximate vertical % of height), objects, people, background, product, place names, on-image CTA;
+  videos are sent as keyframes at `video_segment_metrics` boundaries (≤6 per video) labelled with their timestamp.
+  Coverage: **60/60 images, 16/28 videos** (Gemini free tier: 20 requests/day, exhausted).
+- **OCR** (`campaign_agent/ocr.py`, RapidOCR on onnxruntime, local CPU) for **28/28 videos**: one frame per second
+  plus every segment boundary; each text line verbatim with first/last timestamp and vertical %, score ≥ 0.6,
+  cached in `code/media_ocr/`.
+- **Merge** (`writer.media_desc`): Gemini lines tagged `source: vlm`, OCR lines `source: ocr`; the clearance quote check
+  matches against both. For the 12 OCR-only videos the summary is built from the on-screen text.
+- **What OCR-only videos lack:** anything that is not text — people, products, actions, scene changes, colours,
+  cropping. Clearance requirements about those can come out "unverified" and are then handled by rule CLEAR.
+- Audio was not transcribed (no requirement needed it once OCR covered on-screen text).
 
 ## 7. Evaluator (`code/evaluation/main.py`)
 
@@ -222,9 +239,15 @@ No keys anywhere. `usage_report.md` generated from traces.
 
 ## 11. Time plan / cut order
 
-0:20 setup/SPEC → 1:20 engine (safety-net 500 rows) → 2:20 parser + slots → 3:00 writer (+media) →
-3:40 full run + evaluator → 4:30 reports/packaging → 5:00 submit.
-Cut order: media VLM first, then LLM writer; keep the parser.
+Planned: 0:20 setup/SPEC → 1:20 engine (safety-net 500 rows) → 2:20 parser + slots → 3:00 writer (+media) →
+3:40 full run + evaluator → 4:30 reports/packaging → 5:00 submit. Cut order: media VLM first, then LLM writer; keep the parser.
+
+Actual (IST, 2026-12-13): 12:40 start, grilling and SPEC · 13:10 engine + safety net (500 rows, 0 verifier failures) ·
+13:30 LLM client, provider smoke test, labels · 13:58 parse + Gemini media in background · 14:07 parse restarted after
+quota fixes · 14:17 parse 500/500 · 14:20 golden fixtures verified, exact fractions · 14:25 clearance + rule CLEAR ·
+14:30 writers moved to local Ollama · 14:45 last Gemini batch, OCR backstop · deadline corrected to 18:00 IST:
+nothing cut; final run + reports by 16:45, packaging by 17:15, submission 17:30. Safety rule: anything still running
+at 17:00 is stopped; unfinished cases ship with template text (logged per case in traces).
 
 ## 12. Decision log
 

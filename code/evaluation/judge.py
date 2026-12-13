@@ -55,6 +55,20 @@ def _call(url, model, key, msgs):
         int((time.time() - t0) * 1000)
 
 
+OLLAMA = ("http://localhost:11434/api/chat", "qwen2.5:7b", None)  # local fallback, no key
+
+
+def _call_ollama(model, msgs):
+    body = {"model": model, "messages": msgs, "stream": False, "format": "json",
+            "options": {"temperature": 0, "seed": 42, "num_ctx": 8192}}
+    req = urllib.request.Request(OLLAMA[0], data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    t0 = time.time()
+    with urllib.request.urlopen(req, timeout=600) as r:
+        resp = json.loads(r.read())
+    return (json.loads(resp["message"]["content"]), int(resp.get("prompt_eval_count", 0)),
+            int(resp.get("eval_count", 0)), int((time.time() - t0) * 1000))
+
+
 def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10) -> dict[str, list[str]]:
     keys = _keys()
     CACHE.mkdir(exist_ok=True)
@@ -82,12 +96,19 @@ def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10) -> dict[str, 
             data = c["data"]
             USAGE.append({**c["usage"], "cache_hit": True})
         else:
-            for url, model, kname in CHAIN:
-                if not keys.get(kname):
+            for url, model, kname in CHAIN + [OLLAMA]:
+                if kname and not keys.get(kname):
                     continue
                 try:
-                    data, tin, tout, lat = _call(url, model, keys[kname], msgs)
-                    u = {"provider": "groq", "model": model, "tokens_in": tin, "tokens_out": tout, "latency_ms": lat}
+                    if kname is None:
+                        data, tin, tout, lat = _call_ollama(model, msgs)
+                        prov = "ollama"
+                    else:
+                        data, tin, tout, lat = _call(url, model, keys[kname], msgs)
+                        prov = "groq"
+                    if not isinstance(data, dict) or not isinstance(data.get("cases"), list):
+                        raise ValueError("judge output without cases list")
+                    u = {"provider": prov, "model": model, "tokens_in": tin, "tokens_out": tout, "latency_ms": lat}
                     USAGE.append({**u, "cache_hit": False})
                     cp.write_text(json.dumps({"data": data, "usage": u}), encoding="utf-8", newline="\n")
                     break
