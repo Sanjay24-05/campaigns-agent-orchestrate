@@ -1,0 +1,72 @@
+{
+ "id": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "summary": "A split-screen ad shows a young man wearing navy Bose Sport Open Earbuds and a close-up of the earbud.",
+ "visible_text": [
+  {
+   "text": "Flex a cool hue",
+   "region": "middle",
+   "y_pct": [
+    43,
+    49
+   ],
+   "at": null
+  },
+  {
+   "text": "BOSE",
+   "region": "middle",
+   "y_pct": [
+    50,
+    53
+   ],
+   "at": null
+  },
+  {
+   "text": "Sport Open Earbuds",
+   "region": "middle",
+   "y_pct": [
+    55,
+    59
+   ],
+   "at": null
+  },
+  {
+   "text": "BOSE",
+   "region": "bottom",
+   "y_pct": [
+    79,
+    83
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "earbuds",
+  "hooded jacket",
+  "t-shirt",
+  "ear stud"
+ ],
+ "people": "Young man with curly brown hair",
+ "background": "Light blue sky and white hood lining",
+ "product_shown": "Bose Sport Open Earbuds",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+ "ad_ids": [
+  "ad_123",
+  "ad_125",
+  "ad_182"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/att/bring-your-phone-still-1448495016928983.jpg",
+   "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+   "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+ }
+}

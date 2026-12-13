@@ -1,0 +1,42 @@
+{
+ "id": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+ "summary": "A smiling man in a dark t-shirt holds a black open-ear clip earbud toward the camera in sharp focus while he stays blurred in the background, with centered blue-outlined caption text.",
+ "visible_text": [
+  {
+   "text": "The Anker",
+   "region": "middle",
+   "y_pct": [
+    59,
+    63
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "black open-ear clip earbud",
+  "circular gold-rimmed wall mirror",
+  "wireless microphone clipped to shirt"
+ ],
+ "people": "A smiling bearded man in a dark t-shirt extending his hand toward the camera.",
+ "background": "Blurred bright indoor wall with a round gold-rimmed decorative mirror behind the man.",
+ "product_shown": "Anker black open-ear clip earbud",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+ "ad_ids": [
+  "ad_122"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+   "media/amul/parbhani-parlour-1705825387657865.jpg",
+   "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+   "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+   "media/apple/android-trade-in-1059952120380116.jpg",
+   "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+ }
+}

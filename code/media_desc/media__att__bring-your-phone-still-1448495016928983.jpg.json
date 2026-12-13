@@ -1,0 +1,90 @@
+{
+ "id": "media/att/bring-your-phone-still-1448495016928983.jpg",
+ "summary": "Four hands hold colorful smartphones beneath an AT&T unlimited plan promotion on a blue background.",
+ "visible_text": [
+  {
+   "text": "AT&T",
+   "region": "top",
+   "y_pct": [
+    16,
+    20
+   ],
+   "at": null
+  },
+  {
+   "text": "Learn how to get",
+   "region": "top",
+   "y_pct": [
+    23,
+    26
+   ],
+   "at": null
+  },
+  {
+   "text": "AT&T unlimited starting at",
+   "region": "middle",
+   "y_pct": [
+    27,
+    40
+   ],
+   "at": null
+  },
+  {
+   "text": "$25 mo per line",
+   "region": "middle",
+   "y_pct": [
+    41,
+    49
+   ],
+   "at": null
+  },
+  {
+   "text": "for 4 lines",
+   "region": "middle",
+   "y_pct": [
+    50,
+    53
+   ],
+   "at": null
+  },
+  {
+   "text": "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply.",
+   "region": "middle",
+   "y_pct": [
+    55,
+    58
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartphones",
+  "ring",
+  "wristwatch"
+ ],
+ "people": "Hands of four people holding phones",
+ "background": "Solid blue fading to lighter cyan at the bottom",
+ "product_shown": "AT&T unlimited wireless plan",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+ "ad_ids": [
+  "ad_28",
+  "ad_31",
+  "ad_151",
+  "ad_152"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/att/bring-your-phone-still-1448495016928983.jpg",
+   "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+   "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+ }
+}

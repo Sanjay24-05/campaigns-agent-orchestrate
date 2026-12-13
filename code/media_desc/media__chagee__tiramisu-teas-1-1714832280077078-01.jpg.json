@@ -1,0 +1,99 @@
+{
+ "id": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+ "summary": "Polaroid-style photos display a CHAGEE milk tea topped with cocoa dusting and a tea swirl.",
+ "visible_text": [
+  {
+   "text": "CHAGEE",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "layered, creamy, indulgent",
+   "region": "top",
+   "y_pct": [
+    14,
+    27
+   ],
+   "at": null
+  },
+  {
+   "text": "Silky cap & cocoa dusting",
+   "region": "top",
+   "y_pct": [
+    25,
+    33
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    51,
+    53
+   ],
+   "at": null
+  },
+  {
+   "text": "Da Hong Pao tea",
+   "region": "bottom",
+   "y_pct": [
+    67,
+    72
+   ],
+   "at": null
+  },
+  {
+   "text": "tiramisu Base",
+   "region": "bottom",
+   "y_pct": [
+    75,
+    79
+   ],
+   "at": null
+  },
+  {
+   "text": "tea'ramisu Da Hong Pao Milk tea with Cap",
+   "region": "bottom",
+   "y_pct": [
+    83,
+    94
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "plastic beverage cup",
+  "instant photo frames"
+ ],
+ "people": "none",
+ "background": "Textured light grey paper",
+ "product_shown": "CHAGEE tea'ramisu Da Hong Pao Milk tea with Cap",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+ "ad_ids": [
+  "ad_104",
+  "ad_102",
+  "ad_103",
+  "ad_175",
+  "ad_176"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/att/bring-your-phone-still-1448495016928983.jpg",
+   "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+   "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+ }
+}

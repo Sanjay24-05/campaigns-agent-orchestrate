@@ -1,0 +1,150 @@
+{
+ "id": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+ "summary": "A black Garmin smartwatch sits on a yellow gift tag against a blue holiday-embossed background.",
+ "visible_text": [
+  {
+   "text": "Save $250",
+   "region": "top",
+   "y_pct": [
+    8,
+    15
+   ],
+   "at": null
+  },
+  {
+   "text": "100%",
+   "region": "middle",
+   "y_pct": [
+    43,
+    45
+   ],
+   "at": null
+  },
+  {
+   "text": "FĒNIX",
+   "region": "middle",
+   "y_pct": [
+    45,
+    47
+   ],
+   "at": null
+  },
+  {
+   "text": "3428",
+   "region": "middle",
+   "y_pct": [
+    49,
+    51
+   ],
+   "at": null
+  },
+  {
+   "text": "52",
+   "region": "middle",
+   "y_pct": [
+    49,
+    51
+   ],
+   "at": null
+  },
+  {
+   "text": "10 10",
+   "region": "middle",
+   "y_pct": [
+    48,
+    63
+   ],
+   "at": null
+  },
+  {
+   "text": "2.5k",
+   "region": "middle",
+   "y_pct": [
+    56,
+    58
+   ],
+   "at": null
+  },
+  {
+   "text": "8081",
+   "region": "middle",
+   "y_pct": [
+    56,
+    58
+   ],
+   "at": null
+  },
+  {
+   "text": "1019",
+   "region": "middle",
+   "y_pct": [
+    61,
+    63
+   ],
+   "at": null
+  },
+  {
+   "text": "82",
+   "region": "middle",
+   "y_pct": [
+    61,
+    63
+   ],
+   "at": null
+  },
+  {
+   "text": "AUG SEC 38 01",
+   "region": "middle",
+   "y_pct": [
+    64,
+    68
+   ],
+   "at": null
+  },
+  {
+   "text": "S M T W T F S",
+   "region": "bottom",
+   "y_pct": [
+    68,
+    71
+   ],
+   "at": null
+  },
+  {
+   "text": "GARMIN",
+   "region": "bottom",
+   "y_pct": [
+    71,
+    73
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "smartwatch",
+  "yellow gift tag",
+  "two yellow ornaments"
+ ],
+ "people": "none",
+ "background": "Dark blue embossed with holiday motifs",
+ "product_shown": "Garmin Fenix smartwatch",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+ "ad_ids": [
+  "ad_10"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/att/bring-your-phone-still-1448495016928983.jpg",
+   "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+   "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+ }
+}

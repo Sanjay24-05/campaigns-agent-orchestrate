@@ -1,24 +1,24 @@
 {
  "2026-12-13": {
   "groq|openai/gpt-oss-20b": {
-   "requests": 42,
-   "tokens": 85187
+   "requests": 41,
+   "tokens": 81777
   },
   "groq|qwen/qwen3.8-27b": {
    "requests": 5,
    "tokens": 11371
   },
   "groq|openai/gpt-oss-120b": {
-   "requests": 19,
-   "tokens": 57958
+   "requests": 17,
+   "tokens": 51926
   },
   "github|openai/gpt-4o-mini": {
    "requests": 0,
    "tokens": 0
   },
   "gemini|gemini-4-hydrogen": {
-   "requests": 1,
-   "tokens": 257
+   "requests": 3,
+   "tokens": 17886
   }
  }
 }

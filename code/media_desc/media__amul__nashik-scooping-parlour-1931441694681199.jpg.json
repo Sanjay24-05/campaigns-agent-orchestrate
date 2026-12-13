@@ -1,0 +1,125 @@
+{
+ "id": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+ "summary": "An advertisement for an Amul Ice-cream Parlour featuring a storefront illustration over a dark blue banner with promotional text, ice cream icons, and a Maharashtra address.",
+ "visible_text": [
+  {
+   "text": "Amul",
+   "region": "top",
+   "y_pct": [
+    1,
+    6
+   ],
+   "at": null
+  },
+  {
+   "text": "Real Milk. Real Ice Cream.",
+   "region": "top",
+   "y_pct": [
+    6,
+    8
+   ],
+   "at": null
+  },
+  {
+   "text": "Amul",
+   "region": "top",
+   "y_pct": [
+    13,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "अमूल",
+   "region": "top",
+   "y_pct": [
+    14,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "Ice-cream Parlour",
+   "region": "top",
+   "y_pct": [
+    19,
+    23
+   ],
+   "at": null
+  },
+  {
+   "text": "The Taste of India",
+   "region": "top",
+   "y_pct": [
+    27,
+    32
+   ],
+   "at": null
+  },
+  {
+   "text": "Real Milk Real Ice-cream",
+   "region": "middle",
+   "y_pct": [
+    38,
+    43
+   ],
+   "at": null
+  },
+  {
+   "text": "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+   "region": "bottom",
+   "y_pct": [
+    55,
+    70
+   ],
+   "at": null
+  },
+  {
+   "text": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+   "region": "bottom",
+   "y_pct": [
+    81,
+    86
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "storefront",
+  "yellow lounge chairs",
+  "small round tables",
+  "display counter",
+  "menu boards",
+  "clouds",
+  "ice cream cup icons",
+  "popsicle icons",
+  "green vegetarian symbol"
+ ],
+ "people": "none",
+ "background": "Light blue sky with clouds in the upper half and solid dark blue in the lower half.",
+ "product_shown": "Amul Ice-cream Parlour",
+ "address_or_place_names": [
+  "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+ ],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+ "ad_ids": [
+  "ad_74",
+  "ad_71",
+  "ad_167",
+  "ad_188"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+   "media/amul/parbhani-parlour-1705825387657865.jpg",
+   "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+   "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+   "media/apple/android-trade-in-1059952120380116.jpg",
+   "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+ }
+}

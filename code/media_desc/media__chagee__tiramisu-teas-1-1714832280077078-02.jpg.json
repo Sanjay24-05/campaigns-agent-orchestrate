@@ -1,0 +1,142 @@
+{
+ "id": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+ "summary": "A framed photo compares two layered CHAGEE matcha lattes with handwritten ingredient labels.",
+ "visible_text": [
+  {
+   "text": "CHAGEE",
+   "region": "top",
+   "y_pct": [
+    7,
+    10
+   ],
+   "at": null
+  },
+  {
+   "text": "① tea'ramisu Matcha Latte",
+   "region": "top",
+   "y_pct": [
+    14,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "(earthy, creamy, smooth)",
+   "region": "top",
+   "y_pct": [
+    20,
+    23
+   ],
+   "at": null
+  },
+  {
+   "text": "tiramisu base",
+   "region": "middle",
+   "y_pct": [
+    30,
+    34
+   ],
+   "at": null
+  },
+  {
+   "text": "①",
+   "region": "middle",
+   "y_pct": [
+    40,
+    43
+   ],
+   "at": null
+  },
+  {
+   "text": "②",
+   "region": "middle",
+   "y_pct": [
+    43,
+    47
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    49,
+    52
+   ],
+   "at": null
+  },
+  {
+   "text": "CHAGEE",
+   "region": "middle",
+   "y_pct": [
+    53,
+    55
+   ],
+   "at": null
+  },
+  {
+   "text": "Matcha tea base",
+   "region": "bottom",
+   "y_pct": [
+    67,
+    71
+   ],
+   "at": null
+  },
+  {
+   "text": "Silky cap",
+   "region": "bottom",
+   "y_pct": [
+    74,
+    79
+   ],
+   "at": null
+  },
+  {
+   "text": "② tea'ramisu Matcha Latte with Cap",
+   "region": "bottom",
+   "y_pct": [
+    83,
+    91
+   ],
+   "at": null
+  },
+  {
+   "text": "(layered, creamy, indulgent)",
+   "region": "bottom",
+   "y_pct": [
+    90,
+    93
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "two plastic beverage cups",
+  "instant photo frame"
+ ],
+ "people": "none",
+ "background": "Textured light grey paper",
+ "product_shown": "CHAGEE tea'ramisu Matcha Latte and tea'ramisu Matcha Latte with Cap",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+ "ad_ids": [
+  "ad_104",
+  "ad_101",
+  "ad_103"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/att/bring-your-phone-still-1448495016928983.jpg",
+   "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+   "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+   "media/chagee/tiramisu-teas-1-1714832280077078-03.jpg"
+  ]
+ }
+}

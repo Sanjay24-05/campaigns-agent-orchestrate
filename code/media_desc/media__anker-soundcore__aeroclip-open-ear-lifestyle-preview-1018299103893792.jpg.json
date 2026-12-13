@@ -1,0 +1,41 @@
+{
+ "id": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+ "summary": "A close-up lifestyle shot of fingers placing a dark purple open-ear clip earbud adorned with a sparkling crystal accessory onto a person's ear, with the ANKER logo in the top-left corner.",
+ "visible_text": [
+  {
+   "text": "ANKER",
+   "region": "top",
+   "y_pct": [
+    2,
+    7
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "open-ear clip earbud",
+  "crystal floral accessory"
+ ],
+ "people": "Close-up of a person's ear, dark hair, and fingers holding the earbud.",
+ "background": "Blurred close-up of dark hair and skin around the ear.",
+ "product_shown": "Anker open-ear clip earbud with crystal accessory",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+ "ad_ids": [
+  "ad_119"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+   "media/amul/parbhani-parlour-1705825387657865.jpg",
+   "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+   "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+   "media/apple/android-trade-in-1059952120380116.jpg",
+   "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+ }
+}

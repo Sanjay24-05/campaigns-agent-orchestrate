@@ -1,0 +1,97 @@
+{
+ "id": "media/amul/parbhani-parlour-1705825387657865.jpg",
+ "summary": "An announcement graphic for a new Amul Parlour in Parbhani showing a red-and-white storefront with two staff members inside beneath sky-blue header text and above a location pin and address.",
+ "visible_text": [
+  {
+   "text": "ALL OF AMUL. ALL IN ONE PLACE.",
+   "region": "top",
+   "y_pct": [
+    7,
+    19
+   ],
+   "at": null
+  },
+  {
+   "text": "Amul",
+   "region": "top",
+   "y_pct": [
+    26,
+    34
+   ],
+   "at": null
+  },
+  {
+   "text": "Amul Milk",
+   "region": "middle",
+   "y_pct": [
+    37,
+    42
+   ],
+   "at": null
+  },
+  {
+   "text": "Amul Milk",
+   "region": "middle",
+   "y_pct": [
+    37,
+    42
+   ],
+   "at": null
+  },
+  {
+   "text": "AMUL PARLOUR NOW OPEN AT",
+   "region": "bottom",
+   "y_pct": [
+    77,
+    80
+   ],
+   "at": null
+  },
+  {
+   "text": "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+   "region": "bottom",
+   "y_pct": [
+    82,
+    85
+   ],
+   "at": null
+  }
+ ],
+ "objects": [
+  "Amul Parlour storefront",
+  "striped awning",
+  "Amul girl mascot illustration",
+  "refrigerator",
+  "glass display counter",
+  "product shelves",
+  "computer monitor",
+  "red location pin icon",
+  "clouds",
+  "red polka dots"
+ ],
+ "people": "Two male staff members wearing red polo shirts and caps standing behind the counter inside the parlour.",
+ "background": "Light blue sky with clouds in the upper section and a white curved panel with red polka dots at the bottom.",
+ "product_shown": "Amul Parlour and assorted Amul dairy products",
+ "address_or_place_names": [
+  "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+ ],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+ "ad_ids": [
+  "ad_73",
+  "ad_72"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+   "media/amul/parbhani-parlour-1705825387657865.jpg",
+   "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+   "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+   "media/apple/android-trade-in-1059952120380116.jpg",
+   "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+ }
+}

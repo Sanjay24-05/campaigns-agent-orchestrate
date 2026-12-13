@@ -39,6 +39,11 @@ with per-frame notes. Return JSON: {"items":[{"id":"<id>","summary":"<one senten
 Copy text exactly as it appears. Do not guess hidden text."""
 
 
+def split_paths(media_path: str | None) -> list[str]:
+    """Some ads list several assets in media_path, one per line."""
+    return [x.strip() for x in (media_path or "").splitlines() if x.strip()]
+
+
 def out_path(media_path: str) -> Path:
     return OUT / (media_path.replace("/", "__") + ".json")
 
@@ -67,7 +72,8 @@ def keyframes(ds: Dataset, ad_ids: list[str], video: Path, tmp: Path) -> list[tu
 def gemini(parts: list[dict]) -> tuple[dict, int, int, int]:
     key = load_keys().get("gemini_api_key")
     body = {"contents": [{"role": "user", "parts": parts}],
-            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
+                                 "maxOutputTokens": 8192}}
     req = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={
         "Content-Type": "application/json", "User-Agent": UA, "x-goog-api-key": key})
     t0 = time.time()
@@ -89,8 +95,8 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     by_media: dict[str, list[str]] = {}
     for ad in ds.ads.values():
-        if ad["media_path"]:
-            by_media.setdefault(ad["media_path"], []).append(ad["ad_id"])
+        for mp in split_paths(ad["media_path"]):
+            by_media.setdefault(mp, []).append(ad["ad_id"])
     todo = [m for m in sorted(by_media) if not out_path(m).exists()]
     imgs = [m for m in todo if m.lower().endswith((".jpg", ".jpeg", ".png"))]
     vids = [m for m in todo if m.lower().endswith(".mp4")]
@@ -127,6 +133,11 @@ def main() -> int:
                     QUOTA.record("gemini", MODEL, 0)  # reached the API and was refused: counts
                     print(f"batch failed: HTTP {e.code}: {e.read()[:200]!r}", file=sys.stderr)
                     break
+                except json.JSONDecodeError as e:  # reached the API, malformed/truncated JSON: counts, retry once
+                    QUOTA.record("gemini", MODEL, 0)
+                    print(f"bad JSON from model (attempt {attempt + 1}): {str(e)[:100]}", file=sys.stderr)
+                    if attempt >= 1:
+                        break
                 except Exception as e:  # noqa: BLE001  (DNS/network: request never reached the API)
                     print(f"network error (attempt {attempt + 1}): {type(e).__name__}: {str(e)[:120]}", file=sys.stderr)
                     time.sleep(5)

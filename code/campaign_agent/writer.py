@@ -48,11 +48,23 @@ def best_segment(ds: Dataset, ad_ids: list[str], scope_ids: set[str], as_of: str
 
 
 def media_desc(ds: Dataset, ad_id: str) -> dict | None:
+    """Merged cached description(s) of an ad's asset(s); None when none is described yet."""
     a = ds.ads.get(ad_id)
     if not a or not a["media_path"]:
         return None
-    p = MEDIA_DIR / (a["media_path"].replace("/", "__") + ".json")
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+    descs = []
+    for mp in [x.strip() for x in a["media_path"].splitlines() if x.strip()]:
+        p = MEDIA_DIR / (mp.replace("/", "__") + ".json")
+        if p.exists():
+            descs.append(json.loads(p.read_text(encoding="utf-8")))
+    if not descs:
+        return None
+    if len(descs) == 1:
+        return descs[0]
+    return {"summary": " / ".join(d.get("summary", "") for d in descs),
+            "visible_text": [t for d in descs for t in (d.get("visible_text") or [])],
+            "address_or_place_names": [x for d in descs for x in (d.get("address_or_place_names") or [])],
+            "frames": [f for d in descs for f in (d.get("frames") or [])]}
 
 
 def facts(ds: Dataset, plan: Plan, req: dict, slots: dict) -> dict:

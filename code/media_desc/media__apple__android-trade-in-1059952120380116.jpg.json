@@ -1,0 +1,34 @@
+{
+ "id": "media/apple/android-trade-in-1059952120380116.jpg",
+ "summary": "A studio product image showing the back and partial front display of a black smartphone with a triple-lens rear camera array against a plain white background.",
+ "visible_text": [],
+ "objects": [
+  "black smartphone"
+ ],
+ "people": "none",
+ "background": "Plain solid white background.",
+ "product_shown": "Black Apple iPhone Pro",
+ "address_or_place_names": [],
+ "cta_shown": null,
+ "frames": [],
+ "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+ "ad_ids": [
+  "ad_37",
+  "ad_39",
+  "ad_154",
+  "ad_155",
+  "ad_214"
+ ],
+ "source": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "batch": [
+   "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+   "media/amul/parbhani-parlour-1705825387657865.jpg",
+   "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+   "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+   "media/apple/android-trade-in-1059952120380116.jpg",
+   "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ]
+ }
+}

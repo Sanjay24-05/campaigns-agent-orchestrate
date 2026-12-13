@@ -156,6 +156,8 @@ def _call_openai(provider, model, messages, schema, max_tokens):
     key = keys.get(PROVIDERS[provider]["key"])
     if not key:
         raise LLMError(f"no key for {provider}")
+    if "qwen3" in model:  # Groq counts max_tokens toward its per-request size check on this model
+        max_tokens = min(max_tokens, 1100)
     body = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
     if provider != "gemini":  # Gemini's OpenAI endpoint rejects `seed`
         body["seed"] = 42
@@ -282,7 +284,7 @@ def call_chain(step: str, messages: list[dict], schema: dict | None = None, max_
             except LLMError as e:
                 msg = str(e)
                 attempts.append({"provider": p, "model": m, "error": msg[:200]})
-                if "429" in msg and retry < 2:
+                if "429" in msg and "too large" not in msg and retry < 2:
                     time.sleep(8 * (retry + 1))
                     continue
                 break
