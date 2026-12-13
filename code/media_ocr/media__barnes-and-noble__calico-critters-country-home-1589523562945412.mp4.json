@@ -1,0 +1,662 @@
+{
+ "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+ "ad_ids": [
+  "ad_53",
+  "ad_51"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Calico Crifters",
+   "at": "00:00",
+   "last_at": "00:23",
+   "y_pct": [
+    8,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Calico Critters",
+   "at": "00:02",
+   "last_at": "00:27",
+   "y_pct": [
+    8,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CalicoCritters",
+   "at": "00:06",
+   "last_at": "00:29",
+   "y_pct": [
+    9,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Each set sold separately",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Batteriesnot included",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dramatization used for advertising purpose",
+   "at": "00:24",
+   "last_at": "00:25",
+   "y_pct": [
+    75,
+    77
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Rof Coumrry ffeme Giff Set- Searet Atfie Plagroom-",
+   "at": "00:28",
+   "last_at": "00:29",
+   "y_pct": [
+    27,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ensemble cadeau Maison de cammpagne au toit rouge",
+   "at": "00:28",
+   "last_at": "00:29",
+   "y_pct": [
+    30,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "-Salle dejeux secrete du grenier--",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    32,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "EPOCH",
+   "at": "00:28",
+   "last_at": "00:29",
+   "y_pct": [
+    73,
+    74
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Salle dejeux secrete du grenier -",
+   "at": "00:29",
+   "last_at": "00:29",
+   "y_pct": [
+    32,
+    35
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.841,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.84,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.844,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.844,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3080,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.833,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.844,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.885,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.895,
+     "y_pct": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "Each set sold separately",
+     "score": 0.846,
+     "y_pct": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.895,
+     "y_pct": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "Each set sold separately",
+     "score": 0.84,
+     "y_pct": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.834,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.834,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.85,
+     "y_pct": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "Batteriesnot included",
+     "score": 0.818,
+     "y_pct": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.834,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.834,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.794,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.835,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.811,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.811,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.857,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.857,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.811,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.865,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.813,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.818,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.818,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.87,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "Dramatization used for advertising purpose",
+     "score": 0.895,
+     "y_pct": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.895,
+     "y_pct": [
+      8,
+      13
+     ]
+    },
+    {
+     "text": "Dramatization used for advertising purpose",
+     "score": 0.874,
+     "y_pct": [
+      75,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:26",
+   "t_ms": 26000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.8,
+     "y_pct": [
+      9,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:27",
+   "t_ms": 27000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.809,
+     "y_pct": [
+      8,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:28",
+   "t_ms": 28000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.878,
+     "y_pct": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "Red Rof Coumrry ffeme Giff Set- Searet Atfie Plagroom-",
+     "score": 0.819,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "Ensemble cadeau Maison de cammpagne au toit rouge",
+     "score": 0.852,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "-Salle dejeux secrete du grenier--",
+     "score": 0.823,
+     "y_pct": [
+      32,
+      35
+     ]
+    },
+    {
+     "text": "EPOCH",
+     "score": 0.818,
+     "y_pct": [
+      73,
+      74
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:29",
+   "t_ms": 29000,
+   "text": [
+    {
+     "text": "CalicoCritters",
+     "score": 0.878,
+     "y_pct": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "Red Rof Coumrry ffeme Giff Set- Searet Atfie Plagroom-",
+     "score": 0.819,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "Ensemble cadeau Maison de cammpagne au toit rouge",
+     "score": 0.851,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "Salle dejeux secrete du grenier -",
+     "score": 0.854,
+     "y_pct": [
+      32,
+      35
+     ]
+    },
+    {
+     "text": "EPOCH",
+     "score": 0.818,
+     "y_pct": [
+      73,
+      74
+     ]
+    }
+   ]
+  }
+ ]
+}

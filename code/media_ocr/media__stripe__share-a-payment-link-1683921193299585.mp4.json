@@ -1,0 +1,5708 @@
+{
+ "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+ "ad_ids": [
+  "ad_107",
+  "ad_111",
+  "ad_177",
+  "ad_178",
+  "ad_191",
+  "ad_205"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "IWAS",
+   "at": "00:00",
+   "last_at": "00:00",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "COUNTLESS",
+   "at": "00:01",
+   "last_at": "00:01",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CONSULTING",
+   "at": "00:02",
+   "last_at": "00:02",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BUSINESS",
+   "at": "00:03",
+   "last_at": "00:03",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FOUND",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ACTUALLY",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WORK.",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "IUSE",
+   "at": "00:06",
+   "last_at": "00:06",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Selecttype",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    10,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Preview",
+   "at": "00:07",
+   "last_at": "00:11",
+   "y_pct": [
+    10,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Product",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    18,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AS0.00",
+   "at": "00:07",
+   "last_at": "00:11",
+   "y_pct": [
+    20,
+    21
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Addmewproduct",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    23,
+    24
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Options",
+   "at": "00:07",
+   "last_at": "00:08",
+   "y_pct": [
+    26,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CobectCustoear'addnesses",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    31,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Reoure Cutiomens to gvsddtapboce tunsber",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    32,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "LleitthebueberofpynentsC",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Advancedoptionsv",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PAYMENT",
+   "at": "00:07",
+   "last_at": "00:25",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Creabe a pryrnbt tink",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    6,
+    7
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Proview",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    10,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CodectCustonensddrepses",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    31,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Advanced optionsy",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "LITERALLY",
+   "at": "00:08",
+   "last_at": "00:08",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Addaproduct",
+   "at": "00:09",
+   "last_at": "00:11",
+   "y_pct": [
+    6,
+    7
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ciove previes",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    6,
+    7
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Destrietion",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    14,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "50.00",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    24,
+    25
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tas",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    26,
+    26
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Totat",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Mong.egtions v",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AdaotvePrkciog",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    38,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OMon pricing sptonis",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "30",
+   "at": "00:09",
+   "last_at": "00:09",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Choseprrvien",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    6,
+    7
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Niamafopquiredy",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    9,
+    10
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ConiatingSasisn-oMinitas",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    12,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Unitqntity",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    15,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OreSee ZopsvatigyCatCuesasrisionstordng asd",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "1-5299.005299.00",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    20,
+    21
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "5299.00",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    24,
+    25
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tax",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    25,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "129.05",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Amount rnguired)",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A 29400",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ALO",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AdopvePricingUEeatid",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "oMonpncingoptons",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    44,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SIMPLY",
+   "at": "00:10",
+   "last_at": "00:10",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Mume (nequired)",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    9,
+    10
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Coradtingasition-oMits",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    12,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "More coticenw",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    30,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Peicing",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Adsanothprpeice",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    40,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cancel",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    47,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SENDIT",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A$299.00",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    20,
+    21
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "60",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    27,
+    30
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AND",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QSearch",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    1,
+    3
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sandbcoesarethenewwayto",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    1,
+    3
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "You'vecreatodyourtirsttestlink",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    7,
+    8
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tochgupdahmtivatipnmnshy.vwdycorbiessndooecingyoprbankaccbon",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    9,
+    10
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PAYMENTLINK",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    13,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ConsultingSession-60Minutesfor$299.00AUD",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    14,
+    17
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Copy and shareto start accepting payments wetn this Tiric",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    18,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "httpsi//buy.stripe:com/test_cNiaEPgursTp47slb4grSoo",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    21,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+URLparamerers",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    21,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "D Buy but",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    21,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ovenview",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Payments andanabytics",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Products",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    30,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CUNTITY",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ADXSTARLEOUANTITY",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Consufting SessionBoMinutes",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$299.00AUD",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    38,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Paymentmethods",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    46,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "O.Manage",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    46,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "INSTANTLY",
+   "at": "00:13",
+   "last_at": "00:13",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Sanoboxesarethenewway.totestLearnmceg",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    0,
+    1
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "sttnk",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    2,
+    4
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "atepaymentsbyverityingyourbusinessandconnectingyourbankaccount",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    4,
+    6
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Dn-60Minutestors299.00AUD",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    10,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "payients weth this nk.",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    13,
+    15
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+URLparameters",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OBury button",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    17,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "t_cNiaEP9ur8Tp4781b4grS00",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    17,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ks",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    23,
+    24
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Tipsforusingyour link",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    26,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ADRUSTAELEGUANTITY",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    30,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ainutes",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    33,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Charge your customers",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Acthatepaymentsbyveritlyingyourb",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "bnkacceum.",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    37,
+    39
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Acthvacepwyments+",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    40,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Manage",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    42,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "datcheckouitwhenthetotalistree",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    47,
+    48
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FEATURE",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Buybutton",
+   "at": "00:15",
+   "last_at": "00:17",
+   "y_pct": [
+    2,
+    3
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "COPY.COOETO.YOURSTE",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    7,
+    8
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "8Copycode",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    7,
+    8
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "tscript async",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    10,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "utesfor$299.00AUD",
+   "at": "00:15",
+   "last_at": "00:17",
+   "y_pct": [
+    11,
+    13
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "srco-httpsi//js.stripe.con/v3/buy",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    11,
+    12
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "button.js",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    12,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "<stripe-buy-batten",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    16,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "buy-button-",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    18,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "pablishsble",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    20,
+    22
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "keyaektest_S1SsKPu1rKI9cSXDxYUbd5R3YESVCERG",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    22,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "7bQ10YaPU3GZL50035VskJ1mwJTbLXifBmoLsK1AiR",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    23,
+    24
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "</stripe-buy-button",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    27,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DEANTTTY",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    28,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Needheipintegratingwithyomebsite?Readourdocs",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    31,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "COWFIGURT",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    34,
+    35
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Card",
+   "at": "00:15",
+   "last_at": "00:25",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Button",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "OManage",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    39,
+    41
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Languape",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "English",
+   "at": "00:15",
+   "last_at": "00:17",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Change button text",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    43,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "odl are Pesublie at checheut",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    46,
+    47
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "19r20characters",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DISCOVERED",
+   "at": "00:15",
+   "last_at": "00:15",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chgooepiuten text",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    8,
+    9
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Upaesesesers",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "STYS",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    18,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Chaogestyingopions",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    20,
+    21
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Ttastyiocunesyuumiiehereclyneply.totetaytadton,",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    24,
+    25
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "andnotyoutpsyentlink ityouwanttomakechngostoboththe",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    25,
+    26
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "buybuttonandpaymest fieik,ossotrandsettings",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    26,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ADSTASIQUANTITI",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    28,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Backgroundcoio",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    30,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Batton color",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    33,
+    34
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Font",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Systomfont (oetaust)",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Border style",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Rounded",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    39,
+    40
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PREVIRW",
+   "at": "00:16",
+   "last_at": "00:16",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "COPYCOOETOYOURSETE",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    7,
+    8
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Copycode",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    7,
+    9
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ceriptasyec",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    10,
+    11
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "srce\"https!//js.stripe.con/v3/bay",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    11,
+    12
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "button.js\")",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    12,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cstripe-buy-button",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    16,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "+Unparsesesers",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "boy-button-",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    18,
+    19
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "keypKtest_SISUXPLnKT9cSXDXYUHSR3YESVCURS",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    22,
+    23
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "cistrpe-buy-btton",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ADSTASIOUANTITI",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    28,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Noedbelpietegratingwithyourwebsite?Readourdocs",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    30,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Butten",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    37,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Languge",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    41,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Changs button text",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    44,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "1grocharactes",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ANYWHERE",
+   "at": "00:17",
+   "last_at": "00:17",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AdamStewart",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    15,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Digital Marketing Consultant",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    20,
+    22
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Payvia Stripe",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    26,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Reply",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    46,
+    50
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Forward",
+   "at": "00:18",
+   "last_at": "00:18",
+   "y_pct": [
+    46,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "EMAIL",
+   "at": "00:18",
+   "last_at": "00:25",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Digiti bondManiitng uandbdk",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    30,
+    31
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Parywih",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    31,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "P175314",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A3299.00",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Paymevt anethod",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    40,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "1234 154 524",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    44,
+    45
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Psiligpines",
+   "at": "00:19",
+   "last_at": "00:19",
+   "y_pct": [
+    54,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "EVEN",
+   "at": "00:19",
+   "last_at": "00:24",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "9:41#",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    15,
+    17
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Links",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    21,
+    22
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Addexternal link",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    27,
+    28
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AddWhatsApplink",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Book Consultation",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    40,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    42,
+    44
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Your linksare visibleto everyone on and off Instagram,Learn more",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BIOS.",
+   "at": "00:20",
+   "last_at": "00:20",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Paywith",
+   "at": "00:21",
+   "last_at": "00:24",
+   "y_pct": [
+    11,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "link",
+   "at": "00:21",
+   "last_at": "00:24",
+   "y_pct": [
+    11,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Or",
+   "at": "00:21",
+   "last_at": "00:24",
+   "y_pct": [
+    18,
+    20
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "email@example.com",
+   "at": "00:21",
+   "last_at": "00:25",
+   "y_pct": [
+    27,
+    29
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Paymentmethod",
+   "at": "00:21",
+   "last_at": "00:25",
+   "y_pct": [
+    34,
+    36
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cardinformation",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "1234123412341234",
+   "at": "00:21",
+   "last_at": "00:22",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "VISA",
+   "at": "00:21",
+   "last_at": "00:25",
+   "y_pct": [
+    48,
+    49
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MM / YY",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CVC",
+   "at": "00:21",
+   "last_at": "00:22",
+   "y_pct": [
+    52,
+    54
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Cardholdername",
+   "at": "00:21",
+   "last_at": "00:22",
+   "y_pct": [
+    57,
+    59
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Full nameon card",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    61,
+    63
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Country orregio",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "CAN PAY",
+   "at": "00:21",
+   "last_at": "00:21",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Australia",
+   "at": "00:21",
+   "last_at": "00:22",
+   "y_pct": [
+    70,
+    72
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AUBECSDirectDebit",
+   "at": "00:21",
+   "last_at": "00:25",
+   "y_pct": [
+    77,
+    79
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WeChat",
+   "at": "00:21",
+   "last_at": "00:25",
+   "y_pct": [
+    83,
+    85
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Card information",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    32,
+    33
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MM/YY",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    40,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Full nameoncard",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Countryorregion",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    54,
+    56
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AUBEO",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    65,
+    67
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "METHOD",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "支Alipay",
+   "at": "00:22",
+   "last_at": "00:25",
+   "y_pct": [
+    77,
+    79
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Save myinformationforfastercheckout",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    86,
+    88
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BSBnumber",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    40,
+    42
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "018-800",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    44,
+    46
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Accountnumber",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "000123456",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    53,
+    55
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Nameon account",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    59,
+    60
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PREFER",
+   "at": "00:22",
+   "last_at": "00:23",
+   "y_pct": [
+    67,
+    70
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WeCha",
+   "at": "00:22",
+   "last_at": "00:22",
+   "y_pct": [
+    69,
+    71
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pay",
+   "at": "00:22",
+   "last_at": "00:24",
+   "y_pct": [
+    85,
+    88
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Name ount",
+   "at": "00:23",
+   "last_at": "00:23",
+   "y_pct": [
+    56,
+    58
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "After submissi",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "illberedirectedto",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "securelycon",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "eps.",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Continue with",
+   "at": "00:24",
+   "last_at": "00:25",
+   "y_pct": [
+    74,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ipay",
+   "at": "00:24",
+   "last_at": "00:25",
+   "y_pct": [
+    74,
+    76
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Terms",
+   "at": "00:24",
+   "last_at": "00:25",
+   "y_pct": [
+    81,
+    82
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Poweredbystripe",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    81,
+    82
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Privacy",
+   "at": "00:24",
+   "last_at": "00:25",
+   "y_pct": [
+    81,
+    83
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "After submis",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "be redirected to",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "securely",
+   "at": "00:24",
+   "last_at": "00:24",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Pay with",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    13,
+    15
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Olink",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    13,
+    15
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Aftersr",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "odirectedto",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    64,
+    66
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "secu",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    66,
+    68
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Powered bystripe",
+   "at": "00:25",
+   "last_at": "00:25",
+   "y_pct": [
+    81,
+    82
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DASHBOARD",
+   "at": "00:26",
+   "last_at": "00:26",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$49800",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "5479.07",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    26,
+    27
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Yourovervlew",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    30,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A5496.00",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AS479.90",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    36,
+    37
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "EVERYTHING",
+   "at": "00:27",
+   "last_at": "00:27",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "$29200",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    17,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Youroverview",
+   "at": "00:28",
+   "last_at": "00:29",
+   "y_pct": [
+    30,
+    32
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A$498.00",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "A5479.97",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    36,
+    38
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Time.",
+   "at": "00:28",
+   "last_at": "00:28",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AS479.97",
+   "at": "00:29",
+   "last_at": "00:29",
+   "y_pct": [
+    25,
+    26
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WHEN",
+   "at": "00:29",
+   "last_at": "00:29",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WHERE?",
+   "at": "00:30",
+   "last_at": "00:30",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SECURITY",
+   "at": "00:31",
+   "last_at": "00:31",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ALREADY",
+   "at": "00:32",
+   "last_at": "00:32",
+   "y_pct": [
+    49,
+    51
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "FROM",
+   "at": "00:33",
+   "last_at": "00:33",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "PAYMENTS",
+   "at": "00:34",
+   "last_at": "00:37",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "RECEIVING",
+   "at": "00:35",
+   "last_at": "00:35",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QUARTER",
+   "at": "00:36",
+   "last_at": "00:36",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "DIFFERENT",
+   "at": "00:38",
+   "last_at": "00:38",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "SAME",
+   "at": "00:39",
+   "last_at": "00:39",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WORKFLOW",
+   "at": "00:40",
+   "last_at": "00:40",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "ONE.",
+   "at": "00:41",
+   "last_at": "00:41",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "MULTIPLE",
+   "at": "00:42",
+   "last_at": "00:42",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "TOOLS,",
+   "at": "00:43",
+   "last_at": "00:43",
+   "y_pct": [
+    59,
+    62
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "THAN",
+   "at": "00:44",
+   "last_at": "00:44",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "TO BE.",
+   "at": "00:45",
+   "last_at": "00:45",
+   "y_pct": [
+    59,
+    61
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "stripe",
+   "at": "00:46",
+   "last_at": "00:46",
+   "y_pct": [
+    39,
+    63
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "IWAS",
+     "score": 0.756,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "COUNTLESS",
+     "score": 0.849,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "CONSULTING",
+     "score": 0.83,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "BUSINESS",
+     "score": 0.839,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "FOUND",
+     "score": 0.758,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "ACTUALLY",
+     "score": 0.787,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "WORK.",
+     "score": 0.795,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6173,
+   "text": [
+    {
+     "text": "IUSE",
+     "score": 0.751,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "Selecttype",
+     "score": 0.881,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Preview",
+     "score": 0.868,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.767,
+     "y_pct": [
+      18,
+      20
+     ]
+    },
+    {
+     "text": "AS0.00",
+     "score": 0.793,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "+Addmewproduct",
+     "score": 0.744,
+     "y_pct": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Options",
+     "score": 0.854,
+     "y_pct": [
+      26,
+      28
+     ]
+    },
+    {
+     "text": "CobectCustoear'addnesses",
+     "score": 0.71,
+     "y_pct": [
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Reoure Cutiomens to gvsddtapboce tunsber",
+     "score": 0.643,
+     "y_pct": [
+      32,
+      34
+     ]
+    },
+    {
+     "text": "LleitthebueberofpynentsC",
+     "score": 0.657,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Advancedoptionsv",
+     "score": 0.865,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "PAYMENT",
+     "score": 0.802,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "Creabe a pryrnbt tink",
+     "score": 0.636,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Selecttype",
+     "score": 0.845,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Proview",
+     "score": 0.818,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Product",
+     "score": 0.849,
+     "y_pct": [
+      18,
+      20
+     ]
+    },
+    {
+     "text": "AS0.00",
+     "score": 0.745,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Options",
+     "score": 0.865,
+     "y_pct": [
+      26,
+      28
+     ]
+    },
+    {
+     "text": "CodectCustonensddrepses",
+     "score": 0.69,
+     "y_pct": [
+      31,
+      32
+     ]
+    },
+    {
+     "text": "Advanced optionsy",
+     "score": 0.863,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "LITERALLY",
+     "score": 0.895,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "Addaproduct",
+     "score": 0.854,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Ciove previes",
+     "score": 0.646,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Preview",
+     "score": 0.757,
+     "y_pct": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "Destrietion",
+     "score": 0.612,
+     "y_pct": [
+      14,
+      16
+     ]
+    },
+    {
+     "text": "50.00",
+     "score": 0.635,
+     "y_pct": [
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Tas",
+     "score": 0.634,
+     "y_pct": [
+      26,
+      26
+     ]
+    },
+    {
+     "text": "Totat",
+     "score": 0.619,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Mong.egtions v",
+     "score": 0.662,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "50.00",
+     "score": 0.744,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "AdaotvePrkciog",
+     "score": 0.66,
+     "y_pct": [
+      38,
+      39
+     ]
+    },
+    {
+     "text": "OMon pricing sptonis",
+     "score": 0.668,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "30",
+     "score": 0.665,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": [
+    {
+     "text": "Addaproduct",
+     "score": 0.836,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Choseprrvien",
+     "score": 0.679,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Niamafopquiredy",
+     "score": 0.61,
+     "y_pct": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Preview",
+     "score": 0.759,
+     "y_pct": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "ConiatingSasisn-oMinitas",
+     "score": 0.63,
+     "y_pct": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "Unitqntity",
+     "score": 0.632,
+     "y_pct": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "OreSee ZopsvatigyCatCuesasrisionstordng asd",
+     "score": 0.627,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "1-5299.005299.00",
+     "score": 0.739,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "5299.00",
+     "score": 0.746,
+     "y_pct": [
+      24,
+      25
+     ]
+    },
+    {
+     "text": "Tax",
+     "score": 0.728,
+     "y_pct": [
+      25,
+      27
+     ]
+    },
+    {
+     "text": "129.05",
+     "score": 0.686,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Amount rnguired)",
+     "score": 0.663,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "A 29400",
+     "score": 0.624,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "ALO",
+     "score": 0.601,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "AdopvePricingUEeatid",
+     "score": 0.628,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "oMonpncingoptons",
+     "score": 0.655,
+     "y_pct": [
+      44,
+      45
+     ]
+    },
+    {
+     "text": "SIMPLY",
+     "score": 0.783,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "Addaproduct",
+     "score": 0.891,
+     "y_pct": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Mume (nequired)",
+     "score": 0.682,
+     "y_pct": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "Preview",
+     "score": 0.856,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "Coradtingasition-oMits",
+     "score": 0.609,
+     "y_pct": [
+      12,
+      13
+     ]
+    },
+    {
+     "text": "AS0.00",
+     "score": 0.793,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "More coticenw",
+     "score": 0.638,
+     "y_pct": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Peicing",
+     "score": 0.78,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "+Adsanothprpeice",
+     "score": 0.681,
+     "y_pct": [
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Cancel",
+     "score": 0.628,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "SENDIT",
+     "score": 0.794,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "A$299.00",
+     "score": 0.824,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "60",
+     "score": 0.664,
+     "y_pct": [
+      27,
+      30
+     ]
+    },
+    {
+     "text": "AND",
+     "score": 0.731,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "QSearch",
+     "score": 0.776,
+     "y_pct": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Sandbcoesarethenewwayto",
+     "score": 0.845,
+     "y_pct": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "You'vecreatodyourtirsttestlink",
+     "score": 0.875,
+     "y_pct": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Tochgupdahmtivatipnmnshy.vwdycorbiessndooecingyoprbankaccbon",
+     "score": 0.667,
+     "y_pct": [
+      9,
+      10
+     ]
+    },
+    {
+     "text": "PAYMENTLINK",
+     "score": 0.747,
+     "y_pct": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "ConsultingSession-60Minutesfor$299.00AUD",
+     "score": 0.917,
+     "y_pct": [
+      14,
+      17
+     ]
+    },
+    {
+     "text": "Copy and shareto start accepting payments wetn this Tiric",
+     "score": 0.866,
+     "y_pct": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "httpsi//buy.stripe:com/test_cNiaEPgursTp47slb4grSoo",
+     "score": 0.843,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "+URLparamerers",
+     "score": 0.812,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "D Buy but",
+     "score": 0.692,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "Ovenview",
+     "score": 0.76,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Payments andanabytics",
+     "score": 0.882,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "Products",
+     "score": 0.886,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "CUNTITY",
+     "score": 0.746,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "ADXSTARLEOUANTITY",
+     "score": 0.788,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Consufting SessionBoMinutes",
+     "score": 0.784,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "$299.00AUD",
+     "score": 0.799,
+     "y_pct": [
+      38,
+      40
+     ]
+    },
+    {
+     "text": "Paymentmethods",
+     "score": 0.887,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "O.Manage",
+     "score": 0.709,
+     "y_pct": [
+      46,
+      48
+     ]
+    },
+    {
+     "text": "INSTANTLY",
+     "score": 0.809,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Sanoboxesarethenewway.totestLearnmceg",
+     "score": 0.772,
+     "y_pct": [
+      0,
+      1
+     ]
+    },
+    {
+     "text": "sttnk",
+     "score": 0.673,
+     "y_pct": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "atepaymentsbyverityingyourbusinessandconnectingyourbankaccount",
+     "score": 0.907,
+     "y_pct": [
+      4,
+      6
+     ]
+    },
+    {
+     "text": "Dn-60Minutestors299.00AUD",
+     "score": 0.843,
+     "y_pct": [
+      10,
+      13
+     ]
+    },
+    {
+     "text": "payients weth this nk.",
+     "score": 0.819,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "+URLparameters",
+     "score": 0.901,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "OBury button",
+     "score": 0.741,
+     "y_pct": [
+      17,
+      19
+     ]
+    },
+    {
+     "text": "t_cNiaEP9ur8Tp4781b4grS00",
+     "score": 0.857,
+     "y_pct": [
+      17,
+      19
+     ]
+    },
+    {
+     "text": "ks",
+     "score": 0.65,
+     "y_pct": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Tipsforusingyour link",
+     "score": 0.889,
+     "y_pct": [
+      26,
+      28
+     ]
+    },
+    {
+     "text": "ADRUSTAELEGUANTITY",
+     "score": 0.846,
+     "y_pct": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Ainutes",
+     "score": 0.656,
+     "y_pct": [
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Charge your customers",
+     "score": 0.905,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Acthatepaymentsbyveritlyingyourb",
+     "score": 0.801,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "bnkacceum.",
+     "score": 0.641,
+     "y_pct": [
+      37,
+      39
+     ]
+    },
+    {
+     "text": "Acthvacepwyments+",
+     "score": 0.73,
+     "y_pct": [
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Manage",
+     "score": 0.838,
+     "y_pct": [
+      42,
+      44
+     ]
+    },
+    {
+     "text": "datcheckouitwhenthetotalistree",
+     "score": 0.82,
+     "y_pct": [
+      47,
+      48
+     ]
+    },
+    {
+     "text": "FEATURE",
+     "score": 0.869,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:15",
+   "t_ms": 15000,
+   "text": [
+    {
+     "text": "Buybutton",
+     "score": 0.897,
+     "y_pct": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "COPY.COOETO.YOURSTE",
+     "score": 0.816,
+     "y_pct": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "8Copycode",
+     "score": 0.74,
+     "y_pct": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "tscript async",
+     "score": 0.728,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "utesfor$299.00AUD",
+     "score": 0.88,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "srco-httpsi//js.stripe.con/v3/buy",
+     "score": 0.718,
+     "y_pct": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "button.js",
+     "score": 0.724,
+     "y_pct": [
+      12,
+      14
+     ]
+    },
+    {
+     "text": "<stripe-buy-batten",
+     "score": 0.78,
+     "y_pct": [
+      16,
+      18
+     ]
+    },
+    {
+     "text": "buy-button-",
+     "score": 0.831,
+     "y_pct": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "pablishsble",
+     "score": 0.758,
+     "y_pct": [
+      20,
+      22
+     ]
+    },
+    {
+     "text": "keyaektest_S1SsKPu1rKI9cSXDxYUbd5R3YESVCERG",
+     "score": 0.719,
+     "y_pct": [
+      22,
+      23
+     ]
+    },
+    {
+     "text": "7bQ10YaPU3GZL50035VskJ1mwJTbLXifBmoLsK1AiR",
+     "score": 0.616,
+     "y_pct": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "</stripe-buy-button",
+     "score": 0.809,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "DEANTTTY",
+     "score": 0.639,
+     "y_pct": [
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Needheipintegratingwithyomebsite?Readourdocs",
+     "score": 0.818,
+     "y_pct": [
+      31,
+      32
+     ]
+    },
+    {
+     "text": "COWFIGURT",
+     "score": 0.707,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.771,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Button",
+     "score": 0.677,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "OManage",
+     "score": 0.625,
+     "y_pct": [
+      39,
+      41
+     ]
+    },
+    {
+     "text": "Languape",
+     "score": 0.758,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "English",
+     "score": 0.648,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Change button text",
+     "score": 0.874,
+     "y_pct": [
+      43,
+      45
+     ]
+    },
+    {
+     "text": "odl are Pesublie at checheut",
+     "score": 0.671,
+     "y_pct": [
+      46,
+      47
+     ]
+    },
+    {
+     "text": "19r20characters",
+     "score": 0.737,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "DISCOVERED",
+     "score": 0.878,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:16",
+   "t_ms": 16000,
+   "text": [
+    {
+     "text": "Buybutton",
+     "score": 0.853,
+     "y_pct": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Chgooepiuten text",
+     "score": 0.625,
+     "y_pct": [
+      8,
+      9
+     ]
+    },
+    {
+     "text": "utesfor$299.00AUD",
+     "score": 0.778,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "+Upaesesesers",
+     "score": 0.682,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "STYS",
+     "score": 0.685,
+     "y_pct": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "Chaogestyingopions",
+     "score": 0.616,
+     "y_pct": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Ttastyiocunesyuumiiehereclyneply.totetaytadton,",
+     "score": 0.654,
+     "y_pct": [
+      24,
+      25
+     ]
+    },
+    {
+     "text": "andnotyoutpsyentlink ityouwanttomakechngostoboththe",
+     "score": 0.77,
+     "y_pct": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "buybuttonandpaymest fieik,ossotrandsettings",
+     "score": 0.684,
+     "y_pct": [
+      26,
+      28
+     ]
+    },
+    {
+     "text": "ADSTASIQUANTITI",
+     "score": 0.616,
+     "y_pct": [
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Backgroundcoio",
+     "score": 0.641,
+     "y_pct": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Batton color",
+     "score": 0.726,
+     "y_pct": [
+      33,
+      34
+     ]
+    },
+    {
+     "text": "Font",
+     "score": 0.766,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Systomfont (oetaust)",
+     "score": 0.719,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Border style",
+     "score": 0.776,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "Rounded",
+     "score": 0.783,
+     "y_pct": [
+      39,
+      40
+     ]
+    },
+    {
+     "text": "PREVIRW",
+     "score": 0.636,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "PAYMENT",
+     "score": 0.864,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:17",
+   "t_ms": 17000,
+   "text": [
+    {
+     "text": "Buybutton",
+     "score": 0.863,
+     "y_pct": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "COPYCOOETOYOURSETE",
+     "score": 0.838,
+     "y_pct": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Copycode",
+     "score": 0.789,
+     "y_pct": [
+      7,
+      9
+     ]
+    },
+    {
+     "text": "ceriptasyec",
+     "score": 0.726,
+     "y_pct": [
+      10,
+      11
+     ]
+    },
+    {
+     "text": "utesfor$299.00AUD",
+     "score": 0.773,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "srce\"https!//js.stripe.con/v3/bay",
+     "score": 0.735,
+     "y_pct": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "button.js\")",
+     "score": 0.716,
+     "y_pct": [
+      12,
+      14
+     ]
+    },
+    {
+     "text": "Cstripe-buy-button",
+     "score": 0.799,
+     "y_pct": [
+      16,
+      18
+     ]
+    },
+    {
+     "text": "+Unparsesesers",
+     "score": 0.708,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "boy-button-",
+     "score": 0.769,
+     "y_pct": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "keypKtest_SISUXPLnKT9cSXDXYUHSR3YESVCURS",
+     "score": 0.687,
+     "y_pct": [
+      22,
+      23
+     ]
+    },
+    {
+     "text": "cistrpe-buy-btton",
+     "score": 0.754,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "ADSTASIOUANTITI",
+     "score": 0.649,
+     "y_pct": [
+      28,
+      29
+     ]
+    },
+    {
+     "text": "Noedbelpietegratingwithyourwebsite?Readourdocs",
+     "score": 0.785,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.668,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Butten",
+     "score": 0.636,
+     "y_pct": [
+      37,
+      38
+     ]
+    },
+    {
+     "text": "Languge",
+     "score": 0.86,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "English",
+     "score": 0.692,
+     "y_pct": [
+      41,
+      42
+     ]
+    },
+    {
+     "text": "Changs button text",
+     "score": 0.828,
+     "y_pct": [
+      44,
+      45
+     ]
+    },
+    {
+     "text": "1grocharactes",
+     "score": 0.626,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "ANYWHERE",
+     "score": 0.834,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:18",
+   "t_ms": 18000,
+   "text": [
+    {
+     "text": "AdamStewart",
+     "score": 0.799,
+     "y_pct": [
+      15,
+      18
+     ]
+    },
+    {
+     "text": "Digital Marketing Consultant",
+     "score": 0.888,
+     "y_pct": [
+      20,
+      22
+     ]
+    },
+    {
+     "text": "Payvia Stripe",
+     "score": 0.889,
+     "y_pct": [
+      26,
+      29
+     ]
+    },
+    {
+     "text": "Reply",
+     "score": 0.828,
+     "y_pct": [
+      46,
+      50
+     ]
+    },
+    {
+     "text": "Forward",
+     "score": 0.872,
+     "y_pct": [
+      46,
+      49
+     ]
+    },
+    {
+     "text": "EMAIL",
+     "score": 0.714,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:19",
+   "t_ms": 19000,
+   "text": [
+    {
+     "text": "Digiti bondManiitng uandbdk",
+     "score": 0.636,
+     "y_pct": [
+      30,
+      31
+     ]
+    },
+    {
+     "text": "Parywih",
+     "score": 0.607,
+     "y_pct": [
+      31,
+      32
+     ]
+    },
+    {
+     "text": "P175314",
+     "score": 0.683,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "A3299.00",
+     "score": 0.696,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "Paymevt anethod",
+     "score": 0.707,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "1234 154 524",
+     "score": 0.609,
+     "y_pct": [
+      44,
+      45
+     ]
+    },
+    {
+     "text": "Psiligpines",
+     "score": 0.618,
+     "y_pct": [
+      54,
+      55
+     ]
+    },
+    {
+     "text": "EVEN",
+     "score": 0.661,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:20",
+   "t_ms": 20000,
+   "text": [
+    {
+     "text": "9:41#",
+     "score": 0.663,
+     "y_pct": [
+      15,
+      17
+     ]
+    },
+    {
+     "text": "Links",
+     "score": 0.829,
+     "y_pct": [
+      21,
+      22
+     ]
+    },
+    {
+     "text": "Addexternal link",
+     "score": 0.834,
+     "y_pct": [
+      27,
+      28
+     ]
+    },
+    {
+     "text": "AddWhatsApplink",
+     "score": 0.812,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "Book Consultation",
+     "score": 0.869,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00",
+     "score": 0.902,
+     "y_pct": [
+      42,
+      44
+     ]
+    },
+    {
+     "text": "Your linksare visibleto everyone on and off Instagram,Learn more",
+     "score": 0.883,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "BIOS.",
+     "score": 0.763,
+     "y_pct": [
+      67,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:21",
+   "t_ms": 21000,
+   "text": [
+    {
+     "text": "Paywith",
+     "score": 0.858,
+     "y_pct": [
+      11,
+      14
+     ]
+    },
+    {
+     "text": "link",
+     "score": 0.791,
+     "y_pct": [
+      11,
+      14
+     ]
+    },
+    {
+     "text": "Or",
+     "score": 0.659,
+     "y_pct": [
+      18,
+      20
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.82,
+     "y_pct": [
+      23,
+      25
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.911,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.875,
+     "y_pct": [
+      34,
+      36
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.778,
+     "y_pct": [
+      40,
+      41
+     ]
+    },
+    {
+     "text": "Cardinformation",
+     "score": 0.9,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "1234123412341234",
+     "score": 0.865,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.784,
+     "y_pct": [
+      48,
+      49
+     ]
+    },
+    {
+     "text": "MM / YY",
+     "score": 0.655,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "CVC",
+     "score": 0.691,
+     "y_pct": [
+      52,
+      54
+     ]
+    },
+    {
+     "text": "Cardholdername",
+     "score": 0.87,
+     "y_pct": [
+      57,
+      59
+     ]
+    },
+    {
+     "text": "Full nameon card",
+     "score": 0.847,
+     "y_pct": [
+      61,
+      63
+     ]
+    },
+    {
+     "text": "Country orregio",
+     "score": 0.861,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "CAN PAY",
+     "score": 0.807,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "Australia",
+     "score": 0.893,
+     "y_pct": [
+      70,
+      72
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.87,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.8,
+     "y_pct": [
+      83,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22000,
+   "text": [
+    {
+     "text": "Or",
+     "score": 0.631,
+     "y_pct": [
+      6,
+      8
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.696,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.885,
+     "y_pct": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.889,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.778,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "Card information",
+     "score": 0.901,
+     "y_pct": [
+      32,
+      33
+     ]
+    },
+    {
+     "text": "1234123412341234",
+     "score": 0.866,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.781,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "MM/YY",
+     "score": 0.812,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "CVC",
+     "score": 0.666,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "Cardholdername",
+     "score": 0.918,
+     "y_pct": [
+      45,
+      47
+     ]
+    },
+    {
+     "text": "Full nameoncard",
+     "score": 0.88,
+     "y_pct": [
+      49,
+      51
+     ]
+    },
+    {
+     "text": "Countryorregion",
+     "score": 0.881,
+     "y_pct": [
+      54,
+      56
+     ]
+    },
+    {
+     "text": "Australia",
+     "score": 0.893,
+     "y_pct": [
+      58,
+      60
+     ]
+    },
+    {
+     "text": "AUBEO",
+     "score": 0.728,
+     "y_pct": [
+      65,
+      67
+     ]
+    },
+    {
+     "text": "METHOD",
+     "score": 0.821,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.823,
+     "y_pct": [
+      71,
+      73
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.83,
+     "y_pct": [
+      77,
+      79
+     ]
+    },
+    {
+     "text": "Save myinformationforfastercheckout",
+     "score": 0.895,
+     "y_pct": [
+      86,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:22",
+   "t_ms": 22547,
+   "text": [
+    {
+     "text": "Or",
+     "score": 0.631,
+     "y_pct": [
+      6,
+      8
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.696,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.878,
+     "y_pct": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.893,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.765,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.787,
+     "y_pct": [
+      28,
+      29
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.887,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "BSBnumber",
+     "score": 0.879,
+     "y_pct": [
+      40,
+      42
+     ]
+    },
+    {
+     "text": "018-800",
+     "score": 0.821,
+     "y_pct": [
+      44,
+      46
+     ]
+    },
+    {
+     "text": "Accountnumber",
+     "score": 0.904,
+     "y_pct": [
+      49,
+      51
+     ]
+    },
+    {
+     "text": "000123456",
+     "score": 0.869,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "Nameon account",
+     "score": 0.843,
+     "y_pct": [
+      59,
+      60
+     ]
+    },
+    {
+     "text": "PREFER",
+     "score": 0.854,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "WeCha",
+     "score": 0.794,
+     "y_pct": [
+      69,
+      71
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.77,
+     "y_pct": [
+      75,
+      77
+     ]
+    },
+    {
+     "text": "Pay",
+     "score": 0.646,
+     "y_pct": [
+      85,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:23",
+   "t_ms": 23000,
+   "text": [
+    {
+     "text": "Or",
+     "score": 0.633,
+     "y_pct": [
+      6,
+      8
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.692,
+     "y_pct": [
+      11,
+      13
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.879,
+     "y_pct": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.892,
+     "y_pct": [
+      21,
+      23
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.789,
+     "y_pct": [
+      27,
+      29
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.788,
+     "y_pct": [
+      28,
+      29
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.901,
+     "y_pct": [
+      34,
+      35
+     ]
+    },
+    {
+     "text": "Name ount",
+     "score": 0.781,
+     "y_pct": [
+      56,
+      58
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.714,
+     "y_pct": [
+      66,
+      67
+     ]
+    },
+    {
+     "text": "PREFER",
+     "score": 0.854,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.804,
+     "y_pct": [
+      81,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24000,
+   "text": [
+    {
+     "text": "Paywith",
+     "score": 0.863,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "link",
+     "score": 0.734,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.764,
+     "y_pct": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.885,
+     "y_pct": [
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.843,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.796,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.787,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.904,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.81,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.809,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "After submissi",
+     "score": 0.865,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "illberedirectedto",
+     "score": 0.864,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "securelycon",
+     "score": 0.838,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "OR",
+     "score": 0.651,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "eps.",
+     "score": 0.795,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "Continue with",
+     "score": 0.852,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "ipay",
+     "score": 0.668,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "Terms",
+     "score": 0.689,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Poweredbystripe",
+     "score": 0.904,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Privacy",
+     "score": 0.842,
+     "y_pct": [
+      81,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:24",
+   "t_ms": 24433,
+   "text": [
+    {
+     "text": "Paywith",
+     "score": 0.864,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "link",
+     "score": 0.735,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.766,
+     "y_pct": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.884,
+     "y_pct": [
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.839,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.799,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.787,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.917,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.849,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.803,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "After submis",
+     "score": 0.826,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "be redirected to",
+     "score": 0.853,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "securely",
+     "score": 0.834,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "EVEN",
+     "score": 0.681,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "Continue with",
+     "score": 0.86,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "pay",
+     "score": 0.737,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "Terms",
+     "score": 0.689,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Poweredbystripe",
+     "score": 0.898,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Privacy",
+     "score": 0.838,
+     "y_pct": [
+      81,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:25",
+   "t_ms": 25000,
+   "text": [
+    {
+     "text": "Pay with",
+     "score": 0.783,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "Olink",
+     "score": 0.704,
+     "y_pct": [
+      13,
+      15
+     ]
+    },
+    {
+     "text": "Email",
+     "score": 0.783,
+     "y_pct": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "email@example.com",
+     "score": 0.901,
+     "y_pct": [
+      29,
+      30
+     ]
+    },
+    {
+     "text": "Paymentmethod",
+     "score": 0.851,
+     "y_pct": [
+      35,
+      37
+     ]
+    },
+    {
+     "text": "Card",
+     "score": 0.763,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "VISA",
+     "score": 0.778,
+     "y_pct": [
+      41,
+      43
+     ]
+    },
+    {
+     "text": "AUBECSDirectDebit",
+     "score": 0.864,
+     "y_pct": [
+      47,
+      49
+     ]
+    },
+    {
+     "text": "WeChat",
+     "score": 0.832,
+     "y_pct": [
+      53,
+      55
+     ]
+    },
+    {
+     "text": "支Alipay",
+     "score": 0.774,
+     "y_pct": [
+      59,
+      61
+     ]
+    },
+    {
+     "text": "Aftersr",
+     "score": 0.748,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "odirectedto",
+     "score": 0.86,
+     "y_pct": [
+      64,
+      66
+     ]
+    },
+    {
+     "text": "secu",
+     "score": 0.773,
+     "y_pct": [
+      66,
+      68
+     ]
+    },
+    {
+     "text": "PAYMENT",
+     "score": 0.868,
+     "y_pct": [
+      67,
+      70
+     ]
+    },
+    {
+     "text": "Continue with",
+     "score": 0.854,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "ipay",
+     "score": 0.752,
+     "y_pct": [
+      74,
+      76
+     ]
+    },
+    {
+     "text": "Powered bystripe",
+     "score": 0.871,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Terms",
+     "score": 0.773,
+     "y_pct": [
+      81,
+      82
+     ]
+    },
+    {
+     "text": "Privacy",
+     "score": 0.788,
+     "y_pct": [
+      81,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:26",
+   "t_ms": 26000,
+   "text": [
+    {
+     "text": "DASHBOARD",
+     "score": 0.811,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:27",
+   "t_ms": 27000,
+   "text": [
+    {
+     "text": "$49800",
+     "score": 0.676,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "5479.07",
+     "score": 0.729,
+     "y_pct": [
+      26,
+      27
+     ]
+    },
+    {
+     "text": "Yourovervlew",
+     "score": 0.897,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "A5496.00",
+     "score": 0.846,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "AS479.90",
+     "score": 0.748,
+     "y_pct": [
+      36,
+      37
+     ]
+    },
+    {
+     "text": "EVERYTHING",
+     "score": 0.8,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:28",
+   "t_ms": 28000,
+   "text": [
+    {
+     "text": "$29200",
+     "score": 0.645,
+     "y_pct": [
+      17,
+      18
+     ]
+    },
+    {
+     "text": "Youroverview",
+     "score": 0.884,
+     "y_pct": [
+      30,
+      32
+     ]
+    },
+    {
+     "text": "A$498.00",
+     "score": 0.615,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "A5479.97",
+     "score": 0.622,
+     "y_pct": [
+      36,
+      38
+     ]
+    },
+    {
+     "text": "Time.",
+     "score": 0.736,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:29",
+   "t_ms": 29000,
+   "text": [
+    {
+     "text": "Youroverview",
+     "score": 0.888,
+     "y_pct": [
+      19,
+      20
+     ]
+    },
+    {
+     "text": "AS479.97",
+     "score": 0.75,
+     "y_pct": [
+      25,
+      26
+     ]
+    },
+    {
+     "text": "WHEN",
+     "score": 0.795,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:30",
+   "t_ms": 30000,
+   "text": [
+    {
+     "text": "WHERE?",
+     "score": 0.759,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:31",
+   "t_ms": 31000,
+   "text": [
+    {
+     "text": "SECURITY",
+     "score": 0.855,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:32",
+   "t_ms": 32000,
+   "text": [
+    {
+     "text": "ALREADY",
+     "score": 0.858,
+     "y_pct": [
+      49,
+      51
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:33",
+   "t_ms": 33000,
+   "text": [
+    {
+     "text": "FROM",
+     "score": 0.662,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:34",
+   "t_ms": 34000,
+   "text": [
+    {
+     "text": "PAYMENTS",
+     "score": 0.846,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:35",
+   "t_ms": 35000,
+   "text": [
+    {
+     "text": "RECEIVING",
+     "score": 0.864,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:36",
+   "t_ms": 36000,
+   "text": [
+    {
+     "text": "QUARTER",
+     "score": 0.806,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:37",
+   "t_ms": 37000,
+   "text": [
+    {
+     "text": "PAYMENTS",
+     "score": 0.845,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:38",
+   "t_ms": 38000,
+   "text": [
+    {
+     "text": "DIFFERENT",
+     "score": 0.855,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:39",
+   "t_ms": 39000,
+   "text": [
+    {
+     "text": "SAME",
+     "score": 0.79,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:40",
+   "t_ms": 40000,
+   "text": [
+    {
+     "text": "WORKFLOW",
+     "score": 0.881,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:41",
+   "t_ms": 41000,
+   "text": [
+    {
+     "text": "ONE.",
+     "score": 0.704,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:42",
+   "t_ms": 42000,
+   "text": [
+    {
+     "text": "MULTIPLE",
+     "score": 0.852,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:43",
+   "t_ms": 43000,
+   "text": [
+    {
+     "text": "TOOLS,",
+     "score": 0.834,
+     "y_pct": [
+      59,
+      62
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:44",
+   "t_ms": 44000,
+   "text": [
+    {
+     "text": "THAN",
+     "score": 0.781,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:45",
+   "t_ms": 45000,
+   "text": [
+    {
+     "text": "TO BE.",
+     "score": 0.765,
+     "y_pct": [
+      59,
+      61
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:46",
+   "t_ms": 46000,
+   "text": [
+    {
+     "text": "stripe",
+     "score": 0.774,
+     "y_pct": [
+      39,
+      63
+     ]
+    }
+   ]
+  }
+ ]
+}

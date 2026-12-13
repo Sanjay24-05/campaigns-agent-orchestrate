@@ -1,0 +1,353 @@
+{
+ "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+ "ad_ids": [
+  "ad_124",
+  "ad_126"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "BSE",
+   "at": "00:00",
+   "last_at": "00:11",
+   "y_pct": [
+    3,
+    6
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "COASTAL",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    73,
+    80
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "LIMITED-EDITION COLLECTION",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    80,
+    83
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BUSE",
+   "at": "00:01",
+   "last_at": "00:04",
+   "y_pct": [
+    3,
+    6
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Soak up",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    78,
+    87
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "epic sound",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    86,
+    95
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "BOSE",
+   "at": "00:05",
+   "last_at": "00:13",
+   "y_pct": [
+    3,
+    6
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "QuietComfort",
+   "at": "00:06",
+   "last_at": "00:07",
+   "y_pct": [
+    79,
+    86
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Headphones (2nd Gen)",
+   "at": "00:07",
+   "last_at": "00:07",
+   "y_pct": [
+    87,
+    96
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "BSE",
+     "score": 0.631,
+     "y_pct": [
+      3,
+      6
+     ]
+    },
+    {
+     "text": "COASTAL",
+     "score": 0.831,
+     "y_pct": [
+      73,
+      80
+     ]
+    },
+    {
+     "text": "LIMITED-EDITION COLLECTION",
+     "score": 0.882,
+     "y_pct": [
+      80,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "COASTAL",
+     "score": 0.812,
+     "y_pct": [
+      73,
+      80
+     ]
+    },
+    {
+     "text": "LIMITED-EDITION COLLECTION",
+     "score": 0.864,
+     "y_pct": [
+      80,
+      83
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1700,
+   "text": [
+    {
+     "text": "BUSE",
+     "score": 0.771,
+     "y_pct": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": [
+    {
+     "text": "BUSE",
+     "score": 0.762,
+     "y_pct": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": [
+    {
+     "text": "BUSE",
+     "score": 0.746,
+     "y_pct": [
+      2,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "BUSE",
+     "score": 0.754,
+     "y_pct": [
+      2,
+      6
+     ]
+    },
+    {
+     "text": "Soak up",
+     "score": 0.814,
+     "y_pct": [
+      78,
+      87
+     ]
+    },
+    {
+     "text": "epic sound",
+     "score": 0.868,
+     "y_pct": [
+      86,
+      95
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "BOSE",
+     "score": 0.626,
+     "y_pct": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": [
+    {
+     "text": "QuietComfort",
+     "score": 0.856,
+     "y_pct": [
+      79,
+      86
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": [
+    {
+     "text": "QuietComfort",
+     "score": 0.869,
+     "y_pct": [
+      79,
+      86
+     ]
+    },
+    {
+     "text": "Headphones (2nd Gen)",
+     "score": 0.923,
+     "y_pct": [
+      87,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": [
+    {
+     "text": "BSE",
+     "score": 0.716,
+     "y_pct": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": [
+    {
+     "text": "BSE",
+     "score": 0.632,
+     "y_pct": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "BSE",
+     "score": 0.642,
+     "y_pct": [
+      48,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "BOSE",
+     "score": 0.638,
+     "y_pct": [
+      48,
+      53
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "BOSE",
+     "score": 0.706,
+     "y_pct": [
+      47,
+      53
+     ]
+    }
+   ]
+  }
+ ]
+}

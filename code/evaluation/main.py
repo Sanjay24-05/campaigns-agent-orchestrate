@@ -244,6 +244,7 @@ def main() -> int:
     ap.add_argument("--report", default=str(HERE / "evaluation.md"))
     ap.add_argument("--samples", action="store_true", help="also compare against sample_output.csv")
     ap.add_argument("--judge", type=int, default=0, help="LLM-judge up to N cases (WARN-only)")
+    ap.add_argument("--judge-minutes", type=float, default=0, help="stop judging after this many minutes (0 = no limit)")
     a = ap.parse_args()
     d = Path(a.dataset)
     raw = Raw(d)
@@ -266,9 +267,17 @@ def main() -> int:
     if a.judge:
         sys.path.insert(0, str(HERE))
         from judge import judge_cases  # noqa: E402  (LLM judge, WARN-only)
-        for cid, notes in judge_cases(list(reqs.values())[:a.judge], out).items():
+        import time as _t
+        dl = _t.time() + 60 * a.judge_minutes if a.judge_minutes else None
+        for cid, notes in judge_cases(list(reqs.values())[:a.judge], out, deadline=dl).items():
             for n in notes:
                 results[cid]["Reasoning"].append(("WARN", f"LLM judge: {n}"))
+    judge_line = "LLM judge: not run."
+    if a.judge:
+        from judge import JUDGED, USAGE
+        models = sorted({f"{u['provider']}/{u['model']}" for u in USAGE})
+        judge_line = (f"LLM judge (WARN-only): {len(set(JUDGED))} of {len(results)} cases judged"
+                      f" ({', '.join(models) or 'no model reached'}); flagged claims appear as Reasoning WARN.")
     counts = defaultdict(int)
     for r in results.values():
         counts[verdict(r)] += 1
@@ -282,7 +291,7 @@ def main() -> int:
              "analyzed comparisons match ab_tests arms, proposed-test cost = 2 arms + fees and available = budget − rollout.",
              "- **Decision**: funded scopes eligible and in-case, secondary settled and within limit (recomputed), "
              "scope caps and ad limits respected, budget reconciles.",
-             "", "**What this evaluator cannot verify**",
+             "", judge_line, "", "**What this evaluator cannot verify**",
              "- Prose quality beyond the checks above: it confirms that rationale numbers and IDs are consistent with the "
              "structured fields (and the optional LLM judge flags unsupported claims, WARN-only), not that the "
              "explanation is the clearest or most persuasive one.",

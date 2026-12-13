@@ -69,11 +69,16 @@ def _call_ollama(model, msgs):
             int(resp.get("eval_count", 0)), int((time.time() - t0) * 1000))
 
 
-def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10) -> dict[str, list[str]]:
+JUDGED: list[str] = []
+
+
+def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10, deadline: float | None = None) -> dict[str, list[str]]:
     keys = _keys()
     CACHE.mkdir(exist_ok=True)
     res: dict[str, list[str]] = {}
     for i in range(0, len(reqs), batch):
+        if deadline and time.time() > deadline:
+            break
         chunk = [r for r in reqs[i:i + batch] if r["case_id"] in out_rows]
         payload = []
         for r in chunk:
@@ -115,6 +120,8 @@ def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10) -> dict[str, 
                 except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as e:
                     time.sleep(5)
                     continue
+        if data is not None:
+            JUDGED.extend(r["case_id"] for r in chunk)
         for c in (data or {}).get("cases", []):
             if c.get("case_id") in out_rows and c.get("issues"):
                 res[c["case_id"]] = [re.sub(r"\s+", " ", str(x))[:160] for x in c["issues"][:3]]

@@ -617,10 +617,10 @@
    "ad_21": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": "Send a free gift secretly",
+    "quote": "A postal worker opens a Cadbury Secret Santa window, holds up a promotional sign, and lowers the blind.",
     "quote_verified": true,
-    "required_display": "gift promise and Cadbury Secret Santa search line in the first second",
-    "why": "The ad shows the gift promise text but does not display the required Cadbury Secret Santa search line within the first second, violating the placement requirement.",
+    "required_display": "Gift promise and Cadbury Secret Santa search line visible in the first second; no live performer opening.",
+    "why": "The media summary describes a live performer (postal worker) opening the ad, which the requirement explicitly excludes ('A live performer opening is outside this booking'). Additionally, the visible text at 00:00 shows 'Cadbury Secret Santa' but does not show the specific 'Search Cadbury Secret Santa' line required.",
     "requirement_sources": [
      "case_237",
      "ad-limit_677"
@@ -631,8 +631,8 @@
     "llm_satisfies": true,
     "quote": "Search Cadbury Secret Santa",
     "quote_verified": true,
-    "required_display": "gift promise and Cadbury Secret Santa search line in the first second",
-    "why": "The ad displays both the gift promise (“Send a free gift secretly to someone special.”) and the Cadbury Secret Santa search line within the first second, meeting the requirement.",
+    "required_display": "Gift promise and Cadbury Secret Santa search line visible in the first second; no live performer opening.",
+    "why": "The media summary describes an animated card (silent graphic cut, no live performer). The visible text at 00:00 includes 'Cadbury Secret Santa' and 'Search Cadbury Secret Santa', satisfying the requirement to show the search line in the first second. The gift promise is present in the copy and appears in the video shortly after, but the specific first-second requirement for the search line is met.",
     "requirement_sources": [
      "case_237",
      "ad-limit_674"
@@ -641,13 +641,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 2279,
-   "tokens_out": 777,
-   "latency_ms": 4011,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 2926,
+   "tokens_out": 304,
+   "latency_ms": 1157,
    "cache_hit": false,
-   "prompt_hash": "f67346eb6464c730e90fd1b4686b86f2bd6c1978a8edd5dc9bda4ac93d7b4b99",
-   "batch_size": 3
+   "prompt_hash": "377085ca230a004c801256ba0fc37996cf99915e567c8de38e71a41fde510092",
+   "batch_size": 1
   }
  },
  "case_241": {
@@ -855,7 +855,7 @@
  "case_246": {
   "ads": {
    "ad_206": false,
-   "ad_207": true
+   "ad_207": false
   },
   "details": {
    "ad_206": {
@@ -863,19 +863,19 @@
     "llm_satisfies": false,
     "quote": "Two men in sweaters sit indoors having a conversation across a desk.",
     "quote_verified": true,
-    "required_display": "opening shot with the presenter visibly at an open laptop",
-    "why": "The media summary describes a conversation with no laptop, violating the requirement for an opening shot showing the presenter at an open laptop.",
+    "required_display": "The opening shot must show the presenter visibly at an open laptop.",
+    "why": "The media summary describes only a conversation across a desk with no mention of a presenter at an open laptop, which violates the work‑session slot requirement.",
     "requirement_sources": [
      "case_246"
     ]
    },
    "ad_207": {
-    "satisfies": true,
-    "llm_satisfies": true,
+    "satisfies": false,
+    "llm_satisfies": false,
     "quote": "A man in a dark sweater sits at a desk using a laptop and speaking in an office setting.",
     "quote_verified": true,
-    "required_display": "opening shot with the presenter visibly at an open laptop",
-    "why": "The media summary shows a man using a laptop, satisfying the requirement for the presenter to be visibly at an open laptop in the opening shot.",
+    "required_display": "The opening shot must show the presenter visibly at an open laptop.",
+    "why": "Although a laptop is mentioned, the description does not confirm that the presenter is visibly at an open laptop in the opening shot; it only notes a man using a laptop, which does not satisfy the specific clearance requirement.",
     "requirement_sources": [
      "case_246"
     ]
@@ -884,12 +884,12 @@
   "_meta": {
    "provider": "groq",
    "model": "openai/gpt-oss-120b",
-   "tokens_in": 1408,
-   "tokens_out": 874,
-   "latency_ms": 2460,
+   "tokens_in": 598,
+   "tokens_out": 327,
+   "latency_ms": 2181,
    "cache_hit": false,
-   "prompt_hash": "e4c02c96917df20188d34a9cbfda19a193322691d9204f4e9cd181bc5b656025",
-   "batch_size": 3
+   "prompt_hash": "8a40a9d6f920f51faa36d6fb63cfc59ad4fb4a19bce5faa8c977d08f9f93c91c",
+   "batch_size": 1
   }
  },
  "case_249": {
@@ -1089,10 +1089,10 @@
    "ad_123": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+    "quote": "Bose Sport Open Earbuds in the Coastal Collection",
     "quote_verified": true,
     "required_display": "QuietComfort Coastal Collection headphones creative",
-    "why": "The ad references Bose Sport Open Earbuds rather than the required QuietComfort Coastal Collection headphones.",
+    "why": null,
     "requirement_sources": [
      "case_304"
     ]
@@ -1100,10 +1100,10 @@
    "ad_124": {
     "satisfies": true,
     "llm_satisfies": true,
-    "quote": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+    "quote": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection.",
     "quote_verified": true,
     "required_display": "QuietComfort Coastal Collection headphones creative",
-    "why": "The copy explicitly mentions QuietComfort Headphones and the Coastal Collection, meeting the placement requirement.",
+    "why": null,
     "requirement_sources": [
      "case_304"
     ]
@@ -1111,13 +1111,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 926,
-   "tokens_out": 777,
-   "latency_ms": 2727,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 862,
+   "tokens_out": 122,
+   "latency_ms": 676,
    "cache_hit": false,
-   "prompt_hash": "e4549bd070fd5daf0554e04776a74a3f019fb2efe875ed863f02fbf5e318ad7b",
-   "batch_size": 3
+   "prompt_hash": "95b7d732dcc08030cc78c43fa5a757517089405cfc136afd613491d8e45adf2e",
+   "batch_size": 1
   }
  },
  "case_326": {
@@ -1171,8 +1171,8 @@
     "llm_satisfies": null,
     "quote": null,
     "quote_verified": false,
-    "required_display": "purple Payment Links title card readable",
-    "why": "No information is provided about the color or readability of the title card, so the requirement cannot be evaluated.",
+    "required_display": null,
+    "why": "The ad does not contain any visible text or elements that could be interpreted as a 'purple Payment Links title card'.",
     "requirement_sources": [
      "case_376"
     ]
@@ -1182,22 +1182,22 @@
     "llm_satisfies": null,
     "quote": null,
     "quote_verified": false,
-    "required_display": "purple Payment Links title card readable",
-    "why": "No information is provided about the color or readability of the title card, so the requirement cannot be evaluated.",
+    "required_display": null,
+    "why": "The ad does not contain any visible text or elements that could be interpreted as a 'purple Payment Links title card'.",
     "requirement_sources": [
      "case_376"
     ]
    }
   },
   "_meta": {
-   "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 926,
-   "tokens_out": 777,
-   "latency_ms": 2727,
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 2581,
+   "tokens_out": 150,
+   "latency_ms": 12726,
    "cache_hit": false,
-   "prompt_hash": "e4549bd070fd5daf0554e04776a74a3f019fb2efe875ed863f02fbf5e318ad7b",
-   "batch_size": 3
+   "prompt_hash": "59f23d8e1ac5f27f56de605ec5e3f448850e23e9da4e23d0eeb92beee552c4f6",
+   "batch_size": 1
   }
  },
  "case_452": {
@@ -1331,10 +1331,10 @@
    "ad_50": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+    "quote": "Cozy Cottage playset",
     "quote_verified": true,
     "required_display": "Country Home play-focused creative",
-    "why": "The copy references the Cozy Cottage playset instead of the required Country Home play-focused creative.",
+    "why": "The ad features the 'Cozy Cottage' playset, not the 'Country Home' playset required by the specification.",
     "requirement_sources": [
      "case_407"
     ]
@@ -1342,10 +1342,10 @@
    "ad_51": {
     "satisfies": true,
     "llm_satisfies": true,
-    "quote": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+    "quote": "Calico Critters Country Home playset",
     "quote_verified": true,
     "required_display": "Country Home play-focused creative",
-    "why": "The copy explicitly mentions the Country Home playset, meeting the play‑focused creative requirement.",
+    "why": "The ad copy explicitly names the 'Country Home playset' and the media summary confirms it shows the 'Country Home dollhouse', matching the requirement.",
     "requirement_sources": [
      "case_407"
     ]
@@ -1353,13 +1353,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1687,
-   "tokens_out": 832,
-   "latency_ms": 2550,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1245,
+   "tokens_out": 170,
+   "latency_ms": 941,
    "cache_hit": false,
-   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
-   "batch_size": 3
+   "prompt_hash": "4ca796e70c32ec44f905d850aa3ec0dc21cae87f005b2251ecc5b63a528d9707",
+   "batch_size": 1
   }
  },
  "case_426": {
@@ -1373,8 +1373,8 @@
     "llm_satisfies": null,
     "quote": null,
     "quote_verified": false,
-    "required_display": "Signed placement clearance for the current rollout; London talent clearance begins 2026-12-11; existing booth cut approved",
-    "why": "No evidence in the ad copy, CTA, or visible text confirms the required placement clearances.",
+    "required_display": null,
+    "why": "The ad copy and media do not contain any text or visual elements referencing 'Signed placement clearance', 'London talent clearance', or 'booth cut'.",
     "requirement_sources": [
      "case_426"
     ]
@@ -1384,8 +1384,8 @@
     "llm_satisfies": null,
     "quote": null,
     "quote_verified": false,
-    "required_display": "Signed placement clearance for the current rollout; London talent clearance begins 2026-12-11; existing booth cut approved",
-    "why": "No evidence in the ad copy, CTA, or visible text confirms the required placement clearances.",
+    "required_display": null,
+    "why": "The ad copy and media do not contain any text or visual elements referencing 'Signed placement clearance', 'London talent clearance', or 'booth cut'.",
     "requirement_sources": [
      "case_426"
     ]
@@ -1393,28 +1393,28 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1687,
-   "tokens_out": 832,
-   "latency_ms": 2550,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 2869,
+   "tokens_out": 154,
+   "latency_ms": 901,
    "cache_hit": false,
-   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
-   "batch_size": 3
+   "prompt_hash": "35dfb225f6d52a780d7c7d2def1d998bd85a4e42f68343f18fe9d7573e35d9ad",
+   "batch_size": 1
   }
  },
  "case_451": {
   "ads": {
-   "ad_50": false,
+   "ad_50": true,
    "ad_51": false
   },
   "details": {
    "ad_50": {
-    "satisfies": false,
-    "llm_satisfies": false,
+    "satisfies": true,
+    "llm_satisfies": true,
     "quote": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
     "quote_verified": true,
     "required_display": "Cozy Cottage unboxing or gift-focused copy",
-    "why": "The copy mentions Cozy Cottage but does not contain unboxing or gift‑focused language as required.",
+    "why": "The copy explicitly frames the product as a purchase for a fan ('Shopping for a Calico Critters fan?'), which constitutes gift-focused copy as required.",
     "requirement_sources": [
      "case_451"
     ]
@@ -1425,7 +1425,7 @@
     "quote": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
     "quote_verified": true,
     "required_display": "Cozy Cottage unboxing or gift-focused copy",
-    "why": "The ad references the Country Home playset rather than Cozy Cottage and lacks unboxing or gift‑focused copy.",
+    "why": "The copy promotes the 'Country Home' playset, not the 'Cozy Cottage' playset, and lacks specific unboxing or gift-focused language required for this placement.",
     "requirement_sources": [
      "case_451"
     ]
@@ -1433,13 +1433,13 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-120b",
-   "tokens_in": 1687,
-   "tokens_out": 832,
-   "latency_ms": 2550,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 1261,
+   "tokens_out": 230,
+   "latency_ms": 914,
    "cache_hit": false,
-   "prompt_hash": "a4865089633c66f45c3f73d828b5c231912382bde4aa01013241b53553af27d1",
-   "batch_size": 3
+   "prompt_hash": "446f8876d97ffbcfc6962730cdc7ed5dc77d5f7d5d1890e2d61acd8b1e9a54bf",
+   "batch_size": 1
   }
  },
  "case_379": {
@@ -1453,8 +1453,8 @@
     "llm_satisfies": false,
     "quote": "Two men in sweaters sit indoors having a conversation across a desk.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The media summary shows a conversation shot with two men in sweaters, but the requirement specifies a green‑sweater discussion shot with the laptop out of frame. The ad does not confirm the laptop is out of frame, and the copy/CTA do not mention a green sweater or laptop, so it fails to meet the required visual element.",
+    "required_display": "Green-sweater discussion shot with the laptop out of frame.",
+    "why": "The ad does not show the green-sweater discussion shot with the laptop out of frame as required.",
     "requirement_sources": [
      "case_379",
      "ad-limit_861"
@@ -1465,8 +1465,8 @@
     "llm_satisfies": false,
     "quote": "A man in a dark sweater sits at a desk using a laptop and speaking in an office setting.",
     "quote_verified": true,
-    "required_display": null,
-    "why": "The requirement calls for a green‑sweater discussion shot with the laptop out of frame, yet the media summary describes a dark sweater and a laptop in view. The ad does not satisfy the visual requirement and therefore does not meet the clearance.",
+    "required_display": "Green-sweater discussion shot with the laptop out of frame.",
+    "why": "The ad does not show the green-sweater discussion shot with the laptop out of frame as required.",
     "requirement_sources": [
      "case_379",
      "ad-limit_862"
@@ -1474,14 +1474,14 @@
    }
   },
   "_meta": {
-   "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 1181,
-   "tokens_out": 588,
-   "latency_ms": 3048,
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 594,
+   "tokens_out": 214,
+   "latency_ms": 7805,
    "cache_hit": false,
-   "prompt_hash": "034dbbdb0d3c0f59da0e1c447a1c426e96b4d821f38cd0e8ed4fa0c39bf4aa57",
-   "batch_size": 3
+   "prompt_hash": "af646dd613d8d4e073d170bf4cc2b2d1332f9551845e3e7b5576e75a252fac15",
+   "batch_size": 1
   }
  },
  "case_388": {
@@ -1928,17 +1928,17 @@
  },
  "case_610": {
   "ads": {
-   "ad_123": false,
+   "ad_123": true,
    "ad_124": false
   },
   "details": {
    "ad_123": {
-    "satisfies": false,
-    "llm_satisfies": false,
-    "quote": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+    "satisfies": true,
+    "llm_satisfies": true,
+    "quote": "Bose Sport Open Earbuds in the Coastal Collection",
     "quote_verified": true,
-    "required_display": "Coastal Collection open‑ear earbuds still",
-    "why": "The copy references Bose Sport Open Earbuds, not the required Coastal Collection open‑ear earbuds. The media shows Bose Sport Open Earbuds, violating the requirement.",
+    "required_display": "Coastal Collection open-ear earbuds",
+    "why": "The ad copy explicitly names the 'Bose Sport Open Earbuds in the Coastal Collection', which matches the required product and collection.",
     "requirement_sources": [
      "case_610"
     ]
@@ -1946,10 +1946,10 @@
    "ad_124": {
     "satisfies": false,
     "llm_satisfies": false,
-    "quote": "Limited‑edition Coastal Collection. Limited‑edition Coastal Collection",
-    "quote_verified": false,
-    "required_display": "Coastal Collection open‑ear earbuds still",
-    "why": "The ad promotes QuietComfort Headphones, not the required Coastal Collection open‑ear earbuds. The media shows headphones, not earbuds, violating the requirement.",
+    "quote": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection",
+    "quote_verified": true,
+    "required_display": "Coastal Collection open-ear earbuds",
+    "why": "The ad copy and visible text identify the product as 'QuietComfort Headphones (2nd Gen)', which are over-ear headphones, not the required open-ear earbuds.",
     "requirement_sources": [
      "case_610"
     ]
@@ -1957,40 +1957,40 @@
   },
   "_meta": {
    "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 2123,
-   "tokens_out": 520,
-   "latency_ms": 4441,
+   "model": "qwen/qwen3.8-27b",
+   "tokens_in": 868,
+   "tokens_out": 203,
+   "latency_ms": 1049,
    "cache_hit": false,
-   "prompt_hash": "9db8a60ec7dedf3121f00bff35485a9e903070997de364ff47d2671b9c751ff8",
-   "batch_size": 3
+   "prompt_hash": "6263cdb8847aecc28683a4843e9956805e32d3b10864f3d838720c820dc9cfb1",
+   "batch_size": 1
   }
  },
  "case_614": {
   "ads": {
-   "ad_21": null,
-   "ad_23": null
+   "ad_21": false,
+   "ad_23": false
   },
   "details": {
    "ad_21": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "Postal Service sign and presenter’s purple gift message board visible",
-    "why": "The ad is a video; the visible_text shows a Postal Service sign but does not confirm the presenter’s purple gift message board is visible. Insufficient evidence to determine compliance.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "A postal worker opens a Cadbury Secret Santa window, holds up a promotional sign, and lowers the blind.",
+    "quote_verified": true,
+    "required_display": "A graphic-only creative for mute autoplay.",
+    "why": "The ad contains a video of a postal worker opening a window and holding up a sign, which is not a graphic-only creative. The requirement specifically states that the initial order called for a graphic-only creative for mute autoplay.",
     "requirement_sources": [
      "ad-limit_679",
      "ad-limit_680"
     ]
    },
    "ad_23": {
-    "satisfies": null,
-    "llm_satisfies": null,
-    "quote": null,
-    "quote_verified": false,
-    "required_display": "Postal Service sign and presenter’s purple gift message board visible",
-    "why": "The ad is an animated card; the visible_text does not include the Postal Service sign or the presenter’s purple gift message board. Insufficient evidence to determine compliance.",
+    "satisfies": false,
+    "llm_satisfies": false,
+    "quote": "An animated purple card features falling snow, Cadbury Secret Santa branding, and an illustration of Santa shushing.",
+    "quote_verified": true,
+    "required_display": "A graphic-only creative for mute autoplay.",
+    "why": "The ad is an animated video, which does not meet the requirement of a graphic-only creative for mute autoplay. The requirement specifically states that the initial order called for a graphic-only creative for mute autoplay.",
     "requirement_sources": [
      "ad-limit_682",
      "ad-limit_683"
@@ -1998,14 +1998,14 @@
    }
   },
   "_meta": {
-   "provider": "groq",
-   "model": "openai/gpt-oss-20b",
-   "tokens_in": 2123,
-   "tokens_out": 520,
-   "latency_ms": 4441,
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 2907,
+   "tokens_out": 254,
+   "latency_ms": 10308,
    "cache_hit": false,
-   "prompt_hash": "9db8a60ec7dedf3121f00bff35485a9e903070997de364ff47d2671b9c751ff8",
-   "batch_size": 3
+   "prompt_hash": "6cda1e9159b6b0f27cfa10059420a20812ce8a2e9a5721a673911aca3c3ec23d",
+   "batch_size": 1
   }
  },
  "case_625": {

@@ -1,0 +1,407 @@
+{
+ "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+ "ad_ids": [
+  "ad_52",
+  "ad_50",
+  "ad_159"
+ ],
+ "source": "ocr",
+ "engine": "rapidocr-onnxruntime",
+ "min_score": 0.6,
+ "visible_text": [
+  {
+   "text": "Calico Critters",
+   "at": "00:00",
+   "last_at": "00:01",
+   "y_pct": [
+    23,
+    33
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "&Actualproductmaydifferindesignandspecifications",
+   "at": "00:04",
+   "last_at": "00:04",
+   "y_pct": [
+    92,
+    96
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WActualproductmaydifferindesignandspecifications.",
+   "at": "00:05",
+   "last_at": "00:05",
+   "y_pct": [
+    92,
+    96
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Saeulstoductmay cuerindesign andspecificaticus",
+   "at": "00:11",
+   "last_at": "00:11",
+   "y_pct": [
+    92,
+    96
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Calico Crifters",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    9,
+    16
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Red Roof Cozy Cottage Starter Home",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    9,
+    14
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Rremier chalet douillet au toit rouge",
+   "at": "00:12",
+   "last_at": "00:12",
+   "y_pct": [
+    14,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Collco.Critters",
+   "at": "00:12",
+   "last_at": "00:13",
+   "y_pct": [
+    84,
+    86
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "AVERTISSEMDNT:",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    88,
+    90
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "WARNNG:",
+   "at": "00:12",
+   "last_at": "00:14",
+   "y_pct": [
+    88,
+    90
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Rremier chalet douillet au toitrouge",
+   "at": "00:13",
+   "last_at": "00:14",
+   "y_pct": [
+    14,
+    18
+   ],
+   "source": "ocr"
+  },
+  {
+   "text": "Collco. Critters",
+   "at": "00:14",
+   "last_at": "00:14",
+   "y_pct": [
+    84,
+    86
+   ],
+   "source": "ocr"
+  }
+ ],
+ "frames": [
+  {
+   "at": "00:00",
+   "t_ms": 0,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.868,
+     "y_pct": [
+      23,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1000,
+   "text": [
+    {
+     "text": "Calico Critters",
+     "score": 0.868,
+     "y_pct": [
+      23,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:01",
+   "t_ms": 1635,
+   "text": []
+  },
+  {
+   "at": "00:02",
+   "t_ms": 2000,
+   "text": []
+  },
+  {
+   "at": "00:03",
+   "t_ms": 3000,
+   "text": []
+  },
+  {
+   "at": "00:04",
+   "t_ms": 4000,
+   "text": [
+    {
+     "text": "&Actualproductmaydifferindesignandspecifications",
+     "score": 0.889,
+     "y_pct": [
+      92,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:05",
+   "t_ms": 5000,
+   "text": [
+    {
+     "text": "WActualproductmaydifferindesignandspecifications.",
+     "score": 0.898,
+     "y_pct": [
+      92,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:06",
+   "t_ms": 6000,
+   "text": []
+  },
+  {
+   "at": "00:07",
+   "t_ms": 7000,
+   "text": []
+  },
+  {
+   "at": "00:08",
+   "t_ms": 8000,
+   "text": []
+  },
+  {
+   "at": "00:09",
+   "t_ms": 9000,
+   "text": []
+  },
+  {
+   "at": "00:10",
+   "t_ms": 10000,
+   "text": []
+  },
+  {
+   "at": "00:11",
+   "t_ms": 11000,
+   "text": [
+    {
+     "text": "Saeulstoductmay cuerindesign andspecificaticus",
+     "score": 0.77,
+     "y_pct": [
+      92,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:12",
+   "t_ms": 12000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.872,
+     "y_pct": [
+      9,
+      16
+     ]
+    },
+    {
+     "text": "Red Roof Cozy Cottage Starter Home",
+     "score": 0.915,
+     "y_pct": [
+      9,
+      14
+     ]
+    },
+    {
+     "text": "Rremier chalet douillet au toit rouge",
+     "score": 0.886,
+     "y_pct": [
+      14,
+      18
+     ]
+    },
+    {
+     "text": "Collco.Critters",
+     "score": 0.774,
+     "y_pct": [
+      84,
+      86
+     ]
+    },
+    {
+     "text": "AVERTISSEMDNT:",
+     "score": 0.763,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "WARNNG:",
+     "score": 0.771,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:13",
+   "t_ms": 13000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.872,
+     "y_pct": [
+      9,
+      16
+     ]
+    },
+    {
+     "text": "Red Roof Cozy Cottage Starter Home",
+     "score": 0.917,
+     "y_pct": [
+      9,
+      14
+     ]
+    },
+    {
+     "text": "Rremier chalet douillet au toitrouge",
+     "score": 0.896,
+     "y_pct": [
+      14,
+      18
+     ]
+    },
+    {
+     "text": "Collco.Critters",
+     "score": 0.77,
+     "y_pct": [
+      84,
+      86
+     ]
+    },
+    {
+     "text": "AVERTISSEMDNT:",
+     "score": 0.759,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "WARNNG:",
+     "score": 0.788,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "at": "00:14",
+   "t_ms": 14000,
+   "text": [
+    {
+     "text": "Calico Crifters",
+     "score": 0.872,
+     "y_pct": [
+      9,
+      16
+     ]
+    },
+    {
+     "text": "Red Roof Cozy Cottage Starter Home",
+     "score": 0.917,
+     "y_pct": [
+      9,
+      14
+     ]
+    },
+    {
+     "text": "Rremier chalet douillet au toitrouge",
+     "score": 0.896,
+     "y_pct": [
+      14,
+      18
+     ]
+    },
+    {
+     "text": "Collco. Critters",
+     "score": 0.736,
+     "y_pct": [
+      84,
+      86
+     ]
+    },
+    {
+     "text": "AVERTISSEMDNT:",
+     "score": 0.759,
+     "y_pct": [
+      88,
+      90
+     ]
+    },
+    {
+     "text": "WARNNG:",
+     "score": 0.788,
+     "y_pct": [
+      88,
+      90
+     ]
+    }
+   ]
+  }
+ ]
+}

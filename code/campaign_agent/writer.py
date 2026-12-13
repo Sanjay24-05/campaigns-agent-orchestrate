@@ -80,6 +80,21 @@ def media_desc(ds: Dataset, ad_id: str) -> dict | None:
             "frames": [f for d in descs for f in (d.get("frames") or [])]}
 
 
+CREATIVE_ASK = re.compile(r"suggest one idea|what should .{0,60}(stay|see|say|show)|which still|(draft|write|sketch) .{0,40}"
+                          r"(line|sentence|copy|brief)|testable sentence|new (still|image|ad|creative)|brief for|"
+                          r"creative (idea|change|edit)", re.I)
+
+
+def creative_ok(w: dict) -> bool:
+    c = w.get("creative")
+    return isinstance(c, dict) and bool(c.get("proposed_change")) and bool(c.get("element"))
+
+
+def wants_creative(req: dict, slots: dict) -> bool:
+    """The request asks for a creative suggestion (samples carry one only when asked)."""
+    return slots.get("_family") in ("peer_benchmark", "creative_next_dollar") or bool(CREATIVE_ASK.search(req["question"]))
+
+
 def peer_info(ds: Dataset, req: dict, delivery_id: str) -> dict:
     """Peer reference delivery and a code-side comparability check (goal, audience, measurement window)."""
     d = next((x for x in ds.tables["delivery_report"] if x["delivery_id"] == delivery_id), None)
@@ -147,6 +162,8 @@ def facts(ds: Dataset, plan: Plan, req: dict, slots: dict, clear: dict | None = 
         extra["peer"] = peer_info(ds, req, ref)
     if re.search(r"\bnew (still|still-image|image|video|ad|creative)\b|\bbrief for\b", req["question"], re.I):
         extra["wants_new_creative"] = True
+    if wants_creative(req, slots):
+        extra["wants_creative"] = True
     seg = best_segment(ds, [a["ad_variant_id"] for a in plan.allocations] or ads,
                        set(plan.scope_caps), req["as_of"])
     return {
@@ -174,6 +191,7 @@ def well_formed(c) -> str | None:
 
 def facts_hash(f: dict) -> str:
     import hashlib
+    f = {k: v for k, v in f.items() if k != "wants_creative"}  # adding the ask keeps earlier text valid
     return hashlib.sha256(json.dumps(f, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -198,6 +216,7 @@ Rules:
 - comparison_findings: one per completed test: what changed, both arms' primary and secondary results, which met the limit, what is pending, and whether it changes the recommendation. Give a specific element credit only if only that element changed.
 - proposed_test: only when needs_test_design is true. Two descriptive arm names (e.g. "current opening", "product demo first"), what varies (one element), what stays fixed (audience, placement, offer, CTA, spend per arm), and decision_rule as one sentence: "Switch if <arm> lowers/raises <primary metric> and <secondary metric> stays <op> <limit>% after both arms settle."
 - creative: one keep/edit/make suggestion. element = the part kept or changed ("video opening", "headline", "CTA", "image"). reference = the exact detail it rests on: a best_video_segment window (source_id = its segment_id), a verbatim copy/CTA line or on-image text line from FACTS (source_id = that ad), or an image detail from an ad's "visible" summary (source_id = that ad). Segment metrics only choose what to TEST; only qualifying outcomes justify FUNDING, so never say a segment result earns budget.
+- If FACTS has wants_creative, the creative object is REQUIRED and complete: ad_variant_id (or null for a new creative), element, proposed_change, reference, source_id, reason.
 - If FACTS has wants_new_creative, set ad_variant_id null and write proposed_change as a brief: "Scene: ...; Headline: ...; CTA: ..." with reference/source_id naming the detail that inspired it.
 - If FACTS has peer: use the peer ad as a benchmark only when peer.benchmark_ok is true; otherwise say it is not comparable (name the failing check: goal, audience or window) and borrow it as an idea only, citing the peer detail (source_id = peer ad).
 Return {"cases":[...]} with one object per case_id."""
@@ -206,10 +225,14 @@ Return {"cases":[...]} with one object per case_id."""
 FORCE_CHAIN: list[tuple[str, str]] | None = None
 
 
-def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
+def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple[dict, object]:
+    note = ""
+    if feedback:  # verifier feedback from a previous attempt (changes the prompt, so the cache is not reused)
+        note = "\n\nVERIFIER FEEDBACK on your previous text (fix it, use only FACTS numbers):\n" + "\n".join(
+            f"{cid}: numbers not in FACTS: {', '.join(v)}" for cid, v in feedback.items())
     msgs = [{"role": "system", "content": SYSTEM},
             {"role": "user", "content": "\n\n".join("FACTS " + json.dumps(f, ensure_ascii=False, separators=(",", ":"))
-                                                    for f in fs)}]
+                                                    for f in fs) + note}]
     want = {f["case_id"] for f in fs}
 
     def validate(d):
@@ -218,7 +241,11 @@ def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
         got = {c.get("case_id") for c in d["cases"]}
         if got != want:
             return f"case ids {sorted(got)} != {sorted(want)}"
+        need = {f["case_id"] for f in fs if f.get("wants_creative")}
         shape = [f"{c.get('case_id')}: {well_formed(c)}" for c in d["cases"] if well_formed(c)]
+        shape += [f"{c.get('case_id')}: creative required (proposed_change, element, reference, source_id)"
+                  for c in d["cases"] if c.get("case_id") in need
+                  and not (isinstance(c.get("creative"), dict) and c["creative"].get("proposed_change"))]
         if shape:
             return "malformed " + "; ".join(shape)
         bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
@@ -270,8 +297,14 @@ def main() -> int:
         plan = build_plan(ds, r, slots, ctx.get("def_labels"), ctx.get("reason_labels"),
                           ctx.get("clearance", {}).get(r["case_id"]))
         fmap[r["case_id"]] = facts(ds, plan, r, slots, ctx.get("clearance", {}).get(r["case_id"]))
+    ungrounded = {r["case_id"]: ungrounded_numbers(store[r["case_id"]].get("rationale"), fmap[r["case_id"]])
+                  for r in reqs if r["case_id"] in store and not well_formed(store[r["case_id"]])
+                  and store[r["case_id"]].get("_facts_hash") == facts_hash(fmap[r["case_id"]])
+                  and not store[r["case_id"]].get("_retried")}
+    ungrounded = {k: v for k, v in ungrounded.items() if v}
     todo = [r for r in reqs if store.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])
-            or well_formed(store[r["case_id"]])]
+            or well_formed(store[r["case_id"]]) or r["case_id"] in ungrounded
+            or (fmap[r["case_id"]].get("wants_creative") and not creative_ok(store[r["case_id"]]))]
     lock = threading.Lock()
     stats = {"ok": 0, "failed": 0}
 
@@ -282,16 +315,23 @@ def main() -> int:
                 disk = read_json_retry(WRITER_FILE, {})
             except ValueError:
                 disk = {}
-        chunk = [r for r in chunk if disk.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])]
+        def needs(r):
+            e = disk.get(r["case_id"], {})
+            return (e.get("_facts_hash") != facts_hash(fmap[r["case_id"]]) or bool(well_formed(e))
+                    or (r["case_id"] in ungrounded and not e.get("_retried"))
+                    or (fmap[r["case_id"]].get("wants_creative") and not creative_ok(e)))
+        chunk = [r for r in chunk if needs(r)]
         if not chunk:
             return
         fs = [fmap[r["case_id"]] for r in chunk]
         try:
-            got, res = write_batch(fs, i)
+            fb = {r["case_id"]: ungrounded[r["case_id"]] for r in chunk if r["case_id"] in ungrounded}
+            got, res = write_batch(fs, i, fb or None)
             meta = {"provider": res.provider, "model": res.model, "tokens_in": res.tokens_in,
                     "tokens_out": res.tokens_out, "latency_ms": res.latency_ms, "cache_hit": res.cache_hit,
                     "prompt_hash": res.prompt_hash, "attempts": res.attempts, "batch_size": len(chunk)}
-            out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid])) for cid, v in got.items()}
+            out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid]), **({"_retried": True} if cid in fb else {}))
+                   for cid, v in got.items()}
         except LLMError as e:
             out = {}
             print(f"batch {i} failed: {str(e)[:200]}", file=sys.stderr)
@@ -315,8 +355,6 @@ def main() -> int:
     return 0
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
 
 
 def ungrounded_numbers(text: str, f: dict) -> list[str]:
@@ -338,3 +376,7 @@ def ungrounded_numbers(text: str, f: dict) -> list[str]:
     known.add(sum(allocs, Decimal(0)).normalize())
     return [x for x, v in vals(text or "") if v.normalize() not in known
             and v.quantize(Decimal("0.01")).normalize() not in {k.quantize(Decimal("0.01")).normalize() for k in known if k < 10**9}]
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
