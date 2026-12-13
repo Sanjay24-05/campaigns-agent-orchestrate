@@ -14,7 +14,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 
 from .allocate import Plan, build_plan
-from .config import CODE_DIR
+from .config import CODE_DIR, atomic_write, read_json_retry
 from .data import Dataset, id_num, load_requests
 from .evidence import round2
 from .llm import LLMError, call_chain, rotated
@@ -260,7 +260,7 @@ def main() -> int:
         reqs = [r for r in reqs if r["case_id"] in ctx.get("slots", {})]
     if a.reverse:
         reqs = reqs[::-1]
-    store = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
+    store = read_json_retry(WRITER_FILE, {})
     fmap = {}
     for r in reqs:
         slots = ctx.get("slots", {}).get(r["case_id"], {})
@@ -276,7 +276,7 @@ def main() -> int:
         i, chunk = ic
         with lock:  # another writer process may have finished these meanwhile
             try:
-                disk = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
+                disk = read_json_retry(WRITER_FILE, {})
             except ValueError:
                 disk = {}
         chunk = [r for r in chunk if disk.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])]
@@ -295,14 +295,14 @@ def main() -> int:
         with lock:
             if WRITER_FILE.exists():
                 try:
-                    disk = json.loads(WRITER_FILE.read_text(encoding="utf-8"))
+                    disk = read_json_retry(WRITER_FILE, {})
                     store.update({k: v for k, v in disk.items() if k not in out})
                 except ValueError:
                     pass
             store.update(out)
             stats["ok"] += len(out)
             stats["failed"] += len(chunk) - len(out)
-            WRITER_FILE.write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+            atomic_write(WRITER_FILE, json.dumps(store, indent=1, ensure_ascii=False))
             print(f"{stats['ok'] + stats['failed']}/{len(todo)} {stats}", file=sys.stderr, flush=True)
 
     chunks = [todo[i:i + a.batch] for i in range(0, len(todo), a.batch)]

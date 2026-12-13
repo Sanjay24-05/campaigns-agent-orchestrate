@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .config import CODE_DIR, load_keys
+from .config import CODE_DIR, load_keys, atomic_write, read_json_retry
 
 CACHE_DIR = CODE_DIR / "cache" / "llm"
 USAGE_FILE = CODE_DIR / "cache" / "quota_usage.json"
@@ -83,7 +83,7 @@ class Quota:
 
     def __init__(self, path: Path = USAGE_FILE):
         self.path = path
-        self.data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        self.data = read_json_retry(path, {})
         self._recent: dict[str, list[tuple[float, int]]] = {}
         self.lock = threading.RLock()
 
@@ -124,7 +124,7 @@ class Quota:
     def record(self, p, m, tokens: int) -> None:
         with self.lock:
             try:  # merge with other processes' counts before writing
-                disk = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+                disk = read_json_retry(self.path, {})
                 mine = self.data.get(_today(), {})
                 theirs = disk.get(_today(), {})
                 for k, v in theirs.items():
@@ -138,7 +138,7 @@ class Quota:
             b["requests"] += 1
             b["tokens"] += tokens
             self.path.parent.mkdir(parents=True, exist_ok=True)
-            self.path.write_text(json.dumps(self.data, indent=1), encoding="utf-8", newline="\n")
+            atomic_write(self.path, json.dumps(self.data, indent=1))
 
 
 QUOTA = Quota()

@@ -43,3 +43,30 @@ def key_presence() -> dict[str, bool]:
 
 if __name__ == "__main__":
     print(key_presence())
+
+
+def atomic_write(path: Path, text: str, tries: int = 20) -> None:
+    """Write via a temp file + os.replace, retrying while another process holds the file (Windows)."""
+    import time
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    tmp.write_text(text, encoding="utf-8", newline="\n")
+    for i in range(tries):
+        try:
+            os.replace(tmp, path)
+            return
+        except OSError:
+            time.sleep(0.2 * (i + 1))
+    tmp.unlink(missing_ok=True)
+    raise OSError(f"could not replace {path}")
+
+
+def read_json_retry(path: Path, default=None, tries: int = 10):
+    """Read JSON written by another process; retry on a transient lock or partial read."""
+    import json
+    import time
+    for i in range(tries):
+        try:
+            return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+        except (OSError, ValueError):
+            time.sleep(0.2 * (i + 1))
+    return default

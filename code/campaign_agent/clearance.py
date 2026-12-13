@@ -13,7 +13,7 @@ import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
 
-from .config import CODE_DIR
+from .config import CODE_DIR, atomic_write, read_json_retry
 from .data import Dataset, id_num, load_requests
 from .evidence import mask_text
 from .llm import LLMError, call_chain, rotated
@@ -145,7 +145,7 @@ def main() -> int:
                                             "batch_size": len(chunk)}}
         with lock:
             store.update(out)
-            OUT.write_text(json.dumps(store, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+            atomic_write(OUT, json.dumps(store, indent=1, ensure_ascii=False))
             print(f"{len(store)} cases checked", file=sys.stderr, flush=True)
 
     chunks = [work_items[i:i + a.batch] for i in range(0, len(work_items), a.batch)]

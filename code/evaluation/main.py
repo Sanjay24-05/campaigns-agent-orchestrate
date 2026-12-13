@@ -282,6 +282,21 @@ def main() -> int:
              "analyzed comparisons match ab_tests arms, proposed-test cost = 2 arms + fees and available = budget − rollout.",
              "- **Decision**: funded scopes eligible and in-case, secondary settled and within limit (recomputed), "
              "scope caps and ad limits respected, budget reconciles.",
+             "", "**What this evaluator cannot verify**",
+             "- Prose quality beyond the checks above: it confirms that rationale numbers and IDs are consistent with the "
+             "structured fields (and the optional LLM judge flags unsupported claims, WARN-only), not that the "
+             "explanation is the clearest or most persuasive one.",
+             "- Interpretation of the request: rule slots the agent's LLM extracted (minimum outcomes, signed values, "
+             "shared caps, test terms, overrides) are taken as given; a misread question that still yields a "
+             "self-consistent plan passes.",
+             "- Creative judgments: clearance verdicts and creative suggestions are checked for a verbatim quote or a "
+             "checkable reference, not for whether the creative actually meets the requirement or would perform better.",
+             "- Untested assumptions shared with the agent, which no raw-data check can confirm: a null `max_spend_usd` "
+             "means no scope cap (not zero); `max_confirmed_outcomes` ranks by outcomes per dollar; settled deliveries "
+             "of an ad × scope are pooled while pending ones are excluded (and any pending secondary makes the pair pending); "
+             "ad-limit capacity in units is priced at the pooled historical cost per outcome.",
+             "- Media evidence: 12 of 28 videos have OCR text but no scene description, so requirements about non-text "
+             "visuals in those videos cannot be confirmed either way.",
              "", f"Cases with a FAIL by group: {group_fail}", *sample_lines, "",
              "| case_id | verdict | Evidence | Reasoning | Decision |", "|---|---|---|---|---|"]
 
