@@ -77,61 +77,81 @@
  },
  "case_82": {
   "case_id": "case_82",
-  "rationale": "The $125 left will be allocated to support first submitted reviews of passing agent changes. Ad_135, which focuses on the review process, will receive $72, and the remaining $53 will go to Ad_136, which emphasizes the importance of passing tests before submitting reviews. Ad_136 is currently unallocated, and the shared cap will be used to fund the test. The test will compare the effectiveness of showing passing test results before the demo preview.",
+  "rationale": "$125 is allocated to support first submitted reviews of passing agent changes. Ad_135 and Ad_136, both with confirmed outcomes, have reached their caps. The shared cap of $110 for ad_135 and ad_136 means no additional budget can be allocated to these ads. The remaining $15 is unallocated and will not be used this week.",
   "comparison_findings": [],
-  "proposed_test": {
-   "arms": [
-    "current_opening",
-    "product_demo_first"
-   ],
-   "varied": [
-    "copy"
-   ],
-   "decision_rule": "Switch if arm_02 lowers cost_per_outcome and secondary_rate_pct stays <= 12% after both arms settle."
-  },
-  "creative": {
-   "ad_variant_id": "ad_136",
-   "element": "copy",
-   "reason": "The current copy for Ad_136 is effective, but the proposed test aims to see if showing passing test results before the demo preview improves the cost_per_outcome."
-  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2115,
-   "tokens_out": 809,
-   "latency_ms": 42687,
+   "tokens_in": 1168,
+   "tokens_out": 107,
+   "latency_ms": 7178,
    "cache_hit": false,
-   "prompt_hash": "28448f3cba557fd8fccc08d4ee504cedc07e4b7f15e87612b6ba9306948aca54",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "8ecfd7622ac060e46aea286d6aed6f07ef248e37beb3a1f16e36de512b94bed4",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
-  "_facts_hash": "584c786a6d5594ab"
+  "_facts_hash": "584c786a6d5594ab",
+  "_retried": true
  },
  "case_85": {
   "case_id": "case_85",
-  "rationale": "The A/B test for fulfilled first app orders in Colorado has already been completed, with Ad_97 meeting the cost_per_outcome limit. Ad_174, which includes additional text, did not meet the secondary limit and is pending. The team can apply the proposed creative edit in Colorado before the next flight, as Ad_97 has already proven effective.",
+  "rationale": "The funded ad (ad_97) has a cost per outcome (CPO) of $5.68, meeting the objective limit. The secondary metric, seven-day uninstall rate, is confirmed at 9.47%, which is within the limit of 10%. The unfunded ad (ad_174) has a lower CPO of $3.24 but its secondary metric is pending. Since the secondary metric is pending, the team cannot allocate the remaining budget to ad_174. The pending secondary metric could change the recommendation if it meets the limit.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_85",
-    "finding": "Ad_97, which focuses on early-access drops, met the cost_per_outcome limit with a cost_per_outcome of 5.68 and a seven_day_uninstall_rate of 9.47%. Ad_174, which includes additional text, did not meet the secondary limit and is pending. The test results confirm that the proposed creative edit in Colorado is effective."
+    "finding": "Ad_174, which includes an additional line of copy, resulted in a lower cost per outcome (CPO) of $3.24 compared to ad_97's $5.68. The secondary metric for ad_174 is pending, so its status cannot be confirmed. Ad_97 meets the limit for both the primary and secondary metrics, while ad_174 meets the primary metric but not the secondary metric."
    }
   ],
-  "proposed_test": null,
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "headline",
+    "source_id = ad_97"
+   ],
+   "decision_rule": "Switch if arm_02 lowers cost_per_outcome and secondary_rate_pct stays <= 10% after both arms settle."
+  },
   "creative": {
-   "ad_variant_id": "ad_97",
-   "element": "copy",
-   "reason": "The current copy for Ad_97 is effective, as it has met the cost_per_outcome limit and the seven_day_uninstall_rate is within the acceptable range."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+   "reference": "source_id = ad_174",
+   "reason": "Ad_174's additional line of copy resulted in a lower cost per outcome, suggesting that the headline could be more effective."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2115,
-   "tokens_out": 809,
-   "latency_ms": 42687,
+   "tokens_in": 1210,
+   "tokens_out": 474,
+   "latency_ms": 22007,
    "cache_hit": false,
-   "prompt_hash": "28448f3cba557fd8fccc08d4ee504cedc07e4b7f15e87612b6ba9306948aca54",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "6f7f47a062285b191b912c42d188ad5d654640db1b076c91bdd7b9e340b21020",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "7b9b9a992562b75a"
  },
@@ -176,24 +196,38 @@
  },
  "case_116": {
   "case_id": "case_116",
-  "rationale": "ad_72 is funded with $150 to optimize for cost per outcome (CPO) with a secondary limit of invalid campaign code rate <= 10%. The ad_72 has a lower CPO of 6.52 compared to ad_71's 9.78, and the secondary metric is confirmed at 10.0%. There is no unallocated budget, and no pending evidence to change the plan.",
+  "rationale": "The ad_72 creative, with a cost per outcome (CPO) of $6.52, is funded at $150.00, meeting the objective of minimizing cost per eligible in-store purchase. The invalid campaign-code rate is confirmed to be 10.0%, meeting the secondary limit. Ad_71, with a higher CPO of $9.78, is left unallocated. No pending or excluded evidence would change the plan as the current allocation meets the criteria.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_72",
+   "ad_variant_id": null,
    "element": "headline",
-   "reason": "The headline 'Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.' is suggested to be kept as it performs better in terms of cost per outcome."
+   "proposed_change": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+   "reference": "ad_72",
+   "source_id": "ad_72",
+   "reason": "The current headline is already performing well, and the proposed change is a slight variation that could potentially improve engagement without altering the core message."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1897,
-   "tokens_out": 622,
-   "latency_ms": 29753,
+   "tokens_in": 1028,
+   "tokens_out": 219,
+   "latency_ms": 11609,
    "cache_hit": false,
-   "prompt_hash": "83591a78750d9d4524101f8c5ef0dc5883d701f51ed1a668ed98ee694489f9f4",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "bd5d8ab0b9f1a0f4d107b7ff8365cf6990b9a8ce44885e9f94eb5143c66454b2",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "e48044260c57ebf6"
  },
@@ -5271,28 +5305,27 @@
  },
  "case_582": {
   "case_id": "case_582",
-  "rationale": "The campaign funded ad_72, which had a cost per outcome (CPO) of $5.63 and a secondary metric of 7.5%, meeting the limit. Ad_71 had a higher CPO of $7.68 and a secondary metric of 7.69%, exceeding the limit. No further allocation is needed as the budget is fully utilized.",
-  "comparison_findings": [
-   {
-    "finding": "Ad_72 had a lower CPO and met the secondary limit, while Ad_71 did not meet the secondary limit and had a higher CPO."
-   }
-  ],
+  "rationale": "The past campaign report from ad_72, which had a cost per outcome (CPO) of $5.63 and an invalid campaign code rate of 7.5%, is used as a benchmark. The ad_72 performed better in terms of CPO compared to ad_71, which had a higher CPO of $7.68. There is no unallocated budget, and the allocation is fully funded. The peer ad, ad_72, is not comparable due to differing goals and windows, but its creative elements are still considered.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
+   "ad_variant_id": null,
    "element": "headline",
-   "reference": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
-   "source_id": "ad_72"
+   "proposed_change": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+   "reference": "ad_72",
+   "source_id": "ad_72",
+   "reason": "The headline from the peer ad is used as a benchmark, as it performed well in the past campaign."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2258,
-   "tokens_out": 654,
-   "latency_ms": 19200,
+   "tokens_in": 1244,
+   "tokens_out": 265,
+   "latency_ms": 17353,
    "cache_hit": false,
-   "prompt_hash": "fb9a0a731a26784a435c469c4aabab876f047de647582685c6bb67064662f019",
+   "prompt_hash": "813acde1815949acf3e499e937ac95488425178f28b97803efabf1d6bf65f4e2",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "6eef47e9454f2e00"
  },
@@ -5321,28 +5354,30 @@
  },
  "case_580": {
   "case_id": "case_580",
-  "rationale": "Ad_82 was funded, having a cost per outcome (CPO) of $8.32 and a secondary metric of 8.0%, meeting the limit. Ad_81 had a higher CPO of $5.88 and a secondary metric of 11.0%, exceeding the limit. No further allocation is needed as the budget is fully utilized.",
+  "rationale": "Ad_82 is funded with $160 as it has a lower cost per outcome (CPO) of $8.32 compared to ad_81's $5.88, despite having a higher substitution rate of 8.00%. Ad_81's substitution rate of 11.00% exceeds the 10% limit, making it ineligible for funding. Ad_82's CPO is the primary metric, and its substitution rate is within the limit, making it the better choice.",
   "comparison_findings": [
    {
-    "finding": "Ad_82 had a lower CPO and met the secondary limit, while Ad_81 did not meet the secondary limit and had a higher CPO."
+    "finding": "Ad_81's substitution rate of 11.00% exceeds the 10% limit, while Ad_82's substitution rate of 8.00% is within the limit. Ad_81's CPO of $5.88 is lower than Ad_82's CPO of $8.32, but it fails the secondary limit, making Ad_82 the funded choice."
    }
   ],
-  "proposed_test": null,
   "creative": {
-   "element": "headline",
-   "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
-   "source_id": "ad_82"
+   "ad_variant_id": null,
+   "element": "video opening",
+   "proposed_change": "Scene: A family preparing a meal together; Headline: 'Restock the pantry with your first Amazon Grocery order'; CTA: 'Shop Now'",
+   "reference": "ad_82",
+   "source_id": "ad_82",
+   "reason": "The proposed creative maintains the focus on Amazon Grocery while creating a more engaging and relatable scene to encourage users to shop now."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2258,
-   "tokens_out": 654,
-   "latency_ms": 19200,
+   "tokens_in": 1009,
+   "tokens_out": 363,
+   "latency_ms": 13617,
    "cache_hit": false,
-   "prompt_hash": "fb9a0a731a26784a435c469c4aabab876f047de647582685c6bb67064662f019",
+   "prompt_hash": "fed2b53e4d1554c6fcc1b5efd40d2676b97f46c07825618beff39fb7542d5cd9",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "d7a09f35bb868846"
  },
@@ -5408,24 +5443,31 @@
  },
  "case_577": {
   "case_id": "case_577",
-  "rationale": "Ad_51 is funded with $125 as it has a lower late gift delivery rate (6.0%) compared to ad_50 (9.0%), meeting the secondary limit. Ad_50's primary metric (228 outcomes) is higher, but the late gift delivery rate fails the limit, so it is not funded.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "Ad_51 is funded with $125 as it meets the secondary limit of a late gift delivery rate of 6.00%, which is below the 8% cap. Ad_50 was excluded due to its secondary metric of 9.00% failing the limit. The remaining budget of $0 is unallocated.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_577",
+    "finding": "Ad_51's primary metric of 168 outcomes is lower than Ad_50's 228 outcomes, but Ad_51's secondary metric of 6.00% is within the 8% limit, whereas Ad_50's 9.00% exceeds the limit. This recommendation is based on the secondary limit being met, not the primary metric alone."
+   }
+  ],
   "creative": {
-   "element": "headline",
-   "reference": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
-   "source_id": "ad_51"
+   "ad_variant_id": "ad_51",
+   "element": "video opening",
+   "proposed_change": "Scene: A red snowflake-bordered video reveals a toy Country Home dollhouse in a living room setting under the Calico Critters logo; Headline: Set the scene for a new story with the Calico Critters Country Home playset; CTA: Shop Now",
+   "reference": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "source_id": "ad_51",
+   "reason": "Ad_51 meets the secondary limit and has a lower late gift delivery rate, making it the better choice for the next $125 allocation."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2247,
-   "tokens_out": 537,
-   "latency_ms": 15851,
+   "tokens_in": 1043,
+   "tokens_out": 392,
+   "latency_ms": 13825,
    "cache_hit": false,
-   "prompt_hash": "6537193249a8f5434a39311750c382b740abd438832a1733ce2257f2f562bba9",
+   "prompt_hash": "047c7a2e56ab82c1492d4369e2e60b6e53f7a858192a81b2f93462e648733da6",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "8c54a300102b59c2"
  },
@@ -5492,24 +5534,31 @@
  },
  "case_573": {
   "case_id": "case_573",
-  "rationale": "Ad_113 is funded with $145 as it has a lower cost per outcome (4.26) and a lower post-publish verification failure rate (7.32%) compared to ad_114. The past campaign report does not provide a comparable benchmark due to differing goals and windows, but it serves as a reference for verified first published projects.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "The budget is fully allocated to ad_113, which has a lower cost per outcome (CPO) of $4.26 compared to $5.57 for ad_114. The secondary metric, post-publish verification failure rate, is confirmed to be within the limit of 10%. There is no unallocated budget, and the peer ad is not comparable due to differing goals and windows.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_123",
+    "finding": "Ad_113 has a lower CPo of $4.26 compared to $5.57 for ad_114. The secondary metric, post-publish verification failure rate, is confirmed to be within the limit of 10%. The peer ad is not comparable due to differing goals and windows."
+   }
+  ],
   "creative": {
-   "element": "headline",
-   "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
-   "source_id": "ad_113"
+   "ad_variant_id": null,
+   "element": "visible",
+   "proposed_change": "On-screen text (OCR): Still | Damson&Ryecrew·10 | Maya | Anyone take my Thu close? | Sam | Running10late",
+   "reference": "ad_113",
+   "source_id": "ad_113",
+   "reason": "The visible text on ad_113 is clear and engaging, and the peer ad uses a similar approach."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2247,
-   "tokens_out": 537,
-   "latency_ms": 15851,
+   "tokens_in": 1207,
+   "tokens_out": 328,
+   "latency_ms": 16006,
    "cache_hit": false,
-   "prompt_hash": "6537193249a8f5434a39311750c382b740abd438832a1733ce2257f2f562bba9",
+   "prompt_hash": "6ff7ac93b9eb5026416e2c532d85d22e3955811d3863af236a8f9c5733d0edb8",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "93045a22fc08cc85"
  },
@@ -5593,26 +5642,28 @@
  },
  "case_569": {
   "case_id": "case_569",
-  "rationale": "Ad_51 is funded with $125 as it has a higher net value ($208 * $25 = $5,200) compared to ad_50 ($260 * $18 = $4,680), meeting the objective. Both ads meet the late gift delivery rate limit, but ad_51's higher net value justifies its funding.",
+  "rationale": "Ad_51 is funded with the entire $125 budget as it meets the late_gift_delivery_rate <= 8% limit. Ad_50, with a higher contribution per qualifying unit ($18 vs $25), is not funded due to the budget constraint. The late_gift_delivery_rate for Ad_51 is 4.84%, which is within the limit.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "element": "headline",
-   "reference": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
-   "source_id": "ad_51"
+   "element": "media",
+   "reference": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+   "source_id": "ad_51",
+   "reason": "The video opening of Ad_51 is more engaging and aligns better with the product description, potentially driving higher outcomes."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2247,
-   "tokens_out": 537,
-   "latency_ms": 15851,
+   "tokens_in": 1133,
+   "tokens_out": 186,
+   "latency_ms": 14635,
    "cache_hit": false,
-   "prompt_hash": "6537193249a8f5434a39311750c382b740abd438832a1733ce2257f2f562bba9",
+   "prompt_hash": "00c1714686cd10503fda5d4a5dfdd7daa4207cedbfb772f111d50a9e04952c34",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
-  "_facts_hash": "4d78b771ff9d3ff0"
+  "_facts_hash": "4d78b771ff9d3ff0",
+  "_retried": true
  },
  "case_568": {
   "case_id": "case_568",
@@ -5657,75 +5708,107 @@
  },
  "case_565": {
   "case_id": "case_565",
-  "rationale": "The ad 'ad_184' is funded with $120, as it meets the cost per outcome objective of $5.6 and has a secondary rate of 8.77%, which is within the limit of 10%. There is no unallocated budget, as the spend is fully allocated. The comparison has been verified, and no further tests are needed.",
+  "rationale": "The incumbent ad_184 has a lower cost per outcome (CPO) of $5.60 compared to the challenger ad_131 at $11.20. Both ads meet the secondary limit of 10% first sandbox publish failure rate. There is no unallocated budget, and the comparison is complete. The next step is to design a test to determine if the additional text in ad_184 is driving the lower CPo.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_565",
-    "finding": "Both arms 'arm_01' and 'arm_02' met the limit with cost per outcome and secondary rate within the specified thresholds. No further action is required."
+    "finding": "The incumbent ad_184 has a lower cost per outcome (CPo) of $5.60 compared to the challenger ad_131 at $11.20. Both ads meet the secondary limit of 10% first sandbox publish failure rate. The additional text in ad_184 does not change the outcome, as both ads meet the limit. The test results are pending further analysis to confirm the impact of the additional text."
    }
   ],
-  "proposed_test": null,
-  "creative": null,
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "The incumbent retains the original first sentence."
+   ],
+   "decision_rule": "Switch if arm_02 (product demo first) lowers cost per outcome and secondary rate stays within 10% after both arms settle."
+  },
+  "creative": {
+   "ad_variant_id": null,
+   "element": "copy",
+   "proposed_change": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+   "reference": "ad_184",
+   "source_id": "ad_184",
+   "reason": "The incumbent ad_184 has a lower cost per outcome and meets the secondary limit, so it is proposed to keep the ad as is."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1849,
-   "tokens_out": 552,
-   "latency_ms": 17156,
+   "tokens_in": 1166,
+   "tokens_out": 459,
+   "latency_ms": 13382,
    "cache_hit": false,
-   "prompt_hash": "aa42b26c4bf8056601cb6d586992f10fa8a89846d8865259ee37950a1588445b",
+   "prompt_hash": "6d044d636c7d9f7a222a26656baa788ecc85531851a58a3972cc7c076b911d1e",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "cb349a3b338e7a48"
  },
  "case_562": {
   "case_id": "case_562",
-  "rationale": "The ad 'ad_54' is funded with $130, as it meets the cost per outcome objective of $4.27 and has a secondary rate of 20%, which is within the limit of 20%. There is no unallocated budget, as the spend is fully allocated. No pending or excluded evidence is expected to change the plan.",
+  "rationale": "The ad_54 creative, with a cost per outcome (CPO) of $4.27, is funded as it meets the objective of minimizing cost per attended qualified demo. The secondary limit of a 20% qualified demo no-show rate is also confirmed. Ad_55, with a higher CPO of $5.80 and a 18% no-show rate, is not funded. No further testing is needed as the allocations are already optimized based on the given criteria.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_54",
+   "ad_variant_id": null,
    "element": "headline",
-   "reason": "The headline 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.' is effective in driving outcomes and should be kept."
+   "proposed_change": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+   "reference": "ad_55 copy",
+   "source_id": "ad_55",
+   "reason": "The new headline aims to emphasize the visibility and exploration aspect of the product, potentially increasing engagement and qualified demo requests."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1849,
-   "tokens_out": 552,
-   "latency_ms": 17156,
+   "tokens_in": 982,
+   "tokens_out": 213,
+   "latency_ms": 16606,
    "cache_hit": false,
-   "prompt_hash": "aa42b26c4bf8056601cb6d586992f10fa8a89846d8865259ee37950a1588445b",
+   "prompt_hash": "6c79437033dc832043fe4182dae5dcccdf821af624f835956cce911e7f0a0a18",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "862d7176f2f697a4"
  },
  "case_561": {
   "case_id": "case_561",
-  "rationale": "The budget of $145 is fully allocated to ad_67, which has a cost per outcome (CPO) of $6.54 and a stock-related cancellation rate of 7.29%, meeting the limit. The other arm, ad_166, is pending on its secondary metric, so it remains unallocated. If the pending metric is confirmed, it could change the allocation.",
+  "rationale": "The funded ad (ad_67) has a cost per outcome (CPO) of $6.54, which meets the objective limit. The secondary metric, stock-related cancellation rate, is confirmed at 7.29%, below the 8% limit. The unallocated budget of $0 is due to the secondary metric being pending for the other arm. The proposed creative edit, adding an opening line to the ad copy, will be tested in Greater London before the next flight.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_561",
-    "finding": "Arm B (ad_166) lowered the cost per outcome to $3.98, while Arm A (ad_67) maintained a CPO of $6.54. Both arms met their primary metric, but Arm B's secondary metric is pending. If confirmed, it could change the recommendation."
+    "finding": "Arm B (ad_166) lowered the cost per outcome to $3.98, meeting the objective limit, while Arm A (ad_67) met the limit with a CPO of $6.54. The secondary metric for Arm B is pending, and no decision can be made on it yet."
    }
   ],
-  "proposed_test": null,
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "copy"
+   ],
+   "decision_rule": "Switch if arm_02 lowers cost_per_outcome and secondary_rate_pct stays <= 8% after both arms settle."
+  },
   "creative": {
-   "source_id": "ad_67",
-   "reason": "The existing ad copy is performing well and meets the primary metric, so no changes are proposed."
+   "ad_variant_id": null,
+   "element": "copy",
+   "proposed_change": "Check participating retailers for the featured multipack before the holidays.\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+   "reference": "ad_166",
+   "source_id": "ad_166",
+   "reason": "Arm B's copy resulted in a lower cost per outcome and met the objective limit."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2162,
-   "tokens_out": 623,
-   "latency_ms": 18713,
+   "tokens_in": 1202,
+   "tokens_out": 411,
+   "latency_ms": 14071,
    "cache_hit": false,
-   "prompt_hash": "72fa9bdfcec1ee141901ab21f358384327b746edcbc313bcfaf8474fe06861c2",
+   "prompt_hash": "01887ce8d8ddd5999984cb4172974e438b0ec1c19652c7a09e6af17aa7f2ca72",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "8aaa9aaacc0fe20a"
  },
@@ -5840,24 +5923,27 @@
  },
  "case_553": {
   "case_id": "case_553",
-  "rationale": "ad_139 is funded as it has a lower cost per outcome (4.6) compared to ad_140 (6.03) and meets the secondary limit of 12% workflow verification failure rate. There is no unallocated budget, and no pending evidence to change the plan.",
+  "rationale": "The ad_139 creative, which includes a detailed workflow demonstration, has a lower cost per outcome (4.6) and a secondary metric (12.0%) that meets the limit, while ad_140 has a higher cost per outcome (6.03) and a secondary metric (10.0%) that also meets the limit. However, ad_139's primary metric is better, and it has already received funding. Ad_140 is unallocated and could potentially be tested further, but for now, it is unallocated.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_139",
+   "ad_variant_id": null,
    "element": "video opening",
-   "reason": "The video opening in ad_139 uses a screen recording demonstrating creating and running a weekly changelog draft automation in the GitHub Copilot App, which is more engaging and directly relevant to the workflow verification process."
+   "proposed_change": "Scene: A user opens the GitHub Copilot app and navigates to the assigned workflow. Headline: 'Verify your workflow output in seconds.' CTA: 'Download'",
+   "reference": "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "source_id": "ad_140",
+   "reason": "To improve the video opening by showing the workflow verification process, which could enhance user understanding and engagement."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1856,
-   "tokens_out": 597,
-   "latency_ms": 17769,
+   "tokens_in": 991,
+   "tokens_out": 264,
+   "latency_ms": 17425,
    "cache_hit": false,
-   "prompt_hash": "7c1661066b4f47c16fdb2a74d000a5b7fa33b70300b07de9039100e5e3f7a39f",
+   "prompt_hash": "e0f00fc9d1c83608d96c349fb33c4e46bc6494de92f156187e0a1882687d0dfe",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "0ea531f97544a3a4"
  },
@@ -5895,24 +5981,41 @@
  },
  "case_551": {
   "case_id": "case_551",
-  "rationale": "ad_136 is funded as it has a lower cost per outcome (6.03) compared to ad_135 (4.66) and meets the secondary limit of 12% first exercise test failure rate. There is no unallocated budget, and no pending evidence to change the plan.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "Ad_136 is funded where it demonstrates a lower cost per outcome (CPO) of $6.03 compared to Ad_135's $4.66, despite a higher secondary failure rate of 10.00%. Ad_135's secondary failure rate of 13.00% exceeds the 12% limit, leaving it unallocated. Ad_136's secondary failure rate is within the limit, but the budget is fully allocated to Ad_136.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_135_136",
+    "finding": "Ad_136 has a lower CPO of $6.03 compared to Ad_135's $4.66, but its secondary failure rate of 10.00% is within the 12% limit, whereas Ad_135's secondary failure rate of 13.00% exceeds the limit. Ad_136's primary metric (CPO) and secondary metric (secondary failure rate) are both within the acceptable limits, while Ad_135's secondary metric fails the limit."
+   }
+  ],
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "opening"
+   ],
+   "decision_rule": "Switch if product demo first lowers CPO and secondary failure rate stays <= 12% after both arms settle."
+  },
   "creative": {
-   "ad_variant_id": "ad_136",
-   "element": "video opening",
-   "reason": "The video opening in ad_136 uses a demo-first review scenario, which is more direct and relevant to the exercise test process."
+   "ad_variant_id": null,
+   "element": "opening",
+   "proposed_change": "Scene: A man in a dark sweater sits at a desk using a laptop and speaking in an office setting; Headline: Try Cursor on the starter repository; CTA: Sign Up",
+   "reference": "media/cursor/demo-first-review-1533986461599660.mp4",
+   "source_id": "ad_136",
+   "reason": "Ad_136's opening and CTA are more direct and action-oriented, potentially driving higher outcomes."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1856,
-   "tokens_out": 597,
-   "latency_ms": 17769,
+   "tokens_in": 1018,
+   "tokens_out": 496,
+   "latency_ms": 16883,
    "cache_hit": false,
-   "prompt_hash": "7c1661066b4f47c16fdb2a74d000a5b7fa33b70300b07de9039100e5e3f7a39f",
+   "prompt_hash": "a869e536bea13dc7cc9d4a8ab69ff1ce667ad639a96c6850cb2ddad6f44e5c04",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "1215037b59856911"
  },
@@ -5955,29 +6058,32 @@
  },
  "case_550": {
   "case_id": "case_550",
-  "rationale": "The funded ad (ad_145) achieved a lower cost per outcome (5.61) and a secondary rate of 5.36%, meeting the limit. The unallocated budget is zero, indicating no additional funds are available. The proposed creative edit, which adds a line to the existing ad copy, could potentially improve outcomes but requires further testing to confirm its impact.",
+  "rationale": "The budget of $125 is fully allocated to the ad with the best cost per outcome (CPO) and secondary rate, which is ad_145. This ad has a lower CPO and a secondary rate that meets the limit, making it the more effective choice. The remaining budget is unallocated as the current allocation already meets the objective and secondary limit.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_550",
-    "finding": "The ad with the added opening line (ad_145) performed better, achieving a lower cost per outcome (5.61) and a secondary rate of 5.36%, compared to the control ad (ad_09) with a cost per outcome of 9.5 and a secondary rate of 5.49%. Both met the limit, but the proposed edit could still be tested to see if it improves outcomes further."
+    "finding": "Both arms of the A/B test met the secondary limit of late_gift_fulfillment_rate <= 6%. Arm B (ad_145) had a lower CPO and more outcomes, but both arms performed well. The change in the opening line of the ad copy did not significantly impact the primary or secondary metrics."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_145",
+   "ad_variant_id": null,
    "element": "copy",
-   "reason": "The copy of ad_145 is more concise and directly addresses the holiday pickup availability, which could be more compelling to the target audience."
+   "proposed_change": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+   "reference": "ad_145",
+   "source_id": "ad_145",
+   "reason": "The change in the opening line of the ad copy did not significantly impact the primary or secondary metrics, but it could be tested to see if it improves the CPO or outcomes further."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2050,
-   "tokens_out": 674,
-   "latency_ms": 31992,
+   "tokens_in": 1244,
+   "tokens_out": 356,
+   "latency_ms": 18132,
    "cache_hit": false,
-   "prompt_hash": "acdf80150393623617382426800c7a38139c60b2f10394099fb49deb83447300",
+   "prompt_hash": "78606189bd1436e84ad12d9def9835aa73575aff49caeec3d097aea4231b974a",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "fe012b75d1f3ada0"
  },
@@ -6251,24 +6357,47 @@
  },
  "case_542": {
   "case_id": "case_542",
-  "rationale": "The ad_108 version has a cost per outcome of $5.15 and a live_mode_misrouting_rate of 0%, which is below the limit of 2%. There is no unallocated budget, and the ad_107 version's secondary metric of 3.00% fails the limit, so it is not funded. If we test this creative later, we should consider a minor change to the video opening to better highlight the ease of using the Payment Link workflow in test mode.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "Ad_108 is funded with $140 as it meets the primary objective of cost per outcome (CPO) at $5.15 and the secondary limit of live-mode misrouting rate at 2%. Ad_107, while having a lower CPO, fails the secondary limit with a 3.00% misrouting rate, thus it is unallocated.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_107_vs_108",
+    "finding": "Ad_108 has a lower CPO of $5.15 compared to Ad_107's $3.79, but both ads fail the secondary limit of live-mode misrouting rate. Ad_108 meets the limit, while Ad_107 does not. No further evidence is pending."
+   }
+  ],
+  "proposed_test": {
+   "arms": [
+    "current workflow",
+    "link-first workflow"
+   ],
+   "varied": [
+    "checkout method"
+   ],
+   "held_fixed": [
+    "audience",
+    "placement",
+    "offer",
+    "CTA"
+   ],
+   "decision_rule": "Switch if 'link-first workflow' lowers CPO and live-mode misrouting rate stays <= 2% after both arms settle."
+  },
   "creative": {
-   "element": "video opening",
-   "reference": "Now that you can | buildfaster | build faster | Launch sooner | with Stripe | 00",
-   "source_id": "ad_108"
+   "ad_variant_id": "ad_108",
+   "element": "headline",
+   "proposed_change": "Start with a Payment Link instead of building a checkout page.",
+   "reference": "media/stripe/get-paid-without-code-956203527035969.mp4",
+   "source_id": "ad_108",
+   "reason": "This headline emphasizes the ease of starting with a Payment Link, which could potentially lower the CPO by encouraging quicker action."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1517,
-   "tokens_out": 381,
-   "latency_ms": 23051,
+   "tokens_in": 1022,
+   "tokens_out": 434,
+   "latency_ms": 15070,
    "cache_hit": false,
-   "prompt_hash": "f33e6c156025724df2ea4d58a26587ccb8c2adf0bad4dfaf2712c16a0ea6173b",
+   "prompt_hash": "09b74d7b137512eea230b01556298df3182dc22971bc65f5cc6566f718af750f",
    "attempts": [],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "215b134b102d01d2"
  },
@@ -6362,11 +6491,11 @@
  },
  "case_71": {
   "case_id": "case_71",
-  "rationale": "The completed test between ad_200 and ad_201 established that ad_201 had a lower cost per outcome (CPO) of $9.94 compared to ad_200 at $13.45. Both ads met the secondary limit of 10% eligible_soundgear_clips_return_rate. There is no unallocated budget, and the creative clearance for both ads is not satisfied. The proposed follow-up test will focus on a single creative edit to further optimize the ad.",
+  "rationale": "Both arms of the completed test used the same ad, featuring a woman running outdoors in a hydration vest wearing purple open-ear earbuds. The test established that the cost per outcome was lower for arm 02 (ad_201) at $9.94 compared to arm 01 (ad_200) at $13.45. The secondary metric, eligible soundgear clips return rate, was confirmed to be below the 10% limit for both arms. However, neither arm's creative was cleared due to the use of purple open-ear earbuds, which is not compliant with the inventory note. There is no budget allocated, and the remaining $150 is unallocated.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_71",
-    "finding": "Ad 201 had a lower cost per outcome (CPO) of $9.94 compared to ad 200 at $13.45. Both ads met the secondary limit of 10% eligible_soundgear_clips_return_rate. The best_video_segment rate was 0.007853403141361256 for the ad 200 video segment from 00:03–00:04. No further changes are pending."
+    "finding": "Both arms used the same ad with the same creative, but arm 02 (ad_201) had a lower cost per outcome and a slightly lower secondary metric. The creative clearance was not satisfied for either arm due to the use of purple open-ear earbuds. This does not change the recommendation as the creative needs to be revised to meet the inventory note requirements."
    }
   ],
   "proposed_test": {
@@ -6375,22 +6504,26 @@
     "product demo first"
    ],
    "varied": [
-    "headline"
+    "video opening"
    ],
-   "decision_rule": "Switch if arm 201 lowers cost per outcome and secondary rate stays within 12% after both arms settle."
+   "decision_rule": "Switch if arm 02 lowers cost per outcome and secondary metric stays within 10% of the limit after both arms settle."
   },
   "creative": {
-   "source_id": "ad_201",
-   "reason": "The current ad uses the same video and CTA as ad_200, so the headline is the only element to test. The reference is the verbatim copy 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.'"
+   "ad_variant_id": null,
+   "element": "video opening",
+   "proposed_change": "Scene: A woman starts her workout routine in a gym, then transitions to running outdoors in a hydration vest. Headline: 'Elevate Your Workout with JBL Soundgear Clips.' CTA: 'Shop now'",
+   "reference": "video-segment_557",
+   "source_id": "delivery_1978",
+   "reason": "The new opening will better align with the inventory note and potentially improve the cost per outcome."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1968,
-   "tokens_out": 752,
-   "latency_ms": 41355,
+   "tokens_in": 1402,
+   "tokens_out": 489,
+   "latency_ms": 19588,
    "cache_hit": false,
-   "prompt_hash": "ad3727e4dcc775780b436aefc162ec962295810abbb3a1d46b653a64817af551",
+   "prompt_hash": "37ed5c16471cae396ae3e7749415fbbdf730f2c20ddc2910e6c7e75975fcf24e",
    "attempts": [
     {
      "provider": "groq",
@@ -6403,35 +6536,37 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "bfaa88feeb319621"
  },
  "case_539": {
   "case_id": "case_539",
-  "rationale": "The funded ad_143, which included the additional instruction to check the dresser model, resulted in a significantly lower cost per outcome (3.67 vs. 7.95) and a secondary metric of 11.02%, meeting the limit. The ad_01, which did not include this instruction, had a higher cost per outcome and secondary metric. There is no unallocated budget, and no pending evidence to change the plan.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the addition of a model check in the ad copy, which likely reduced confusion and increased the likelihood of eligible requests. This change can be repeated in other relevant scopes where similar issues may arise.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_539",
-    "finding": "Ad_143, which included the additional instruction to check the dresser model, resulted in a lower cost per outcome (3.67 vs. 7.95) and a secondary metric of 11.02%, meeting the limit. Ad_01, which did not include this instruction, had a higher cost per outcome and secondary metric. This change is credited for the improvement in verified eligible kit requests and can be repeated in other markets with similar eligible IKEA dressers."
+    "finding": "The ad with the model check (ad_143) achieved a lower CPO of $3.67 compared to the control (ad_01) at $7.95. Both arms met the secondary limit of 12% kit eligibility rejection rate."
    }
   ],
-  "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_143",
+   "ad_variant_id": null,
    "element": "copy",
-   "reason": "The addition of the instruction to check the dresser model in the ad copy resulted in a lower cost per outcome and a secondary metric that met the limit. This element should be kept."
+   "proposed_change": "Add a model check step before requesting the free anchoring kit.",
+   "reference": "ad_143",
+   "source_id": "ad_143",
+   "reason": "The model check step in the ad copy reduced confusion and increased the likelihood of eligible requests."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2165,
-   "tokens_out": 1017,
-   "latency_ms": 52182,
+   "tokens_in": 1212,
+   "tokens_out": 261,
+   "latency_ms": 15864,
    "cache_hit": false,
-   "prompt_hash": "ed0e94455ec76340ef06b5f51f516e85b295f02545acbe6b0044637c5dce47fe",
+   "prompt_hash": "60fd9906421819784a1d1b04d6677fca817a7f19a807a4c2a32c18560493dc91",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "6e3f2f22984fb58e"
  },
@@ -6500,35 +6635,25 @@
  },
  "case_72": {
   "case_id": "case_72",
-  "rationale": "The completed test between ad_85 and ad_86 did not establish a clear winner, as both met the limit. The peer ad from Meesho can be used as an idea for the next creative test. The proposed follow-up test will focus on a single creative edit to further optimize the ad.",
-  "comparison_findings": [
-   {
-    "comparison_id": "N/A",
-    "finding": "No completed test, but the peer ad from Meesho can be used as an idea for the next creative test."
-   }
-  ],
-  "proposed_test": {
-   "arms": [
-    "current offer",
-    "first-order offer"
-   ],
-   "varied": [
-    "The copy changes to 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'"
-   ],
-   "decision_rule": "Switch if current offer lowers CPO and secondary rate stays within 10% after both arms settle."
-  },
+  "rationale": "The budget is fully allocated to ad_85, which has a lower cost per outcome (CPO) of $5.23 compared to $6.46 for ad_86. The first-order delivery failure rate is confirmed to be within the limit of 10%, so no further allocation is needed. The peer ad from Meesho suggests using a promotional offer for the first order, which could potentially increase engagement and conversion rates.",
+  "comparison_findings": [],
+  "proposed_test": null,
   "creative": {
-   "source_id": "ad_85",
-   "reason": "The copy changes to 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.' as inspired by the peer ad from Meesho."
+   "ad_variant_id": null,
+   "element": "copy",
+   "proposed_change": "Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+   "reference": "s-10022669",
+   "source_id": "ad_91",
+   "reason": "The peer ad from Meesho uses a promotional offer for the first order, which could increase engagement and conversion rates."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2077,
-   "tokens_out": 639,
-   "latency_ms": 37592,
+   "tokens_in": 1210,
+   "tokens_out": 227,
+   "latency_ms": 11502,
    "cache_hit": false,
-   "prompt_hash": "2bfc1edaeb777785c684054e677bea89317589f70fe876d061b8db389e17be13",
+   "prompt_hash": "f4af9b805ac19e4bd6725ae052a9d8846d0e959c01eb4c182b7820968d03aff8",
    "attempts": [
     {
      "provider": "groq",
@@ -6541,32 +6666,31 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "e7ec42d4ba60c4f0"
  },
  "case_73": {
   "case_id": "case_73",
-  "rationale": "The past campaign report does not provide a usable benchmark for this client as the peer ad is not comparable due to failing the audience check. The allocated budget of $125.00 will be spent on ad_135, which had a lower cost per outcome (CPO) of $4.91 compared to ad_136 at $6.22. The secondary limit of 12% first_exercise_test_failure_rate was met by both ads. No further testing is needed.",
-  "comparison_findings": [
-   {
-    "comparison_id": "N/A",
-    "finding": "The peer ad is not comparable due to failing the audience check. The reference is the ad_135 copy 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.'"
-   }
-  ],
+  "rationale": "The budget is fully allocated to ad_135, which has a lower cost per outcome (CPO) of $4.91 compared to $6.22 for ad_136. The first_exercise_test_failure_rate is confirmed to be 10%, meeting the secondary limit of 12%. No further testing is needed as the budget is fully utilized and the ad performing better is funded.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "source_id": "ad_135",
-   "reason": "The current ad uses the same video and CTA as ad_136, so the headline is the only element to test. The reference is the verbatim copy 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.'"
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+   "reference": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+   "source_id": "ad_136",
+   "reason": "The peer ad uses a similar headline but with a different call to action, which could be tested to see if it improves outcomes."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1968,
-   "tokens_out": 752,
-   "latency_ms": 41355,
+   "tokens_in": 1139,
+   "tokens_out": 213,
+   "latency_ms": 13211,
    "cache_hit": false,
-   "prompt_hash": "ad3727e4dcc775780b436aefc162ec962295810abbb3a1d46b653a64817af551",
+   "prompt_hash": "493bf809909435ebd07ba9d10b7dc57a0dafac58a3da7ac43d96862d57936ef4",
    "attempts": [
     {
      "provider": "groq",
@@ -6579,7 +6703,7 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "27c3a54961c98f3e"
  },
@@ -6668,24 +6792,27 @@
  },
  "case_534": {
   "case_id": "case_534",
-  "rationale": "The past campaign report does not provide a usable benchmark due to failing the window check. The ad_131 creative, with a cost per outcome (CPO) of $7.54 and an 8.33% secondary metric, outperforms ad_132, which has a CPO of $9.70 and a 7.69% secondary metric. The ad_131 creative is fully funded with $120.00, as there is no unallocated budget.",
-  "comparison_findings": [
-   {
-    "comparison_id": "case_534",
-    "finding": "The past campaign report does not provide a usable benchmark due to failing the window check. The ad_131 creative outperforms the ad_132 creative, but the peer ad is not comparable due to failing the window check."
-   }
-  ],
+  "rationale": "The past campaign report, using ad_131 as a reference, shows a cost per outcome (CPO) of 7.54 USD, which is within the objective metric. The first sandbox publish failure rate is not a concern as it is unallocated. The secondary limit of 10% for the first sandbox publish failure rate is not applicable here. The ad_131 has a confirmed secondary metric of 8.33%, which is within the limit, and the ad_132 has a higher CPO of 9.7 USD, making it less favorable. No further testing is needed as the allocations are already decided and the peer ad is not comparable due to differing goals and windows.",
+  "comparison_findings": [],
   "proposed_test": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Cut the bull$pend.",
+   "reference": "on_image_text: 'Cut the\nbull$pend.', LinkedIn",
+   "source_id": "delivery_2308",
+   "reason": "The peer ad uses a similar phrase to emphasize the importance of efficient spending, which could resonate with the target audience."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2165,
-   "tokens_out": 557,
-   "latency_ms": 17060,
+   "tokens_in": 1137,
+   "tokens_out": 250,
+   "latency_ms": 11133,
    "cache_hit": false,
-   "prompt_hash": "ee62a0a5c96379936bf0f408367954efbf7bef9ce2f7bb86e19c8fa50e47c239",
+   "prompt_hash": "9ee233c86199b9cd876fe98f3ce079b8c04f617daa369333b0f5987df804945f",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "a9c11b532b1c9a60"
  },
@@ -6737,29 +6864,43 @@
  },
  "case_77": {
   "case_id": "case_77",
-  "rationale": "The account team credits a single creative edit for the improvement in unique confirmed AI factory guide downloads. The ad_158 variant has been allocated $120, with a CPO of $4.45 and a failed guide delivery rate of 7.14%, meeting the limit. There is no unallocated budget, and the ad_46 variant does not meet the secondary limit.",
+  "rationale": "The improvement in unique confirmed AI factory guide downloads is attributed to a single creative edit, specifically the addition of the phrase 'Start here if you are planning AI factory infrastructure.' This edit lowered the cost per outcome to $4.45 while maintaining the secondary rate at 7.14%. There is no unallocated budget, and the current allocation is fully funded. The pending element is the cost per outcome, which met the limit, and the secondary rate, which stayed within the limit.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_77",
-    "finding": "Both arms of the test met the cost per outcome limit, but the ad_158 variant had a lower CPO of $4.45 compared to the ad_46 variant at $9.23. The secondary rate of failed guide delivery was the same for both arms at 7.14%."
+    "finding": "The addition of the phrase 'Start here if you are planning AI factory infrastructure.' in the ad copy lowered the cost per outcome from $9.23 to $4.45, while the secondary rate of 7.14% remained consistent. Both arms met the limit, and there is no change in the recommendation."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_158",
-   "element": "headline",
-   "reason": "The headline 'Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.' is clear and directly addresses the target audience's needs."
+   "ad_variant_id": null,
+   "element": "copy",
+   "proposed_change": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+   "reference": "ad_158",
+   "source_id": "ad_158",
+   "reason": "The addition of this phrase in the ad copy significantly improved the cost per outcome while maintaining the secondary rate."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2037,
-   "tokens_out": 665,
-   "latency_ms": 34563,
+   "tokens_in": 1185,
+   "tokens_out": 352,
+   "latency_ms": 17177,
    "cache_hit": false,
-   "prompt_hash": "94c3158dd75af5e849ec8d1fbd62638fe932d8278ec24ba049a7fd7a1592cad0",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "d65598bfc91a15fc30ba4466d8fdd7be1492a10d27172e15bddb0bc1ddb5e411",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "af8128c888382ac1"
  },
@@ -6829,37 +6970,32 @@
  },
  "case_531": {
   "case_id": "case_531",
-  "rationale": "The account team credits a single creative edit for the improvement in first completed assigned test-mode checkouts. The current rollout allocation is $140 for ad_177. The creative edit can be repeated in other markets where the Payment Link workflow is used.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the additional instruction in the creative of ad_177, which prompted users to open the assigned Payment Link in test mode before starting the checkout. This change is funded in the scope of scope_219, where the CPO was significantly reduced to $4.11. The secondary metric of live_mode_misrouting_rate is confirmed to be within the limit of 2%. There is no unallocated budget, and the only pending element is the test design for a new test.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_531",
-    "finding": "The ad_177 creative edit improved the first completed assigned test-mode checkouts, lowering the cost per outcome to $4.11 from $8.21. Both arms met the secondary limit of 0% misrouting rate. The creative edit can be repeated in other markets where the Payment Link workflow is used."
+    "finding": "Ad_177, which included the instruction to open the assigned Payment Link in test mode, resulted in a lower CPO of $4.11 compared to ad_107's CPO of $8.21. Both arms met the secondary limit of live_mode_misrouting_rate <= 2%. The pending element is the test design for a new test."
    }
   ],
-  "proposed_test": {
-   "arms": [
-    "current workflow",
-    "additional edit"
-   ],
-   "varied": [
-    "video opening"
-   ],
-   "decision_rule": "Switch if additional edit lowers cost per outcome and secondary rate stays <= 2% after both arms settle."
-  },
+  "proposed_test": null,
   "creative": {
+   "ad_variant_id": "ad_177",
+   "element": "copy",
+   "proposed_change": "Open the assigned Payment Link in test mode before starting checkout.\nTry the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+   "reference": "ad_177",
    "source_id": "ad_177",
-   "reason": "The ad_177 creative edit improved the first completed assigned test-mode checkouts, so it can be repeated in other markets where the Payment Link workflow is used."
+   "reason": "This change was credited for the improvement in cost per outcome and should be tested for broader application."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2701,
-   "tokens_out": 919,
-   "latency_ms": 26948,
+   "tokens_in": 1198,
+   "tokens_out": 384,
+   "latency_ms": 18073,
    "cache_hit": false,
-   "prompt_hash": "68e5531ced0635d73025edf5312b2807cfebade93e162df2462ef042a890a1d7",
+   "prompt_hash": "5477ae5879748273ccf0bf08941f439bf8ed7692926fba3d8995690edd7d9f71",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "7fb19d7886882060"
  },
@@ -6893,11 +7029,11 @@
  },
  "case_80": {
   "case_id": "case_80",
-  "rationale": "The improvement in cost per outcome (CPO) is attributed to the additional instruction in the ad copy to open the assigned Payment Link in test mode before starting checkout. This change lowered the CPo from 8.81 to 4.4, meeting the secondary limit of 2% misrouting rate. The ad with the additional instruction is fully funded, while the control remains unallocated.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the additional instruction in the ad copy to open the assigned Payment Link in test mode before starting checkout. This change is funded in the scope of scope_221, where the ad_178 with the additional instruction has a lower CPO of $4.40 compared to the control ad_107 with a CPO of $8.81. The secondary metric of live_mode_misrouting_rate is confirmed to be within the limit of 2%. There is no unallocated budget, and the test results are pending further stabilization before a recommendation can be made.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_80",
-    "finding": "The ad with the additional instruction in the copy to open the assigned Payment Link in test mode before starting checkout (ad_178) achieved a lower cost per outcome (CPo) of 4.4 compared to the control (ad_107) with a CPo of 8.81. Both arms met the secondary limit of 2% misrouting rate. The control remains unallocated."
+    "finding": "The ad with the additional instruction to open the assigned Payment Link in test mode before starting checkout (ad_178) has a lower cost per outcome (CPO) of $4.40 compared to the control ad (ad_107) with a CPO of $8.81. Both arms meet the secondary limit of live_mode_misrouting_rate <= 2%. The test results are pending further stabilization."
    }
   ],
   "proposed_test": {
@@ -6908,20 +7044,24 @@
    "varied": [
     "cta"
    ],
-   "decision_rule": "Switch if 'test mode first' lowers cost per outcome and secondary rate stays within 2% after both arms settle."
+   "decision_rule": "Switch if test mode first lowers cost per outcome and secondary rate stays within 2% after both arms settle."
   },
   "creative": {
+   "ad_variant_id": null,
+   "element": "cta",
+   "proposed_change": "Change the CTA from 'Learn More' to 'Start Test Checkout'",
+   "reference": "ad_178",
    "source_id": "ad_178",
-   "reason": "The ad with the additional instruction in the copy to open the assigned Payment Link in test mode before starting checkout (ad_178) is the one that achieved the lower cost per outcome and should be kept."
+   "reason": "To further encourage users to complete the test checkout process by emphasizing the immediate action of starting the test."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1145,
-   "tokens_out": 370,
-   "latency_ms": 20921,
+   "tokens_in": 1192,
+   "tokens_out": 444,
+   "latency_ms": 17975,
    "cache_hit": false,
-   "prompt_hash": "9ccb3fbb69466f34687a9afcb3d3b6c5bd3849c6223e105090188b803820e4e8",
+   "prompt_hash": "b742778671ab757296a259ca8ae11f01ef6eaf368858545cb2b4af7db1976f59",
    "attempts": [
     {
      "provider": "groq",
@@ -6982,29 +7122,41 @@
  },
  "case_528": {
   "case_id": "case_528",
-  "rationale": "Funding ad_174 in scope_211 as it has a lower cost per outcome (CPo) and meets the secondary limit. The ad_174 has a CPo of 3.31 and a secondary rate of 8.85%, while the ad_97 has a CPo of 5.8 and a secondary rate of 9.47%. The remaining budget of 0 USD is unallocated as no other ads meet the criteria.",
+  "rationale": "The budget of $130 is fully allocated to the ad with the lower cost per outcome (ad_174), which has a cost per outcome of $3.31 and a seven-day uninstall rate of 8.85%, meeting the limit. The other arm (ad_97) has a higher cost per outcome of $5.8 and a seven-day uninstall rate of 9.47%, also meeting the limit. There is no unallocated budget, and the decision is based on the lower cost per outcome.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_528",
-    "finding": "The ad_174 in Colorado had a lower CPo (3.31) and secondary rate (8.85%) compared to the ad_97 (CPo 5.8, secondary rate 9.47%). Both arms met the secondary limit, but the change in the ad copy did not significantly impact the results."
+    "finding": "Arm B (ad_174) lowered the cost per outcome to $3.31 compared to Arm A (ad_97) at $5.8. Both arms met the seven-day uninstall rate limit of 10%, but Arm B performed better in the primary metric. The secondary metric for both arms is within the limit, and there is no pending data."
    }
   ],
-  "proposed_test": null,
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "copy"
+   ],
+   "decision_rule": "Switch if arm_02 lowers cost_per_outcome and secondary_rate_pct stays <= 10% after both arms settle."
+  },
   "creative": {
-   "ad_variant_id": "ad_174",
+   "ad_variant_id": null,
    "element": "copy",
-   "reason": "The copy change in ad_174 did not significantly impact the results, but the overall ad is more effective in driving lower CPo and secondary rate."
+   "proposed_change": "Add a product demo line to the existing ad copy: 'Check the PUMA app for products you can order during the drop.'",
+   "reference": "ad_174",
+   "source_id": "ad_174",
+   "reason": "The proposed change aims to enhance the ad copy to better highlight the app's features and encourage users to explore the app during the drop, potentially improving the cost per outcome."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2127,
-   "tokens_out": 754,
-   "latency_ms": 38874,
+   "tokens_in": 1203,
+   "tokens_out": 446,
+   "latency_ms": 19750,
    "cache_hit": false,
-   "prompt_hash": "aeb819076cb2948c5b9ce992ee02518e0c7617af346d0dbad97067c33fe98641",
+   "prompt_hash": "9c0a110736e7b3fbf9644040c66d4b9f873affc0481ff76cb1e52df59188463d",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "80ebdee07da297dc"
  },
@@ -7238,47 +7390,62 @@
  },
  "case_88": {
   "case_id": "case_88",
-  "rationale": "The budget of $166 can fully fund the allocation for ad_01 in scope_289, with $85 remaining. Ad_05 in scope_290 is excluded due to a higher secondary rate. The remaining budget is insufficient to fund the model-check opening test in New York City, as the scope_289 allocation is already fully funded.",
-  "comparison_findings": [
-   {
-    "comparison_id": "none",
-    "finding": "Ad_01 in scope_289 has 21 confirmed outcomes and a cost per outcome of $4.33, meeting the objective. Ad_05 in scope_290 is excluded due to a higher secondary rate. The remaining budget is insufficient to fund the model-check opening test in New York City, as the scope_289 allocation is already fully funded."
-   }
-  ],
+  "rationale": "Funds are allocated to two ads in New York City, with ad_01 targeting scope_289 and ad_05 targeting scope_290. Ad_01 is funded with $81, while ad_05 is funded with $68. Ad_05 is not fully funded as its secondary metric (kit_eligibility_rejection_rate) exceeds the limit of 12%. The remaining $17 is unallocated and could be used to fund the model-check opening test in New York City if the January 31 result deadline cannot be met.",
+  "comparison_findings": [],
   "proposed_test": null,
+  "creative": null,
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2128,
-   "tokens_out": 702,
-   "latency_ms": 41933,
+   "tokens_in": 1168,
+   "tokens_out": 153,
+   "latency_ms": 9311,
    "cache_hit": false,
-   "prompt_hash": "526b49fb055f26ed9b96e7143f300c36478a9d9b6b0cb14ab800468c907a2a85",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "aa7657dc412195e83b414fb984b0f75a82f97c1ceb3f93942a9fddc9eec774cb",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
-  "_facts_hash": "32a81968421a8e01"
+  "_facts_hash": "32a81968421a8e01",
+  "_retried": true
  },
  "case_521": {
   "case_id": "case_521",
-  "rationale": "The budget of $155 is fully allocated to ad_75, which has a cost per outcome (CPO) of $4.4 and a dealer no-show rate of 18%, meeting the secondary limit. Ad_76, with a higher CPO of $5.7 and a lower dealer no-show rate of 16%, remains unallocated as it does not meet the budget criteria.",
-  "comparison_findings": [],
+  "rationale": "The ad_75 creative, with a cost per outcome (CPO) of $4.4, is funded as it meets the objective of minimizing cost per attended test drive. The dealer no-show rate is confirmed to be within the 18% limit. Ad_76, with a higher CPO of $5.7, is not funded. There is no unallocated budget, and no pending tests to influence the decision.",
+  "comparison_findings": [
+   {
+    "finding": "Ad_75 has a lower CPO of $4.4 compared to Ad_76's $5.7, and the dealer no-show rate is confirmed to be within the 18% limit. Ad_76's lower CPO and secondary metric do not change the recommendation as Ad_75 already meets the primary and secondary limits."
+   }
+  ],
   "proposed_test": null,
   "creative": {
    "ad_variant_id": "ad_75",
    "element": "headline",
-   "reason": "The headline 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.' is more direct and engaging, potentially driving higher outcomes."
+   "proposed_change": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+   "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+   "source_id": "ad_75",
+   "reason": "Ad_75 has a lower CPO and meets the secondary limit, making it the most effective creative."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1770,
-   "tokens_out": 500,
-   "latency_ms": 29338,
+   "tokens_in": 1009,
+   "tokens_out": 354,
+   "latency_ms": 14847,
    "cache_hit": false,
-   "prompt_hash": "662ae904d6c32873d32e9dc039343ab1abb21d7dbeb3006d3b5ddbf6f5cb0912",
+   "prompt_hash": "88261eb2a789e41ef2b191aea19c3d5f9fc4f93dcf23abbea4ff34d7ddbb29d1",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "11dafa5e85226bb5"
  },
@@ -7330,29 +7497,52 @@
  },
  "case_89": {
   "case_id": "case_89",
-  "rationale": "The ad 'ad_33' was funded in Mumbai, where the cost per outcome (CPO) was 8.17, meeting the objective of minimizing cost per outcome. The secondary metric, eligible_case_return_rate, was confirmed at 8.74%, which is within the limit of 10%. There is no pending secondary metric, and the recommendation is to apply the proposed creative edit in Mumbai before the next flight.",
+  "rationale": "The cost per outcome (CPO) for Arm A (ad_33) is $8.17, which is higher than Arm B (ad_153) at $4.97. The eligible_case_return_rate for Arm B is pending, but Arm A meets the limit of 10%. There is no allocation left unallocated, and the pending secondary metric for Arm B means the recommendation is to test the creative edit in Mumbai before the next flight.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_89",
-    "finding": "The ad 'ad_33' had a lower cost per outcome (CPO) of 8.17 compared to 'ad_153' at 4.97, and the secondary metric, eligible_case_return_rate, was 8.74%, meeting the limit of 10%. The pending secondary metric for 'ad_153' does not affect the recommendation."
+    "finding": "Arm A (ad_33) had a higher CPO of $8.17 compared to Arm B (ad_153) at $4.97. Arm B's secondary metric, eligible_case_return_rate, is pending, but Arm A meets the limit of 10%. The pending status of the secondary metric for Arm B means the recommendation is to test the creative edit in Mumbai before the next flight."
    }
   ],
-  "proposed_test": null,
+  "proposed_test": {
+   "arms": [
+    "current opening",
+    "product demo first"
+   ],
+   "varied": [
+    "headline"
+   ],
+   "decision_rule": "Switch if arm_02 lowers cost_per_outcome and secondary_rate_pct stays within 10% after both arms settle."
+  },
   "creative": {
-   "ad_variant_id": "ad_33",
-   "element": "copy",
-   "reason": "The current copy 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' is effective and should be kept."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Check your iPhone model before choosing a Stack Leatherette color.\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.",
+   "reference": "ad_153",
+   "source_id": "ad_153",
+   "reason": "Arm B (ad_153) had a lower cost per outcome and a higher eligible_case_return_rate, suggesting that the additional information in the headline could be more effective."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2512,
-   "tokens_out": 1029,
-   "latency_ms": 37231,
+   "tokens_in": 1717,
+   "tokens_out": 444,
+   "latency_ms": 20941,
    "cache_hit": false,
-   "prompt_hash": "887ef849f8a7c21528635b15c2a576bf56ac165a0e9afa38d16464cf057cf26a",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "ebd3b868214ce1b30ea3afca5441c2cc5879daefe31f6856171d81bdd41e2aaf",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "e8088daa78e98c8b"
  },
@@ -7381,37 +7571,51 @@
  },
  "case_518": {
   "case_id": "case_518",
-  "rationale": "The allocation of $160 to ad_127 is based on its projected net value of $70.95, which is higher than ad_128's projected net value of $59.04. Neither ad offers a positive net value, so the budget is unallocated. The Northeast Creme Bar placement with ad_127 offers a larger positive contribution on retained baskets.",
+  "rationale": "The Northeast Creme Bar placement 'ad_127' is fully allocated with $160.00, as it offers a higher projected net value of $70.95 compared to 'ad_128' which is unallocated. 'ad_127' meets the objective of net value and the secondary limit of featured bar substitution rate <= 10%. There is no pending or excluded evidence that would change the plan.",
   "comparison_findings": [],
   "proposed_test": null,
+  "creative": {
+   "element": "headline",
+   "source_id": "ad_127",
+   "reason": "The current headline in 'ad_127' is effective and does not need change."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2692,
-   "tokens_out": 515,
-   "latency_ms": 48388,
+   "tokens_in": 1178,
+   "tokens_out": 162,
+   "latency_ms": 14812,
    "cache_hit": false,
-   "prompt_hash": "b9b36574b9a47796cc921e9320c995b391bf39d121de45cad4bd99ff2af6c19f",
+   "prompt_hash": "097660ac7166fc6198f6c9a181c158d961eb006ac5bb7345c37ed84e1f5ba496",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
-  "_facts_hash": "7c6c60a211524841"
+  "_facts_hash": "7c6c60a211524841",
+  "_retried": true
  },
  "case_517": {
   "case_id": "case_517",
-  "rationale": "The allocation of $150 to ad_33 is based on its cost per outcome (CPO) of $3.66, which is lower than ad_34's CPO of $4.57. The past campaign report for delivery_2304 provides a benchmark, but the current ad_33 does not meet the secondary limit of 10% for the eligible case return rate. Ad_33 should be kept as it has a lower CPO, but the secondary metric needs improvement.",
+  "rationale": "The past campaign report using ad_33 as a reference shows a cost per outcome (CPO) of $3.66 with an eligible case return rate of 6.06%, which is within the secondary limit of 10%. Ad_33 is fully funded, and there is no unallocated budget. Ad_34, with a higher CPO of $4.57, is not funded. The peer ad (ad_33) is not comparable due to differing delivery windows, so it is used only as an idea. The current allocation should be retained as it meets the objective and secondary limit.",
   "comparison_findings": [],
   "proposed_test": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "visible",
+   "proposed_change": "A woman in dark business attire holding a burgundy leatherette phone case.",
+   "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+   "source_id": "ad_34",
+   "reason": "The peer ad uses a similar image, and the change could potentially increase engagement by showing a real user interacting with the product."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2692,
-   "tokens_out": 515,
-   "latency_ms": 48388,
+   "tokens_in": 1426,
+   "tokens_out": 262,
+   "latency_ms": 14772,
    "cache_hit": false,
-   "prompt_hash": "b9b36574b9a47796cc921e9320c995b391bf39d121de45cad4bd99ff2af6c19f",
+   "prompt_hash": "2e16149237a5df91d1e8ae7d24a91293725350c6f0a94013a8337ad7235a84d7",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "29c85a6ef267525f"
  },
@@ -7696,39 +7900,53 @@
  },
  "case_510": {
   "case_id": "case_510",
-  "rationale": "The ad 'ad_132' is funded with $120.00 in 'scope_590', as it has a lower cost per outcome (CPO) of $6.05 and a confirmed secondary metric of 8.0%. There is no unallocated budget, and the secondary limit is met, so no further testing is needed.",
+  "rationale": "Ad_132 is funded with $120 as it has a lower cost per outcome (CPO) of $6.05 compared to $4.54 for ad_131. The secondary metric, first sandbox publish failure rate, is confirmed at 8.0%, which is within the limit of 10%. Ad_131's secondary metric of 11.0% exceeds the limit, thus it is not funded. No further testing is needed as the plan is already decided.",
   "comparison_findings": [],
   "proposed_test": null,
-  "creative": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+   "reference": "ad_132",
+   "source_id": "ad_132",
+   "reason": "Ad_132's headline is performing better with a lower CPO and within the secondary limit, making it a strong candidate for further optimization."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1866,
-   "tokens_out": 473,
-   "latency_ms": 28391,
+   "tokens_in": 1006,
+   "tokens_out": 223,
+   "latency_ms": 15628,
    "cache_hit": false,
-   "prompt_hash": "5e1dc8661874c8bfaed328ce837a6a6b04d0f86939125da2472351d0a235f1a3",
+   "prompt_hash": "e65a597a36ce0b6eebc176fd368364a10fc0da8cccadae9ac95ce793ec0adb28",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "921a5c902e14f197"
  },
  "case_507": {
   "case_id": "case_507",
-  "rationale": "The ad 'ad_37' is funded with $155.00 in 'scope_586', as it has a lower cost per outcome (CPO) of $5.47 and a confirmed secondary metric of 8.0%. There is no unallocated budget, and the secondary limit is met, so no further testing is needed.",
+  "rationale": "Ad_37 is funded as it has a lower cost per outcome (CPO) of $5.47 compared to $7.42 for Ad_38, and its invalid estimate rate is confirmed to be within the 8% limit. Ad_38 is not funded due to a higher CPo and a secondary metric that is also within the limit, but not as low as Ad_37's. The remaining budget is unallocated as no further testing is needed based on the current data.",
   "comparison_findings": [],
   "proposed_test": null,
-  "creative": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+   "reference": "ad_38",
+   "source_id": "ad_38",
+   "reason": "Ad_38's headline is more direct and could potentially increase the click-through rate, which could lower the CPo further."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1866,
-   "tokens_out": 473,
-   "latency_ms": 28391,
+   "tokens_in": 989,
+   "tokens_out": 215,
+   "latency_ms": 11689,
    "cache_hit": false,
-   "prompt_hash": "5e1dc8661874c8bfaed328ce837a6a6b04d0f86939125da2472351d0a235f1a3",
+   "prompt_hash": "1ba35d86bbb9d87d2ec914f8a8752ee7b0809245f5f903625733e9250b0fa94c",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "2c7dad06e6de3713"
  },
@@ -7757,23 +7975,43 @@
  },
  "case_106": {
   "case_id": "case_106",
-  "rationale": "The current allocation of $150 to ad_117 is based on its performance metrics. Ad_117 has a lower cost per outcome (CPO) of $5.15 compared to $7.02 for ad_118. The peer ad from Anker soundcore, which has a similar goal of showcasing product fit, could inspire a creative idea. The peer ad's copy and visual elements could be used as a reference for the next creative test.",
-  "comparison_findings": [],
+  "rationale": "The budget is fully allocated to ad_117, which has a lower cost per outcome (CPO) of $5.15 compared to ad_118's $7.02. The eligible_soundgear_clips_return_rate is confirmed to be 8.33%, which is within the secondary limit of 10%. No further testing is needed as the budget is fully utilized and the current ad performs better in terms of cost efficiency.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_106",
+    "finding": "Ad_117 has a lower cost per outcome (CPO) of $5.15 compared to ad_118's $7.02. The eligible_soundgear_clips_return_rate is 8.33%, which is within the secondary limit of 10%. No further testing is needed as the current ad performs better in terms of cost efficiency."
+   }
+  ],
   "proposed_test": null,
   "creative": {
-   "element": "headline",
-   "reference": "The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears. (source_id = ad_122)"
+   "ad_variant_id": null,
+   "element": "video opening",
+   "proposed_change": "Scene: A man in a dark t-shirt holding a black open-ear clip earbud in sharp focus while staying blurred in the background; Headline: 'The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested.'; CTA: 'Shop now'",
+   "reference": "The Anker soundcore AeroClip 2 Clear calls, open ears.",
+   "source_id": "ad_122",
+   "reason": "The peer ad uses a clear and focused video opening with a strong product demonstration, which could improve engagement and conversion rates."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1954,
-   "tokens_out": 448,
-   "latency_ms": 44026,
+   "tokens_in": 1240,
+   "tokens_out": 398,
+   "latency_ms": 21162,
    "cache_hit": false,
-   "prompt_hash": "12c2348a23ba3a279e3d671c3eb2046520f5805119ad23a7a97a23b942f9fa69",
-   "attempts": [],
-   "batch_size": 2
+   "prompt_hash": "b4f48e17b547412859ee0fb922a87a233c4bfc2c91c74233c01f1da4e58d007c",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "1507a9ec37ace435"
  },
@@ -7840,47 +8078,58 @@
  },
  "case_503": {
   "case_id": "case_503",
-  "rationale": "Ad_186 is funded in scope_246 with $125, as it has a lower cost per outcome (CPo) of $3.12 compared to $6.76 for ad_135. The secondary metric, first_exercise_test_failure_rate, is confirmed to be below the limit of 12%. The remaining $0 is unallocated and could be reallocated to scope_246 if ad_186's performance improves or if new evidence suggests a different allocation is more effective.",
+  "rationale": "The improvement in cost per outcome (CPO) from $6.76 to $3.12 is attributed to the additional instruction in the ad copy to run the starter tests before submitting the first agent-change review. This change is funded in the ad_186, which now includes the primary and secondary metrics meeting the limits. The remaining budget of $0 is unallocated as all funds are already committed to the winning ad. The pending element is the test design, which needs to be completed to ensure the results are reliable.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_503",
-    "finding": "Ad_186 in arm_02 lowered the cost per outcome (CPo) to $3.12 and met the limit of the secondary metric, first_exercise_test_failure_rate at 11.46%, while ad_135 in arm_01 had a higher CPo of $6.76 and a secondary metric of 10.68%. This change is significant and supports the recommendation to continue funding ad_186."
+    "finding": "The ad_186 with the additional instruction to run the starter tests before submitting the first agent-change review had a lower cost per outcome ($3.12) compared to the control ad_135 ($6.76). Both arms met the secondary limit of 12% first exercise test failure rate. The pending element is the test design, which needs to be completed to ensure the results are reliable."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_186",
-   "element": "copy",
-   "reason": "The copy for ad_186 includes the additional instruction to run the starter tests before submitting the first agent-change review, which could help improve the first_exercise_test_failure_rate."
+   "ad_variant_id": null,
+   "element": "cta",
+   "proposed_change": "Change the CTA from 'Open the starter exercise' to 'Learn More'",
+   "reference": "cta: 'Learn More'",
+   "source_id": "ad_186",
+   "reason": "The CTA change in ad_186 was the only element that changed and contributed to the improvement in cost per outcome. This change should be tested to confirm its impact."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2013,
-   "tokens_out": 798,
-   "latency_ms": 32994,
+   "tokens_in": 1201,
+   "tokens_out": 377,
+   "latency_ms": 18201,
    "cache_hit": false,
-   "prompt_hash": "b1340b6e12ca5abca9f596bccc69b08f9fc0693a86056f1408a30717737cdead",
+   "prompt_hash": "ac790bf9e374a99b906c9dec5fbd27436faded7e804129f456dda9208b499cc3",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "6b04b0362fc07563"
  },
  "case_502": {
   "case_id": "case_502",
-  "rationale": "Ad_01 performed better with a lower cost per outcome (CPO) of 5.34 USD compared to 7.12 USD for Ad_05. The secondary metric, kit eligibility rejection rate, was confirmed at 9.09% for Ad_01, which is within the limit of 12%. Ad_05's rejection rate was 9.23%, also within the limit, but its higher CPo makes it less favorable. There is no unallocated budget, and the peer ad (Ad_01) is not comparable due to different windows and goals.",
+  "rationale": "The budget is fully allocated to ad_01, which has a lower cost per outcome (CPO) of $5.34 compared to $7.12 for ad_05. The kit eligibility rejection rate for both ads is within the secondary limit of 12%, so no further allocation is needed. The past campaign report, while strong, is not a comparable benchmark due to the failing checks on goal, audience, and window. The creative for ad_01 is retained as it effectively communicates the offer and aligns with the target audience.",
   "comparison_findings": [],
   "proposed_test": null,
+  "creative": {
+   "ad_variant_id": null,
+   "element": "copy",
+   "proposed_change": "Retain the existing copy: 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.'",
+   "reference": "ad_01 copy",
+   "source_id": "ad_01",
+   "reason": "The copy effectively communicates the offer and aligns with the target audience."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2195,
-   "tokens_out": 563,
-   "latency_ms": 42994,
+   "tokens_in": 1181,
+   "tokens_out": 264,
+   "latency_ms": 12162,
    "cache_hit": false,
-   "prompt_hash": "818f12649db85662e1ae1bdab297f11af9d9cad2befe6a3becbdee62bac7a69c",
+   "prompt_hash": "734ef27518c3570904d57c9baf9defa3fcf1844967832f8bfc1480997a2cf2c0",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "11147504171de939"
  },
@@ -7909,80 +8158,110 @@
  },
  "case_111": {
   "case_id": "case_111",
-  "rationale": "The ad_140 has a cost per outcome (CPO) of 5.5, which is lower than the ad_139, which has a CPO of 4.19. The secondary failure rate for both ads is above the limit of 12%, so neither ad will be funded. The test will not be designed as the secondary limit is not met.",
+  "rationale": "Ad_140 funds $130 as it meets the objective of cost per outcome and the secondary limit of a 10% workflow verification failure rate. Ad_139's secondary metric of 13% exceeds the limit, thus it is unallocated.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_140",
-   "element": "media",
-   "reason": "The ad_140 has a lower cost per outcome."
+   "ad_variant_id": null,
+   "element": "video opening",
+   "proposed_change": "Scene: A user opens the GitHub Copilot app and navigates to the assigned workflow. Headline: 'Verify your workflow output in seconds.'",
+   "reference": "media/github/one-patch-every-repo-1029248403561261.mp4",
+   "source_id": "ad_140",
+   "reason": "To improve user engagement and clarify the workflow verification process, this change aims to guide users more effectively through the initial steps."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1854,
-   "tokens_out": 611,
-   "latency_ms": 33861,
+   "tokens_in": 1010,
+   "tokens_out": 200,
+   "latency_ms": 13377,
    "cache_hit": false,
-   "prompt_hash": "078c861426d29f9b52c4c90d9c6371b07ec25f97c179a8d6cb6a5febc991ceb4",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "e66971a8889c97935da56c93f8979214a04da2ee24bfe2e291070a7878552aa2",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "7c70189e367cbd6b"
  },
  "case_112": {
   "case_id": "case_112",
-  "rationale": "The ad_172 has a cost per outcome (CPO) of 3.85, which is lower than the ad_85, which has a CPO of 7.71. The secondary failure rate for both ads is within the limit of 10%, so the ad_172 is funded. The test has already been completed, and the improvement is attributed to the edit in the ad copy.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the edit in the CTA from 'Shop Now' to 'Learn More' in the ad with ID 'ad_172'. This change reduced the CPo by 50.3% from 7.71 to 3.85. The first-order delivery failure rate is within the secondary limit of 10%. There is no unallocated budget, as all funds are allocated to the winning arm. The creative edit that improved the CPo can be repeated in other similar ad placements to potentially achieve similar results.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_112",
-    "finding": "The ad_172, which includes the edit in the ad copy, has a higher cost per outcome and a lower secondary failure rate compared to the control ad_85. Both ads meet the limit, but the ad_172 is funded due to its lower cost per outcome."
+    "finding": "The ad with the CTA 'Learn More' (ad_172) had a significantly lower CPo of 3.85 compared to the control ad with 'Shop Now' (ad_85) at 7.71. Both arms met the secondary limit of 10% for the first-order delivery failure rate. The change in the CTA is the only element that changed, and it is credited for the improvement in CPo."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_172",
-   "element": "copy",
-   "reason": "The ad_172 copy edit improved the cost per outcome and secondary failure rate."
+   "ad_variant_id": null,
+   "element": "cta",
+   "proposed_change": "Change the CTA from 'Shop Now' to 'Learn More'",
+   "reference": "ad_172",
+   "source_id": "ad_172",
+   "reason": "The CTA change in ad_172 reduced the CPo by 50.3% and improved the first-order delivery rate."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1854,
-   "tokens_out": 611,
-   "latency_ms": 33861,
+   "tokens_in": 1213,
+   "tokens_out": 390,
+   "latency_ms": 19667,
    "cache_hit": false,
-   "prompt_hash": "078c861426d29f9b52c4c90d9c6371b07ec25f97c179a8d6cb6a5febc991ceb4",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "0d3fe0a4d913dea4157a21d8429bc556aec523bd7678ef7d23bc5757805b1234",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "1b9abd1544cd9b69"
  },
  "case_501": {
   "case_id": "case_501",
-  "rationale": "The ad_164 variant, which includes the phrase 'Eligible adults can open the fantasy app to see the Battle Royale format,' resulted in a lower cost per outcome (3.19) and a secondary metric (3.74%) that met the limit. The ad_63 variant, which starts with 'Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format,' had a higher cost per outcome (6.63) and a secondary metric (3.66%) that also met the limit. There is no unallocated budget, and the improvement is attributed to the creative edit in the ad_164 variant.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the addition of the phrase 'Eligible adults can open the fantasy app to see the Battle Royale format.' in the ad copy, which is funded in the 'ad_164' arm. The secondary metric, install eligibility rejection rate, is within the limit of 5%. There is no unallocated budget, and the only change that impacted the outcome was the addition of the phrase 'Eligible adults can open the fantasy app to see the Battle Royale format.' in the ad copy. This change can be repeated in other areas where the ad copy is similar.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_501",
-    "finding": "The ad_164 variant lowered the cost per outcome (3.19) and maintained a secondary metric (3.74%) that met the limit. The ad_63 variant had a higher cost per outcome (6.63) and a secondary metric (3.66%) that also met the limit. The improvement is attributed to the creative edit in the ad_164 variant."
+    "finding": "The addition of the phrase 'Eligible adults can open the fantasy app to see the Battle Royale format.' in the ad copy of 'ad_164' resulted in a lower cost per outcome (3.19) compared to 'ad_63' (6.63). Both arms met the secondary limit of 5% install eligibility rejection rate."
    }
   ],
-  "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_164",
+   "ad_variant_id": null,
    "element": "copy",
-   "reason": "The ad_164 variant, which includes the phrase 'Eligible adults can open the fantasy app to see the Battle Royale format,' resulted in a lower cost per outcome and a secondary metric that met the limit."
+   "proposed_change": "Eligible adults can open the fantasy app to see the Battle Royale format.\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+   "reference": "ad_164",
+   "source_id": "ad_164",
+   "reason": "This change was proven to reduce the cost per outcome and can be applied to similar ads."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2001,
-   "tokens_out": 1147,
-   "latency_ms": 42150,
+   "tokens_in": 1205,
+   "tokens_out": 386,
+   "latency_ms": 14700,
    "cache_hit": false,
-   "prompt_hash": "b563d141a2d8e23ac79a183e39d7d6d39155299db6d8df6434d9571403ce0d84",
+   "prompt_hash": "09c3566bda992f31cd337ec443216783ef8f3d5d7e096de3ce603d7f79ddd8c4",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "ec69ebafa5900cd4"
  },
@@ -8153,24 +8432,31 @@
  },
  "case_497": {
   "case_id": "case_497",
-  "rationale": "The $145 budgeted to ad_113 has already been fully allocated, with 152 first published projects and a post-publish verification failure rate of 10%, which meets the limit. No further funding is needed until the primary outcome for the $145 budgeted ad_114 is confirmed.",
-  "comparison_findings": [],
-  "proposed_test": null,
+  "rationale": "The ad_113 creative, with a cost per outcome (CPO) of $4.48, is funded at $145.00, meeting the objective of minimizing cost per outcome. The post-publish verification failure rate is confirmed to be at 10%, meeting the secondary limit. Ad_114, with a higher CPO of $6.08, is not funded. There is no unallocated budget, as the entire $145.00 is allocated to ad_113. No pending or excluded evidence would change the plan.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_113_vs_114",
+    "finding": "Ad_113 has a lower cost per outcome (CPO) of $4.48 compared to ad_114's $6.08. Both ads have a post-publish verification failure rate of 10%, meeting the limit. Ad_114's higher CPO does not justify funding, as the objective is to minimize cost per outcome. No pending or excluded evidence would change the recommendation."
+   }
+  ],
   "creative": {
-   "ad_variant_id": null,
+   "ad_variant_id": "ad_113",
+   "element": "copy",
+   "proposed_change": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+   "reference": "ad_113 copy",
    "source_id": "ad_113",
-   "reason": "The ad_113 creative has already met the primary and secondary limits, so no further testing is required."
+   "reason": "The copy for ad_113 is more direct and actionable, encouraging users to verify and publish their projects, which has resulted in a lower cost per outcome."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2192,
-   "tokens_out": 521,
-   "latency_ms": 44002,
+   "tokens_in": 1025,
+   "tokens_out": 397,
+   "latency_ms": 14167,
    "cache_hit": false,
-   "prompt_hash": "2c29cc614039e2f4786143adae0e3c15b0daa554230d244c8a858a18fdb566d6",
+   "prompt_hash": "cf5e70810e27f5f997961309f07f9a498d4d5bbddd5eee955bbc07b0d0e7e0da",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "ead4858e206974da"
  },
@@ -8231,24 +8517,27 @@
  },
  "case_494": {
   "case_id": "case_494",
-  "rationale": "The $125 allocated to ad_09 has already met the primary and secondary limits, with 320 confirmed outcomes and a late gift fulfillment rate of 2.7%, which is below the 6% limit. The remaining $0 is unallocated and will not be funded until the primary outcome for the $125 budgeted ad_11 is confirmed.",
+  "rationale": "The budget is fully allocated to ad_09, which has a confirmed outcome of 320 and a CPO of 3.74, meeting the objective of maximizing confirmed outcomes. The late_gift_fulfillment_rate is confirmed to be 2.7%, well below the 6% limit. There is no unallocated budget, as the secondary limit is met. The peer ad from Best Buy is not comparable due to failing the goal and window checks, but it could inspire a creative idea focusing on holiday gifts and local pickup dates for Apple products.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
    "ad_variant_id": null,
-   "source_id": "ad_09",
-   "reason": "The ad_09 creative has already met the primary and secondary limits, so no further testing is required."
+   "element": "headline",
+   "proposed_change": "When you give an Apple, they get new ways to track their health and wellness. And new reasons for holiday joy.",
+   "reference": "on_image_text: 'Save $250' from the peer ad (source_id = ad_10)",
+   "source_id": "ad_10",
+   "reason": "Inspired by the peer ad's focus on holiday gifts and local pickup dates for Apple products."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2192,
-   "tokens_out": 521,
-   "latency_ms": 44002,
+   "tokens_in": 1248,
+   "tokens_out": 240,
+   "latency_ms": 21870,
    "cache_hit": false,
-   "prompt_hash": "2c29cc614039e2f4786143adae0e3c15b0daa554230d244c8a858a18fdb566d6",
+   "prompt_hash": "8cb2bfdd2440cd662fc7f3ff893278394be0d4a1b8d0665ad7d6bd8e80c7ae9a",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "3472a43ca61fb7ad"
  },
@@ -8452,29 +8741,43 @@
  },
  "case_123": {
   "case_id": "case_123",
-  "rationale": "The funded ad_176 achieved a lower cost per outcome (CPO) of $3.74 compared to ad_102's $7.77, and met the secondary limit of a paid pickup cancellation rate of 7.5%. There is no unallocated budget, and the test results are confirmed. The improvement in CPO is attributed to a single creative edit, which can be repeated in other campaigns targeting featured tiramisu drinks.",
+  "rationale": "The improvement in cost per outcome (CPO) from $7.77 to $3.74 is attributed to the addition of a CTA in the second ad. This suggests that directing users to learn more about their options can reduce the cost per outcome. The secondary metric, paid pickup cancellation rate, also improved from 6.6% to 7.5%, indicating a reduction in cancellations. There is no unallocated budget, and the current allocation is fully funded. The only pending element is the creative edit, which has already been credited for the improvement.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_123",
-    "finding": "Ad_176 lowered the cost per outcome (CPO) to $3.74 and met the secondary limit of 7.5% for the paid pickup cancellation rate. Ad_102's CPO was $7.77, and the secondary rate was 6.6%. Both arms met the limit, but ad_176's lower CPO indicates the creative edit was effective. No pending elements affect the recommendation."
+    "finding": "Arm B (ad_176) lowered the cost per outcome to $3.74 and maintained a secondary rate of 7.5%, meeting the limit. Arm A (ad_102) had a higher cost per outcome of $7.77 and a secondary rate of 6.6%. The improvement in both metrics supports the recommendation to keep the CTA in future ads."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_176",
-   "element": "copy",
-   "reason": "The copy variation in ad_176, which included a call to action to 'Learn More,' resulted in a lower cost per outcome and a higher secondary rate. This suggests that including a CTA can improve engagement and outcomes."
+   "ad_variant_id": null,
+   "element": "cta",
+   "proposed_change": "Keep the 'Learn More' CTA",
+   "reference": "ad_176",
+   "source_id": "ad_176",
+   "reason": "The addition of a CTA in the ad reduced the cost per outcome and maintained a low secondary rate, indicating its effectiveness."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2224,
-   "tokens_out": 1059,
-   "latency_ms": 52255,
+   "tokens_in": 1232,
+   "tokens_out": 364,
+   "latency_ms": 14770,
    "cache_hit": false,
-   "prompt_hash": "ca020f892c334f44928a3595599510547b71c08d5cae1bf950f0e347e1700865",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "5afa471b9a8fed62035f298e00f3cf3d7677228684e2b2b3b4f4c3b05855a39f",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "b4c6ddfef13e306c"
  },
@@ -8557,29 +8860,32 @@
  },
  "case_486": {
   "case_id": "case_486",
-  "rationale": "The ad_165 with the revised copy and CTA 'Learn More' resulted in a lower cost per outcome (3.25) and a higher secondary rate (4.35%) compared to the control ad_63. The secondary limit of 5% was met, and there is no pending evidence. The unallocated budget is zero, and the improvement is attributed to the edit in the ad copy and CTA.",
+  "rationale": "The improvement in cost per outcome (CPO) is attributed to the addition of the phrase 'Learn More' in the CTA of the ad with ID 'ad_165'. This change lowered the CPO from 6.75 to 3.25, meeting the secondary limit of 5% install eligibility rejection rate. The ad with ID 'ad_63' remains unallocated as it did not meet the primary metric limit.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_486",
-    "finding": "Ad_165 with the revised copy and CTA 'Learn More' lowered the cost per outcome to 3.25 and raised the secondary rate to 4.35%, both meeting the limit. Ad_63 with the original copy and CTA 'Install Now' had a cost per outcome of 6.75 and a secondary rate of 3.66%. There is no pending evidence."
+    "finding": "The ad with ID 'ad_165' lowered the cost per outcome and met the secondary limit, while the ad with ID 'ad_63' did not meet the primary metric limit."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_165",
+   "ad_variant_id": null,
    "element": "cta",
-   "reason": "The 'Learn More' CTA in ad_165 resulted in a lower cost per outcome and a higher secondary rate compared to the 'Install Now' CTA in ad_63."
+   "proposed_change": "Change the CTA from 'Install Now' to 'Learn More'",
+   "reference": "ad_165",
+   "source_id": "ad_165",
+   "reason": "This change in the CTA led to a significant reduction in cost per outcome and met the secondary limit."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1945,
-   "tokens_out": 976,
-   "latency_ms": 57289,
+   "tokens_in": 1205,
+   "tokens_out": 299,
+   "latency_ms": 12727,
    "cache_hit": false,
-   "prompt_hash": "a0606be94df25813895603f1b215a9eae53ef8861e9d680c9dcc33372906beb7",
+   "prompt_hash": "862d2d998e0f81222bce73ec0ff9e23668dbc0945875d84f327141d0ab6def99",
    "attempts": [],
-   "batch_size": 3
+   "batch_size": 1
   },
   "_facts_hash": "b166315c5c767b87"
  },
@@ -8674,29 +8980,43 @@
  },
  "case_128": {
   "case_id": "case_128",
-  "rationale": "The A/B test for the Apple Watch ad in Twin Cities showed that the 'Check holiday pickup availability' ad (arm_02) performed better with 154 confirmed outcomes at a lower CPo of 5.29 compared to the control ad (arm_01) with 91 outcomes at 8.95 CPo. The secondary metric, late fulfillment rate, is pending and needs further data. The creative can be applied before the next flight.",
+  "rationale": "The budget of $125 is fully allocated to ad_09, which has a confirmed late_gift_fulfillment_rate of 5.49%, meeting the limit. Ad_145, which was pending, did not meet the secondary limit and was not funded. The pending status of the secondary metric for ad_145 means the recommendation cannot be finalized.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_128",
-    "finding": "The 'Check holiday pickup availability' ad (arm_02) had 154 confirmed outcomes at 5.29 CPo, compared to the control ad (arm_01) with 91 outcomes at 8.95 CPo. The late fulfillment rate for arm_02 is pending."
+    "finding": "Ad_09, the control, had a confirmed late_gift_fulfillment_rate of 5.49%, meeting the limit. Ad_145, which included a holiday pickup availability check, had a higher late_gift_fulfillment_rate of 154 outcomes but its secondary metric was pending. The pending status of the secondary metric for ad_145 means the recommendation cannot be finalized."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_145",
-   "element": "copy",
-   "reason": "The 'Check holiday pickup availability' copy in ad_145 resulted in better performance and should be kept."
+   "ad_variant_id": "ad_09",
+   "element": "headline",
+   "proposed_change": "Keep the current headline",
+   "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+   "source_id": "ad_09",
+   "reason": "The current headline for ad_09 has a confirmed late_gift_fulfillment_rate of 5.49%, meeting the limit, while the proposed change in ad_145 did not meet the secondary limit."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2287,
-   "tokens_out": 670,
-   "latency_ms": 46420,
+   "tokens_in": 1255,
+   "tokens_out": 373,
+   "latency_ms": 18281,
    "cache_hit": false,
-   "prompt_hash": "1221ab060b854b1079bc9fb7ebfe15884d6a4df31d87ff9dd7394a28ca9ef53c",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "8c4eed4062144b29877294066dded39ad813b39cd3c2527ffb748b4d92c9d57e",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "7635a58251398f3f"
  },
@@ -8807,29 +9127,38 @@
  },
  "case_131": {
   "case_id": "case_131",
-  "rationale": "The budget is fully allocated to ad_09, which has a confirmed outcome of 200 with a CPO of $4.08 and a late gift fulfillment rate of 2.7%, meeting the secondary limit. Ad_11, with a CPO of $5.10 and a late gift fulfillment rate of 4.0%, also met the limit but was not funded. No further allocation is needed as the budget is fully utilized.",
-  "comparison_findings": [
-   {
-    "comparison_id": "comp_131",
-    "finding": "Ad_09 and Ad_11 both met the late gift fulfillment rate limit of 6%, but Ad_09 had a lower CPO of $4.08 compared to Ad_11's $5.10. Ad_11's higher CPO does not change the recommendation as the budget is fully allocated."
-   }
-  ],
+  "rationale": "The budget is fully allocated to ad_09, which has a confirmed outcome of 200 and a CPO of 4.08, meeting the objective of maximizing confirmed outcomes. The late_gift_fulfillment_rate is confirmed to be 2.7%, which is within the secondary limit of 6%. There is no unallocated budget, as the entire $125 is already allocated to ad_09. The peer ad from Best Buy is not comparable due to failing the goal check, but it can be used as an idea for a new creative. The creative suggestion is to use the on-image text from the peer ad, specifically the 'Save $250' and '100%' elements, to highlight savings and exclusivity in the new creative.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
    "ad_variant_id": null,
+   "element": "on-image text",
+   "proposed_change": "Save $250, 100%",
+   "reference": "on-image_text",
    "source_id": "ad_10",
-   "reason": "Scene: A black Garmin smartwatch sits on a yellow gift tag against a blue holiday-embossed background; Headline: When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch; CTA: Shop Now"
+   "reason": "Inspired by the peer ad from Best Buy, this creative element can be used to emphasize savings and exclusivity in the new creative."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1827,
-   "tokens_out": 657,
-   "latency_ms": 48832,
+   "tokens_in": 1243,
+   "tokens_out": 263,
+   "latency_ms": 17219,
    "cache_hit": false,
-   "prompt_hash": "3e74aac4d8e90c2ad703a65c56f7c787fe63de56e5aa1720e1813d311b4bf5b2",
-   "attempts": [],
-   "batch_size": 2
+   "prompt_hash": "71c67e1e66662ab7d1db26f0b658a5ca5c903336d6dba4784d18df1e9d995113",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "b1e93fc3ff08d7cd"
  },
@@ -8869,29 +9198,42 @@
  },
  "case_133": {
   "case_id": "case_133",
-  "rationale": "The budget is fully allocated to ad_54, which has a confirmed outcome of 60 with a CPO of $4.60 and a qualified demo no-show rate of 18.42%, meeting the secondary limit. Ad_55, with a CPO of $5.75 and a qualified demo no-show rate of 15.69%, also met the limit but was not funded. No further allocation is needed as the budget is fully utilized.",
+  "rationale": "The past campaign report from delivery_2031 shows that ad_54 performed better with a lower cost per outcome (CPO) of $4.60 compared to ad_55 at $5.75. The qualified demo no-show rate for ad_54 is 18.42%, which is within the secondary limit of 20%. Ad_55, however, had a higher no-show rate of 15.69%, but it did not receive funding. There is no unallocated budget, and the peer ad is not comparable due to differing goals and windows. The current campaign aims to fund attended qualified demos, and ad_54 is the most effective in achieving this objective.",
   "comparison_findings": [
    {
-    "comparison_id": "comp_133",
-    "finding": "Ad_54 and Ad_55 both met the qualified demo no-show rate limit of 20%, but Ad_54 had a lower CPO of $4.60 compared to Ad_55's $5.75. Ad_55's higher CPO does not change the recommendation as the budget is fully allocated."
+    "comparison_id": "comp_123",
+    "finding": "Ad_54 had a lower cost per outcome (CPO) of $4.60 compared to ad_55 at $5.75. The qualified demo no-show rate for ad_54 is 18.42%, which is within the secondary limit of 20%. Ad_55 had a no-show rate of 15.69% but did not receive funding. The peer ad is not comparable due to differing goals and windows."
    }
   ],
-  "proposed_test": null,
   "creative": {
    "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Keep the headline as 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'",
+   "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
    "source_id": "ad_54",
-   "reason": "Scene: A Ramp graphic displays AI spend tracking UI cards over a blurred dark green background; Headline: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them; CTA: Learn More"
+   "reason": "The current headline is performing well with a lower cost per outcome and a qualified demo no-show rate within the limit."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1827,
-   "tokens_out": 657,
-   "latency_ms": 48832,
+   "tokens_in": 1157,
+   "tokens_out": 448,
+   "latency_ms": 18992,
    "cache_hit": false,
-   "prompt_hash": "3e74aac4d8e90c2ad703a65c56f7c787fe63de56e5aa1720e1813d311b4bf5b2",
-   "attempts": [],
-   "batch_size": 2
+   "prompt_hash": "fb58bd5428887ae6b88fb35ed7ada1a991f2781e07f4e7f23f3419ce16243d3b",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "4460cbfabcc37f23"
  },
@@ -8970,29 +9312,43 @@
  },
  "case_134": {
   "case_id": "case_134",
-  "rationale": "The improvement in cost per outcome (CPO) is attributed to a single creative edit, specifically the addition of the phrase 'Find a participating Secret Santa poster to start your gift claim.' This edit lowered the CPO from 7.67 to 3.37, meeting the secondary limit of 8% for the rejected eligible area claim rate. The remaining budget is unallocated as the test has already been completed and the best performing ad is fully funded.",
+  "rationale": "The improvement in cost per outcome (CPO) from $7.67 to $3.37 is attributed to the addition of the phrase 'Find a participating Secret Santa poster to start your gift claim.' in the ad copy. This change reduced the CPO by 56.25%, and the secondary metric of rejected eligible area claim rate was 6.54%, meeting the limit of 8%. There is no unallocated budget, and the test results are conclusive, so no further testing is needed.",
   "comparison_findings": [
    {
     "comparison_id": "ab-test_134",
-    "finding": "The ad with the edited copy ('Find a participating Secret Santa poster to start your gift claim.') performed better, lowering the CPO to 3.37 and meeting the secondary limit of 6.54% for the rejected eligible area claim rate. The original ad ('What if you could send a free gift, in secret, to someone special? Look out for a poster near you…') had a CPO of 7.67 and a secondary rate of 7.27%, which did not meet the limit. No further testing is needed as the best performing ad is fully funded."
+    "finding": "The addition of the phrase 'Find a participating Secret Santa poster to start your gift claim.' in the ad copy lowered the cost per outcome from $7.67 to $3.37, and the secondary metric of rejected eligible area claim rate was 6.54%, meeting the limit of 8%. Both arms met the limit, but the new ad copy performed significantly better."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_148",
+   "ad_variant_id": null,
    "element": "headline",
-   "reason": "The headline 'Find a participating Secret Santa poster to start your gift claim.' is the best performing element and should be kept."
+   "proposed_change": "Find a participating Secret Santa poster to start your gift claim.",
+   "reference": "ad_148",
+   "source_id": "ad_148",
+   "reason": "This change significantly reduced the cost per outcome and met the secondary limit."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1923,
-   "tokens_out": 1049,
-   "latency_ms": 42538,
+   "tokens_in": 1210,
+   "tokens_out": 342,
+   "latency_ms": 12513,
    "cache_hit": false,
-   "prompt_hash": "b922eae5494f77f1b742d10ce41558fb90ef91c5b74677a17ff6e1c47ccffeed",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "351f2507b9af2112f85185c2c4fc137c2fe19d7c2bef20ac83644996736ee82f",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "5e25935bd24f26f5"
  },
@@ -9172,26 +9528,30 @@
  },
  "case_140": {
   "case_id": "case_140",
-  "rationale": "The past campaign report for delivery_2035, which used ad_113, provides a strong benchmark. However, the peer ad from the Lovable brand does not meet the benchmark criteria due to differences in the audience and window. Ad_113 from the current campaign will be used as the reference for spending, as it has a lower cost per outcome (CPO) and meets the secondary limit of a 10% post-publish verification failure rate.",
+  "rationale": "The past campaign report shows that 'ad_113' performed better with a lower cost per outcome (CPO) of $4.52 compared to 'ad_114' at $5.91. The secondary metric, post-publish verification failure rate, was confirmed to be within the limit of 7.32%, which is below the 10% threshold. There is no unallocated budget, and the best performing ad is already funded. The peer ad 'ad_113' is not comparable due to the failing checks on goal and window, but it can still be used as an idea for the new creative.",
   "comparison_findings": [
    {
-    "comparison_id": "N/A",
-    "finding": "Ad_113 from the current campaign has a lower CPO of $4.52 and meets the secondary limit, while the peer ad from the Lovable brand does not meet the benchmark criteria due to differences in the audience and window."
+    "comparison_id": "comp_113",
+    "finding": "Ad 'ad_113' had a lower cost per outcome (CPO) of $4.52 compared to 'ad_114' at $5.91. The secondary metric, post-publish verification failure rate, was confirmed to be 7.32%, which is below the 10% limit. Ad 'ad_114' did not meet the limit and is pending further testing."
    }
   ],
   "proposed_test": null,
   "creative": {
-   "source_id": "ad_113",
-   "reason": "Ad_113 has a lower CPO and meets the secondary limit, making it the better choice for the current campaign."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.",
+   "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+   "source_id": "ad_114",
+   "reason": "The peer ad 'ad_113' is not comparable due to the failing checks on goal and window, but the proposed change is inspired by the peer ad's headline."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1979,
-   "tokens_out": 576,
-   "latency_ms": 50898,
+   "tokens_in": 1211,
+   "tokens_out": 427,
+   "latency_ms": 16793,
    "cache_hit": false,
-   "prompt_hash": "4d6ef8faef9f0cf8f7eea56f89fb3d9aa3f4cbbfbb5d93e24f7ab19c1e41a176",
+   "prompt_hash": "3029129595b2c2a164c89bdd988b9c25afacb1c86b0c638d3ad4875d0fbe40a9",
    "attempts": [
     {
      "provider": "groq",
@@ -9204,30 +9564,44 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "21b47016552b8069"
  },
  "case_141": {
   "case_id": "case_141",
-  "rationale": "The $135 allocated to ad_102 is funded as it meets the objective of cost_per_outcome and the secondary limit of paid_pickup_cancellation_rate <= 8%. The remaining budget is unallocated as the secondary metric for ad_101 failed the limit, and funding it now would risk not meeting the objective.",
+  "rationale": "The ad_101 creative, with a cost per outcome (CPO) of $5.62 and a paid pickup cancellation rate of 6.0%, is funded. The ad_102 creative, with a CPO of $4.28 and a cancellation rate of 9.0%, is excluded due to the secondary limit being exceeded. There is no unallocated budget, as the entire $135 is allocated to the ad_101 creative. The ad_102 creative's higher cancellation rate indicates it may not be as effective in reducing cancellations, but its lower CPO suggests it could still be a valuable option if the cancellation rate were within the limit.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_102",
-   "element": "visible",
-   "reason": "The visible element in ad_102 uses polaroid-style photos, which could be more engaging and memorable compared to the framed photo in ad_101."
+   "ad_variant_id": "ad_101",
+   "element": "media",
+   "proposed_change": "Replace the framed photo with the Polaroid-style photo from ad_102",
+   "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+   "source_id": "ad_102",
+   "reason": "The Polaroid-style photo may better capture the casual and inviting atmosphere, potentially increasing engagement and reducing cancellations."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1686,
-   "tokens_out": 470,
-   "latency_ms": 31491,
+   "tokens_in": 1034,
+   "tokens_out": 280,
+   "latency_ms": 11977,
    "cache_hit": false,
-   "prompt_hash": "81bed4c7e0ead668cc8cb2bae4a792804f80b17861362adf199131ee7e5e5ca9",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "846807927e69480996fa118f0a71d6ba27d9e87529c5c7895d839d0376900463",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "556ba48a4a7cc6b1"
  },
@@ -9303,26 +9677,29 @@
  },
  "case_142": {
   "case_id": "case_142",
-  "rationale": "The ad_127 campaign, which uses the 'Pick up an Affogato HERSHEY’S Creme Bar' copy, has a lower cost per outcome (CPO) of $4.74 compared to ad_128's $5.79. The secondary metric, featured_bar_substitution_rate, is also within the limit at 8.11%. There is no unallocated budget, and no pending tests or new creative ideas are needed.",
+  "rationale": "The funded ad_127 has a lower cost per outcome (CPO) of $4.74 compared to ad_128 at $5.79, and a higher secondary metric of 8.11% for the featured_bar_substitution_rate. Ad_127 is retained, while ad_128 is not. There is no unallocated budget, and the peer ad is not comparable due to differing goals and windows.",
   "comparison_findings": [
    {
-    "comparison_id": "comp_123",
-    "finding": "Ad_127 has a lower CPO and a secondary metric within the limit, while Ad_128 does not meet the CPO limit."
+    "finding": "Ad_127 has a lower cost per outcome (CPO) of $4.74 compared to ad_128 at $5.79, and a higher secondary metric of 8.11% for the featured_bar_substitution_rate. Ad_128 did not meet the limit of 10% for the secondary metric. The peer ad is not comparable due to differing goals and windows, and does not change the recommendation."
    }
   ],
   "proposed_test": null,
   "creative": {
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+   "reference": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
    "source_id": "ad_127",
-   "reason": "The ad copy 'Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.' is the best performing element."
+   "reason": "The existing headline is performing well with a lower CPO and higher secondary metric, and the peer ad uses a similar headline."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1757,
-   "tokens_out": 556,
-   "latency_ms": 41936,
+   "tokens_in": 1205,
+   "tokens_out": 375,
+   "latency_ms": 14211,
    "cache_hit": false,
-   "prompt_hash": "63428809c05f4c508fa0100bd7b841a3a77e5b91511d5242f3c986b083ca1f83",
+   "prompt_hash": "ecd1f98d942c24f9202493a84d05157f13288442e22fbf71a3c392312460171d",
    "attempts": [
     {
      "provider": "groq",
@@ -9335,7 +9712,7 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
   },
   "_facts_hash": "203b4ed1c68bbe45"
  },
@@ -9380,26 +9757,39 @@
  },
  "case_145": {
   "case_id": "case_145",
-  "rationale": "The ad_92 campaign has a projected net value of $343, which is higher than the ad_93 campaign's projected net value of $280.96. There is no unallocated budget, and the ad_92 campaign is the better option for filling the Air Monarch IV media block.",
+  "rationale": "Ad_92 is funded with $125 to compare its net value against Ad_93. Ad_92 is expected to generate 18 outcomes with a value of $28 per outcome, resulting in a projected net value of $343. Ad_93 is not considered as it is not a full-budget block. There is $0 unallocated as the budget is fully allocated to Ad_92. The signed contribution per order and the expected retained mix are the primary focus, with the incentive subtracted from the projected net value. The secondary limit of 10% for the eligible Air Monarch IV return rate is not met, and there are no pending or excluded evidence that would change the recommendation.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_92",
-   "element": "image",
-   "reason": "The image of the white and navy blue Nike Air Monarch IV training shoe is clear and highlights the product well, making it more appealing to potential buyers."
+   "element": "headline",
+   "reference": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+   "source_id": "ad_93",
+   "reason": "Improve the headline to better align with the ad's message and potentially increase outcomes."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1942,
-   "tokens_out": 587,
-   "latency_ms": 29734,
+   "tokens_in": 1153,
+   "tokens_out": 232,
+   "latency_ms": 14841,
    "cache_hit": false,
-   "prompt_hash": "ae102059f8efe7315b2d958da19e911dde499d0a841c5b375f6f79d4fd378853",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "13221bd6c9af947f1486173cb5c26f9914bd9b99935b6f37aff52d5a8b453854",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
-  "_facts_hash": "4224a0b22e8f62bd"
+  "_facts_hash": "4224a0b22e8f62bd",
+  "_retried": true
  },
  "case_468": {
   "case_id": "case_468",
@@ -9471,28 +9861,38 @@
  },
  "case_147": {
   "case_id": "case_147",
-  "rationale": "ad_55 is funded with $130 as it meets the objective of cost per outcome at $5.49, which is lower than the $4.05 of ad_54. The secondary limit of 20% qualified demo no-show rate is met by ad_55 at 18%. There is no unallocated budget, and the secondary metric of 21% no-show rate for ad_54 fails the limit, which is the only pending element.",
-  "comparison_findings": [
-   {
-    "finding": "ad_55 vs ad_54 on cost per outcome and qualified demo no-show rate limit."
-   }
-  ],
+  "rationale": "Ad_55 is funded with $130 as it meets the objective of cost per outcome (CPO) at $5.49, which is lower than the ad_54's CPO of $4.05. The secondary limit of a qualified demo no-show rate of 20% is also met by ad_55 with a 18.0% no-show rate. Ad_54's secondary limit of 21.00% is exceeded, thus it is not funded. There is no unallocated budget as all $130 is allocated to ad_55.",
+  "comparison_findings": [],
   "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_55",
+   "ad_variant_id": null,
    "element": "headline",
-   "reason": "The headline 'Request a demo' is more direct and action-oriented compared to 'Learn More'."
+   "proposed_change": "Request a demo",
+   "reference": "ad_55",
+   "source_id": "ad_55",
+   "reason": "The current headline 'Learn More' is not as compelling as 'Request a demo' which aligns with the call to action and the goal of driving more qualified demos."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 1703,
-   "tokens_out": 693,
-   "latency_ms": 30148,
+   "tokens_in": 1001,
+   "tokens_out": 229,
+   "latency_ms": 11983,
    "cache_hit": false,
-   "prompt_hash": "9344e029f250f842763628f18669f0fafddcc22a9c2609eab3c5d59f3d6ecf3e",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "4b366fde1d9be5f0b61e5d6f557f82d432df500dd79473ecbf9907a4a92e8901",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "388a0991634b567e"
  },
@@ -9685,45 +10085,25 @@
  },
  "case_151": {
   "case_id": "case_151",
-  "rationale": "Ad_124, with a CPO of 7.03 and a coastal_collection_return_rate of 6.0%, is funded in scope_394. The secondary limit is met, and there is no unallocated budget. No further testing is needed as the secondary limit is already within the acceptable range.",
+  "rationale": "Ad_124, with a CPO of $7.03 and a coastal collection return rate of 6%, meets the secondary limit of 8%. Ad_123, with a higher return rate of 9%, fails the limit. The remaining budget of $0 is unallocated as no other ads meet the criteria.",
   "comparison_findings": [],
   "proposed_test": null,
   "creative": {
    "ad_variant_id": "ad_124",
    "element": "media",
-   "reason": "The video ad for the QuietComfort Headphones (2nd Gen) is more engaging and could potentially increase the CPO while keeping the coastal_collection_return_rate within the limit."
+   "proposed_change": "Keep the video opening",
+   "reference": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+   "source_id": "ad_124",
+   "reason": "The video opening effectively showcases the limited-edition Coastal Collection QuietComfort Headphones, which performed well in the allocated budget."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2068,
-   "tokens_out": 618,
-   "latency_ms": 37609,
+   "tokens_in": 1018,
+   "tokens_out": 192,
+   "latency_ms": 13960,
    "cache_hit": false,
-   "prompt_hash": "aebba6ee733cc344e07915a2a14613b093aea81ee3a124a8b8eb6e915d8a2bf5",
-   "attempts": [],
-   "batch_size": 3
-  },
-  "_facts_hash": "afead2f630340ad6"
- },
- "case_152": {
-  "case_id": "case_152",
-  "rationale": "The past campaign report from ad_33 shows a cost per outcome (CPO) of $3.29 with a 6.06% eligible case return rate, which is within the secondary limit. Ad_34, with a higher CPO of $4.11, did not meet the secondary limit. No further allocation is needed as the budget is fully allocated.",
-  "comparison_findings": [],
-  "proposed_test": null,
-  "creative": {
-   "element": "video opening",
-   "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
-   "source_id": "ad_33"
-  },
-  "_meta": {
-   "provider": "ollama",
-   "model": "qwen2.5:7b",
-   "tokens_in": 2047,
-   "tokens_out": 644,
-   "latency_ms": 45693,
-   "cache_hit": false,
-   "prompt_hash": "4419b758ed74dc4f24462f3b61d2c29423bfcf2891a26e3914052de0381a55f1",
+   "prompt_hash": "b6e44d40d033a8a7331d7c1e3a3952ca98d6eaef0f9f051a4ffea3e1fdf1706d",
    "attempts": [
     {
      "provider": "groq",
@@ -9736,7 +10116,49 @@
      "error": "daily quota guard"
     }
    ],
-   "batch_size": 2
+   "batch_size": 1
+  },
+  "_facts_hash": "afead2f630340ad6"
+ },
+ "case_152": {
+  "case_id": "case_152",
+  "rationale": "The past campaign report shows that ad_33 performed better with a lower cost per outcome (CPO) of $3.29 compared to ad_34's $4.11. The eligible case return rate for ad_33 is confirmed to be 6.06%, which is below the 10% limit. Ad_34 did not meet the limit with a 6.82% return rate. There is no unallocated budget, and the peer ad is not comparable due to differing delivery windows. The best video segment and creative elements from the past campaign will be used as a benchmark.",
+  "comparison_findings": [
+   {
+    "comparison_id": "comp_1",
+    "finding": "Ad_33 had a lower cost per outcome (CPO) of $3.29 compared to ad_34's $4.11. Ad_33's eligible case return rate of 6.06% met the limit, while ad_34's 6.82% did not. The peer ad is not comparable due to differing delivery windows."
+   }
+  ],
+  "proposed_test": null,
+  "creative": {
+   "ad_variant_id": "ad_33",
+   "element": "visible",
+   "proposed_change": "Keep the arrangement of multiple colored leatherette phone cases on a plain white background and the close-up of a navy blue leatherette phone case showing the camera cutout and side buttons against a white background.",
+   "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+   "source_id": "ad_33",
+   "reason": "The arrangement and visuals of ad_33 have proven effective in the past campaign."
+  },
+  "_meta": {
+   "provider": "ollama",
+   "model": "qwen2.5:7b",
+   "tokens_in": 1420,
+   "tokens_out": 669,
+   "latency_ms": 25406,
+   "cache_hit": false,
+   "prompt_hash": "b2f5b766b6fe1ef6f1b132c205310c2273e8403208d46cd5d3f5cfb923c38ae6",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
   "_facts_hash": "3a97a99c28878a28"
  },
@@ -9848,63 +10270,76 @@
  },
  "case_155": {
   "case_id": "case_155",
-  "rationale": "The $155 budget is fully allocated to ad_123, which has a higher net value (CPV) of $5.36 compared to ad_124's $7.65. The secondary metric, coastal collection return rate, is 5.74% for ad_123 and 6.32% for ad_124, both confirmed. The budget and review date support the allocation, as the spend per arm meets the $24 requirement and the setup fee is included.",
-  "comparison_findings": [
-   {
-    "comparison_id": "comp_124",
-    "finding": "Ad_123 with a focus on the open-ear option has a higher net value (CPV) of $5.36 compared to ad_124's $7.65. The secondary metric, coastal collection return rate, is 5.74% for ad_123 and 6.32% for ad_124, both confirmed. The budget and review date support the allocation, as the spend per arm meets the $24 requirement and the setup fee is included."
-   }
-  ],
+  "rationale": "The $155 is allocated to ad_123, which has a lower cost per order (CPO) of $5.36 compared to $7.65 for ad_124. The secondary metric, return rate, is confirmed to be within the limit of 8%. Ad_123 is funded as it meets the objective of net value, while ad_124 is not funded due to its higher CPo and secondary metric exceeding the limit. The $155 is fully allocated, and no further testing is needed as the current plan is performing within the set limits.",
+  "comparison_findings": [],
   "proposed_test": null,
+  "creative": {
+   "element": "headline",
+   "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+   "reason": "The current headline is performing well with a lower CPo and secondary metric within the limit. No changes are proposed."
+  },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2029,
-   "tokens_out": 1163,
-   "latency_ms": 42217,
+   "tokens_in": 1023,
+   "tokens_out": 211,
+   "latency_ms": 11317,
    "cache_hit": false,
-   "prompt_hash": "213ca80e59e62019e55250ec27c1fee6b853c0d231eb9f1b3ca8c8e0da911c80",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "6a41b00c8608e4788efa6189d7826cc560136b61a762b2387d153ed8da82fdb0",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
-  "_facts_hash": "f26bca18c45411ce"
+  "_facts_hash": "f26bca18c45411ce",
+  "_retried": true
  },
  "case_156": {
   "case_id": "case_156",
-  "rationale": "Funding ad_09 in scope_725 up to its applicable cap, as it has a higher confirmed outcomes of 187 compared to ad_11's 121. The remaining $28 will be allocated to ad_11 in scope_726, as it has a lower late gift fulfillment rate of 3.45% compared to ad_09's 2.41%. The budget and review date support the allocation, as the spend per arm meets the $24 requirement and the setup fee is included.",
-  "comparison_findings": [
-   {
-    "comparison_id": "comp_125",
-    "finding": "Ad_09 with a focus on the Apple Watch Series 12 has a higher confirmed outcomes of 187 compared to ad_11's 121. The secondary metric, late gift fulfillment rate, is 2.41% for ad_09 and 3.7% for ad_11, both confirmed. The budget and review date support the allocation, as the spend per arm meets the $24 requirement and the setup fee is included. Switch if ad_11 raises the late gift fulfillment rate and the confirmed outcomes stay above 121 after both arms settle."
-   }
-  ],
-  "proposed_test": {
-   "arms": [
-    "Apple Watch Series 12",
-    "AirPods Max 2"
-   ],
-   "varied": [
-    "copy"
-   ],
-   "decision_rule": "Switch if ad_11 raises the late gift fulfillment rate and the confirmed outcomes stay above 121 after both arms settle."
-  },
+  "rationale": "Ad_09, with a confirmed late_gift_fulfillment_rate of 2.41%, is funded in scope_725. Ad_11, with a late_gift_fulfillment_rate of 3.7%, is funded in scope_726. The remaining budget of $28 is unallocated due to the confirmed outcomes not meeting the objective metric in both remaining scopes.",
+  "comparison_findings": [],
+  "proposed_test": null,
   "creative": {
-   "ad_variant_id": "ad_09",
-   "element": "copy",
-   "reason": "The copy for ad_09 is more direct and specific, which could help in clarifying the product and offer to the target audience."
+   "ad_variant_id": null,
+   "element": "headline",
+   "proposed_change": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details.",
+   "reference": "ad_11 copy",
+   "source_id": "ad_11",
+   "reason": "Ad_11's headline is more aligned with the product and could potentially improve outcomes."
   },
   "_meta": {
    "provider": "ollama",
    "model": "qwen2.5:7b",
-   "tokens_in": 2029,
-   "tokens_out": 1163,
-   "latency_ms": 42217,
+   "tokens_in": 1177,
+   "tokens_out": 198,
+   "latency_ms": 12527,
    "cache_hit": false,
-   "prompt_hash": "213ca80e59e62019e55250ec27c1fee6b853c0d231eb9f1b3ca8c8e0da911c80",
-   "attempts": [],
-   "batch_size": 3
+   "prompt_hash": "f0f3b062f4b48f88253f66f7aefb951af146e8e061259d510bc9d87611462bf5",
+   "attempts": [
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-120b",
+     "error": "model exhausted for today (daily cap hit)"
+    },
+    {
+     "provider": "groq",
+     "model": "openai/gpt-oss-20b",
+     "error": "daily quota guard"
+    }
+   ],
+   "batch_size": 1
   },
-  "_facts_hash": "bddbce27ae39aa0d"
+  "_facts_hash": "bddbce27ae39aa0d",
+  "_retried": true
  },
  "case_459": {
   "case_id": "case_459",

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_167 has a lower cost_per_outcome, but the structured fields show ad_167's cost_per_outcome is 8.8, which is higher than ad_71's 7.3"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 85, "latency_ms": 2575}}

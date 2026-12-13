@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from pathlib import Path
 import re
 import sys
 import threading
@@ -229,8 +230,8 @@ FORCE_CHAIN: list[tuple[str, str]] | None = None
 def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple[dict, object]:
     note = ""
     if feedback:  # verifier feedback from a previous attempt (changes the prompt, so the cache is not reused)
-        note = "\n\nVERIFIER FEEDBACK on your previous text (fix it, use only FACTS numbers):\n" + "\n".join(
-            f"{cid}: numbers not in FACTS: {', '.join(v)}" for cid, v in feedback.items())
+        note = "\n\nVERIFIER FEEDBACK on your previous text (fix every point; use only FACTS numbers; compare numbers correctly):\n" + "\n".join(
+            f"{cid}: {'; '.join(v)}" for cid, v in feedback.items())
     msgs = [{"role": "system", "content": SYSTEM},
             {"role": "user", "content": "\n\n".join("FACTS " + json.dumps(f, ensure_ascii=False, separators=(",", ":"))
                                                     for f in fs) + note}]
@@ -267,6 +268,7 @@ def main() -> int:
     ap.add_argument("--only-parsed", action="store_true", help="skip cases without parsed slots yet")
     ap.add_argument("--reverse", action="store_true", help="process cases from the end")
     ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
+    ap.add_argument("--feedback-file", default="", help="JSON {case_id: [reviewer notes]} -> rewrite those cases once")
     ap.add_argument("--chain", default="", help="provider:model,... to force a chain (e.g. groq:qwen/qwen3.8-27b)")
     ap.add_argument("--shard", default="", help="i/n: process only cases whose index mod n == i")
     a = ap.parse_args()
@@ -302,7 +304,15 @@ def main() -> int:
                   for r in reqs if r["case_id"] in store and not well_formed(store[r["case_id"]])
                   and store[r["case_id"]].get("_facts_hash") == facts_hash(fmap[r["case_id"]])
                   and not store[r["case_id"]].get("_retried")}
-    ungrounded = {k: v for k, v in ungrounded.items() if v}
+    ungrounded = {k: ["numbers not in FACTS: " + ", ".join(v)] for k, v in ungrounded.items() if v}
+    judge_fb = {}
+    if a.feedback_file:  # LLM-judge notes on the current text (evaluator WARN) -> one rewrite each
+        for cid, issues in json.loads(Path(a.feedback_file).read_text(encoding="utf-8")).items():
+            e = store.get(cid, {})
+            if issues and cid in fmap and not e.get("_judge_retried") and e.get("_facts_hash") == facts_hash(fmap[cid]):
+                judge_fb[cid] = ["reviewer: " + x for x in issues]
+    for cid, v in judge_fb.items():
+        ungrounded[cid] = ungrounded.get(cid, []) + v
     todo = [r for r in reqs if store.get(r["case_id"], {}).get("_facts_hash") != facts_hash(fmap[r["case_id"]])
             or well_formed(store[r["case_id"]]) or r["case_id"] in ungrounded
             or (fmap[r["case_id"]].get("wants_creative") and not creative_ok(store[r["case_id"]]))]
@@ -319,7 +329,8 @@ def main() -> int:
         def needs(r):
             e = disk.get(r["case_id"], {})
             return (e.get("_facts_hash") != facts_hash(fmap[r["case_id"]]) or bool(well_formed(e))
-                    or (r["case_id"] in ungrounded and not e.get("_retried"))
+                    or (r["case_id"] in ungrounded and not e.get("_retried") and r["case_id"] not in judge_fb)
+                    or (r["case_id"] in judge_fb and not e.get("_judge_retried"))
                     or (fmap[r["case_id"]].get("wants_creative") and not creative_ok(e)))
         chunk = [r for r in chunk if needs(r)]
         if not chunk:
@@ -331,7 +342,8 @@ def main() -> int:
             meta = {"provider": res.provider, "model": res.model, "tokens_in": res.tokens_in,
                     "tokens_out": res.tokens_out, "latency_ms": res.latency_ms, "cache_hit": res.cache_hit,
                     "prompt_hash": res.prompt_hash, "attempts": res.attempts, "batch_size": len(chunk)}
-            out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid]), **({"_retried": True} if cid in fb else {}))
+            out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid]), **({"_retried": True} if cid in fb else {}),
+                                **({"_judge_retried": True} if cid in judge_fb else {}))
                    for cid, v in got.items()}
         except LLMError as e:
             out = {}

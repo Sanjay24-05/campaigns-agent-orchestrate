@@ -21,8 +21,8 @@
    "tokens": 163433
   },
   "ollama|qwen2.5:7b": {
-   "requests": 297,
-   "tokens": 765295
+   "requests": 352,
+   "tokens": 846989
   }
  }
 }

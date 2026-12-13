@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_75 has a lower cost per outcome (6.33) compared to ad_76, but the structured metrics show both ad_75 and ad_76 have a cost_per_outcome o"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 391, "tokens_out": 81, "latency_ms": 2214}}

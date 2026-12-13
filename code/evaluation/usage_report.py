@@ -53,12 +53,23 @@ def main(n_requests: int = 500, run_id: str | None = None) -> int:
     if mt.exists():
         for i, ln in enumerate(mt.read_text(encoding="utf-8").splitlines()):
             m = json.loads(ln)
+            if m.get("step") == "ocr" or not m.get("model"):
+                continue  # local OCR lines: no model call
             add("media", {"prompt_hash": f"media-{i}", **m})
-    ju = HERE / "judge_usage.json"
-    judge = json.loads(ju.read_text(encoding="utf-8")) if ju.exists() else []
-    for i, u in enumerate(judge):
-        add("judge (evaluator)", {"prompt_hash": f"judge-{i}", **u})
+    # Judge: per-case cache files carry that case's share of its batch call; one batch = one latency value.
+    groups = defaultdict(lambda: {"tokens_in": 0, "tokens_out": 0})
+    for f in (HERE / "judge_cache").glob("case_*.json"):
+        u = json.loads(f.read_text(encoding="utf-8")).get("usage") or {}
+        g = groups[(u.get("provider"), u.get("model"), u.get("latency_ms"))]
+        g["tokens_in"] += u.get("tokens_in", 0)
+        g["tokens_out"] += u.get("tokens_out", 0)
+    for i, ((prov, model, _), g) in enumerate(sorted(groups.items(), key=str)):
+        if not model:
+            continue
+        add("judge (evaluator)", {"prompt_hash": f"judge-{i}", "provider": prov, "model": model, **g})
 
+    lp = CODE / "cache" / "quota_usage.json"
+    ledger = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
     agg = defaultdict(lambda: {"calls": 0, "in": 0, "out": 0})
     for h, c in calls.items():
         for key in ((step_of[h], c["provider"], c["model"]), ("ALL", c["provider"], c["model"])):
@@ -80,12 +91,12 @@ def main(n_requests: int = 500, run_id: str | None = None) -> int:
          "The list-price-equivalent column uses public pay-as-you-go prices for reference only.", "",
          "## Per model", "", "| provider | model | calls | input tokens | output tokens | total tokens | list-price equiv. USD |",
          "|---|---|---|---|---|---|---|"]
-    for k, v in sorted(agg.items()):
+    for k, v in sorted(agg.items(), key=lambda kv: tuple(str(x) for x in kv[0])):
         if k[0] == "ALL":
             L.append(f"| {k[1]} | {k[2]} | {v['calls']} | {v['in']:,} | {v['out']:,} | {v['in'] + v['out']:,} | {eq(k[2], v['in'], v['out']):.4f} |")
     L += [f"| **total** | | **{tot_calls}** | **{tot_in:,}** | **{tot_out:,}** | **{tot_in + tot_out:,}** | **{eq_total:.4f}** |", "",
           "## Per pipeline step", "", "| step | provider | model | calls | input | output |", "|---|---|---|---|---|---|"]
-    for k, v in sorted(agg.items()):
+    for k, v in sorted(agg.items(), key=lambda kv: tuple(str(x) for x in kv[0])):
         if k[0] != "ALL":
             L.append(f"| {k[0]} | {k[1]} | {k[2]} | {v['calls']} | {v['in']:,} | {v['out']:,} |")
     L += ["", "## Averages", "",
@@ -93,8 +104,17 @@ def main(n_requests: int = 500, run_id: str | None = None) -> int:
           f"- Average tokens per request: {(tot_in + tot_out) / n_requests:,.1f}; calls per request: {tot_calls / n_requests:.2f}.",
           f"- Estimated total cost: $0.00 actual; list-price equivalent ${eq_total:.4f}.",
           f"- Estimated cost per request: $0.00 actual; list-price equivalent ${eq_total / n_requests:.6f}.", "",
+          "## All attempts today (client quota ledger)", "",
+          "The tables above count the calls whose outputs the submitted run uses. The client's own ledger "
+          "(`code/cache/quota_usage.json`, every request it sent, including superseded writer passes, retries and "
+          "refused requests) shows the full spend:", "",
+          "| provider | model | requests | tokens (estimated in + actual out) |", "|---|---|---|---|",
+          *[f"| {k.split('|')[0]} | {k.split('|')[1]} | {v.get('requests', 0)} | {v.get('tokens', 0):,} |"
+            for day in sorted(ledger) for k, v in sorted(ledger[day].items()) if v.get("requests")],
+          "", "The ledger covers the agent's client; the evaluator's judge calls are counted from `evaluation/judge_cache/`. "
+          "OCR (`campaign_agent/ocr.py`, RapidOCR on CPU, 28 videos) makes no model-API calls and is not counted as tokens.", "",
           "## Notes", "",
-          "- Batched calls (parse 5 cases, writer 5, clearance 3, media 5–6 assets, judge 10) are counted once.",
+          "- Batched calls (parse 5 cases, writer 1–5, clearance 1–3, media 5–6 assets, judge 10) are counted once.",
           "- Reruns replay the prompt-hash cache in `code/cache/llm/` at $0; tokens above are the original live counts.",
           f"- Fallthrough attempts (429s, validation failures, unreachable providers): {len(failed)}; their token use is "
           "included only when the provider returned a response (validation failures).",

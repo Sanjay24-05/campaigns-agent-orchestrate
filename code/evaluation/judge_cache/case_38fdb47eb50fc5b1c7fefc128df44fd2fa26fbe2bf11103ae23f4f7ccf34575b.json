@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the remaining $30 is unallocated because ad_98 in scope_655 has a seven_day_uninstall_rate of 7.91% which is below the 10% limit, implying "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 85, "latency_ms": 2575}}

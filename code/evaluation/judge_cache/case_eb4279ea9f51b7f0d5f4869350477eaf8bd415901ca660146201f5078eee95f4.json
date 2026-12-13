@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that Ad_41 is 'left unallocated', but the structured fields show an allocation of $89 to ad_41. Additionally, the rationale claims Ad_41's "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 85, "latency_ms": 2575}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale concludes that 'ad_173 will go live', but the structured allocations show that ad_92 is funded with the full budget of 125, and ad_173 is not allo"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 391, "tokens_out": 81, "latency_ms": 2214}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states Ad_34 is not funded due to 'lack of creative clearance verification', but the structured fields show no findings or status indicating this "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 352, "tokens_out": 90, "latency_ms": 2377}}

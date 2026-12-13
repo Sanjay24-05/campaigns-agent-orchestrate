@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims that neither ad meets the secondary limit of an install eligibility rejection rate of 5%, but the structured metrics show both ad_63 (1.67%"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 344, "tokens_out": 31, "latency_ms": 1527}}

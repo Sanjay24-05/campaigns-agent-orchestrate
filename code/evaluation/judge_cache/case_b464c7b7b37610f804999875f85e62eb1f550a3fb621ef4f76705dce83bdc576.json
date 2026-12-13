@@ -1,0 +1,1 @@
+{"issues": ["The findings claim ad_156 has a cost per outcome of $3.47, but the structured metrics show ad_156's cost per outcome is $8.74.", "The rationale claims ad_156 has an eligible_fold8_return_rate of 8.55%, but the structured metrics show it is 8.0%."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 43, "latency_ms": 1429}}

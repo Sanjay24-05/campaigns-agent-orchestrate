@@ -1,0 +1,38 @@
+[
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 4207,
+  "tokens_out": 859,
+  "latency_ms": 2575,
+  "cache_hit": false,
+  "cases": 10
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 3914,
+  "tokens_out": 810,
+  "latency_ms": 2214,
+  "cache_hit": false,
+  "cases": 10
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 3523,
+  "tokens_out": 900,
+  "latency_ms": 2377,
+  "cache_hit": false,
+  "cases": 10
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 4203,
+  "tokens_out": 436,
+  "latency_ms": 1429,
+  "cache_hit": false,
+  "cases": 10
+ }
+]

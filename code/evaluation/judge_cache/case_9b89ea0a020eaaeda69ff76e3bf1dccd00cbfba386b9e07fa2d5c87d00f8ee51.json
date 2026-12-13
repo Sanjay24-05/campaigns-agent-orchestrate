@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the remaining $119 is unallocated due to the secondary limit of 12% not being met by ad_05. However, ad_05 in scope_288 has a kit_eligibili"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 85, "latency_ms": 2575}}

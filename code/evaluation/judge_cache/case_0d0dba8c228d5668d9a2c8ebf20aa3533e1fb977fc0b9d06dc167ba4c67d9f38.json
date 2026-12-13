@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_09 offers a higher signed contribution of $22 compared to $25 for ad_11, which is logically contradictory (22 is not higher than 25) and"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 420, "tokens_out": 85, "latency_ms": 2575}}

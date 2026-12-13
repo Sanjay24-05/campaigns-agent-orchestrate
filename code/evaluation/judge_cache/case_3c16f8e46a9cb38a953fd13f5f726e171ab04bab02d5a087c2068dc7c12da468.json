@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Since the better sales result cannot ship, ad_01 will go live', which is logically inconsistent because ad_01 is the one with the better ("], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 391, "tokens_out": 81, "latency_ms": 2214}}
