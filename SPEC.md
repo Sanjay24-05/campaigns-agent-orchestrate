@@ -15,7 +15,36 @@ scored traces in `code.zip`, `log.txt` + `agent-trace.zip`.
 
 LLM budget: **$0** (free tiers + local Ollama). Deterministic fallback always yields 500 valid rows.
 
-## 2. Pipeline (fixed workflow, not an autonomous agent)
+## 2. Agent design: tool-using agent with guardrails
+
+A **tool-using agent with guardrails**. For each request the agent runs an orchestrated loop over typed tools:
+the LLM *interprets* (which question family it is, which rule slots and report overrides apply, whether a creative
+meets a placement requirement) and *writes* (rationale, comparison findings, test design, creative suggestion);
+deterministic tools retrieve and inspect the evidence, and code owns every number and constraint. The step order is
+fixed; what each step does is steered by the LLM's reading of the request. Guardrails sit between the LLM and the
+output: grounding checks on everything the LLM extracts, verbatim-quote checks on clearance verdicts, number and
+reference checks on everything it writes, and a verifier that loops back (retry, escalate, or fall back to code
+templates) before a row is emitted.
+
+| Tool (code) | What it does |
+| --- | --- |
+| `Dataset` queries (`data.py`) | case scopes, deliveries, outcome/secondary reports, ad limits, A/B arms, video segments, briefs |
+| `EvidenceBuilder.pick_outcome / pick_secondary / pair` | latest report by `as_of`, pending/post-cutoff/flagged tags, pooling |
+| `ad_cap_for`, `current_shared_caps`, `signed_value` | limit rows in force at the cutoff, priced capacity, signed values |
+| `media_desc`, `ad_sheet` | inspect a creative: copy, CTA, Gemini description and OCR text with timestamps |
+| `build_plan` (`allocate.py`) | eligibility, ranking per objective, caps, cents-exact allocation, full-budget blocks |
+| `feasibility` (`testplan.py`) | proposed-test cost, budget fit, recipient supply, result date |
+| `analyzed_comparisons`, `best_segment`, `peer_info` | completed A/B arms recomputed, segment CTA rates, peer comparability |
+| `verify_row` (`verify.py`) | eligibility, caps, budget reconciliation, cited IDs, creative references |
+
+| LLM role | Guardrail |
+| --- | --- |
+| Interpret the request: family, rule slots, report overrides | numbers/dates must appear in the text, IDs must belong to the case, family must be in the enum; else retry/escalate/default + flag |
+| Label free-text report definitions and limit reasons (offline, reviewed) | masked + deduped strings; labels only restrict, never widen evidence |
+| Judge creative clearance | verdict needs a verbatim quote from the ad's copy, CTA or media text; unverified verdicts follow rule CLEAR |
+| Write reasoning and creative text | written from a fact sheet; every number must match the facts, references must be checkable, stale or malformed text falls back to a template |
+
+Per-request flow:
 
 ```
 request ─► [1 PARSE  LLM]  family + shared slots  ─► grounding check (code) ─► retry once / escalate / defaults+flag
