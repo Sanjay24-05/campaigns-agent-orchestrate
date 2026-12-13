@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 import threading
 import json
 import time
@@ -56,6 +57,8 @@ CHAINS = {
 class LLMError(Exception):
     pass
 
+
+EXHAUSTED: set[tuple[str, str]] = set()  # models that hit a daily cap in this process
 
 @dataclass
 class LLMResult:
@@ -120,6 +123,17 @@ class Quota:
 
     def record(self, p, m, tokens: int) -> None:
         with self.lock:
+            try:  # merge with other processes' counts before writing
+                disk = json.loads(self.path.read_text(encoding="utf-8")) if self.path.exists() else {}
+                mine = self.data.get(_today(), {})
+                theirs = disk.get(_today(), {})
+                for k, v in theirs.items():
+                    cur = mine.setdefault(k, {"requests": 0, "tokens": 0})
+                    cur["requests"] = max(cur["requests"], v["requests"])
+                    cur["tokens"] = max(cur["tokens"], v["tokens"])
+                self.data[_today()] = mine
+            except (OSError, ValueError):
+                pass
             b = self._bucket(p, m)
             b["requests"] += 1
             b["tokens"] += tokens
@@ -157,7 +171,7 @@ def _call_openai(provider, model, messages, schema, max_tokens):
     if not key:
         raise LLMError(f"no key for {provider}")
     if "qwen3" in model:  # Groq counts max_tokens toward its per-request size check on this model
-        max_tokens = min(max_tokens, 1100)
+        max_tokens = min(max_tokens, 950)  # qwen3.8 on_demand: 1000 output tokens per minute
     body = {"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}
     if provider != "gemini":  # Gemini's OpenAI endpoint rejects `seed`
         body["seed"] = 42
@@ -229,6 +243,8 @@ def call_one(provider: str, model: str, messages: list[dict], schema: dict | Non
         return LLMResult(c["data"], c["text"], provider, model, c["tokens_in"], c["tokens_out"],
                          c["latency_ms"], True, h, [])
     est = _est_tokens(messages, max_tokens)
+    if (provider, model) in EXHAUSTED:
+        raise LLMError("model exhausted for today (daily cap hit)")
     if not QUOTA.allows(provider, model, est):
         raise LLMError("daily quota guard")
     QUOTA.pace(provider, model, est)
@@ -284,6 +300,9 @@ def call_chain(step: str, messages: list[dict], schema: dict | None = None, max_
             except LLMError as e:
                 msg = str(e)
                 attempts.append({"provider": p, "model": m, "error": msg[:200]})
+                if "429" in msg and re.search(r"per day|\(TPD\)|\(RPD\)", msg):
+                    EXHAUSTED.add((p, m))
+                    break
                 if "429" in msg and "too large" not in msg and retry < 2:
                     time.sleep(8 * (retry + 1))
                     continue

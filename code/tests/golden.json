@@ -1,0 +1,16 @@
+{
+ "_status": "Drafted by Claude 2026-12-13 from raw evidence; PENDING participant verification (SPEC R1-Q8).",
+ "case_118": {"family": "commit_min_outcomes", "allocations": [["ad_38", "scope_376", 77]], "unallocated": 78,
+   "why": "min 8 confirmed outcomes: ad_38 has 10 (CPO 10.39, invalid-estimate 5.49% <= 8) capped by signed ad-limit_81 $77; ad_37 outcome pending; null scope cap."},
+ "case_116": {"family": "creative_next_dollar", "allocations": [["ad_72", "scope_373", 150]], "unallocated": 0,
+   "why": "null scope cap, no ad limits: ad_72 Parbhani CPO 6.52 with invalid-code 10.00% <= 10 beats ad_71 Nashik CPO 9.78."},
+ "case_82": {"family": "shared_cap", "allocations": [["ad_135", "scope_1381", 72], ["ad_136", "scope_1382", 38]], "unallocated": 15,
+   "why": "shared cap version effective 2026-10-05 ($110) replaces $133; ad_135 to its $72 ad limit, ad_136 gets the remaining $38 of the shared cap."},
+ "case_59": {"family": "full_budget_blocks", "allocations": [["ad_101", "scope_340", 135]], "unallocated": 0,
+   "why": "projected outcomes floor(135*160/1024.2)=21 vs floor(135*220/1024.2)=28; net (9.20-0.55)*21-135=46.65 > (6.30-0.55)*28-135=26.00."},
+ "case_121": {"family": "test_slot_feasibility", "allocations": [["ad_92", "scope_319", 52], ["ad_93", "scope_320", 70]], "unallocated": 62,
+   "test": {"estimated_cost_usd": 60, "available_for_test_usd": 62, "fits_budget": true},
+   "why": "ad_93 fails 10% return limit in scope_319 (13.11%); ad_92 capped at $52; ad_93 fills scope_320 cap $70. Test 2x$27+$6=$60 <= $62."},
+ "case_189": {"family": "audited_floor", "allocations": [["ad_139", "scope_415", 130]], "unallocated": 0,
+   "why": "latest published audit for ad_140 (2026-11-12) is pending -> deferred; ad_139 audited 50/60=83.33% >= 82 funded."}
+}

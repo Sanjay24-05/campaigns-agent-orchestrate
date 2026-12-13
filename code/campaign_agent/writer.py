@@ -131,6 +131,9 @@ Rules:
 Return {"cases":[...]} with one object per case_id."""
 
 
+FORCE_CHAIN: list[tuple[str, str]] | None = None
+
+
 def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
     msgs = [{"role": "system", "content": SYSTEM},
             {"role": "user", "content": "\n\n".join("FACTS " + json.dumps(f, ensure_ascii=False, separators=(",", ":"))
@@ -146,7 +149,8 @@ def write_batch(fs: list[dict], rot: int) -> tuple[dict, object]:
         bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
         return f"empty rationale {bad}" if bad else None
 
-    r = call_chain("write", msgs, SCHEMA, max_tokens=2200, validate=validate, chain=rotated("write", rot))
+    r = call_chain("write", msgs, SCHEMA, max_tokens=2200, validate=validate,
+                   chain=FORCE_CHAIN or rotated("write", rot))
     return {c["case_id"]: c for c in r.data["cases"]}, r
 
 
@@ -157,7 +161,12 @@ def main() -> int:
     ap.add_argument("--cases", default="")
     ap.add_argument("--batch", type=int, default=5)
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
+    ap.add_argument("--shard", default="", help="i/n: process only cases whose index % n == i")
     a = ap.parse_args()
+    global FORCE_CHAIN
+    if a.local:
+        FORCE_CHAIN = [("ollama", "qwen2.5:7b")]
     sys.path.insert(0, str(CODE_DIR))
     from main import load_ctx
     ds = Dataset.load(CODE_DIR.parent / "dataset")
@@ -167,6 +176,9 @@ def main() -> int:
         reqs = [r for r in reqs if r["case_id"] in set(a.cases.split(","))]
     if a.limit:
         reqs = reqs[:a.limit]
+    if a.shard:
+        i, n = map(int, a.shard.split("/"))
+        reqs = [r for k, r in enumerate(reqs) if k % n == i]
     store = json.loads(WRITER_FILE.read_text(encoding="utf-8")) if WRITER_FILE.exists() else {}
     todo = [r for r in reqs if r["case_id"] not in store]
     lock = threading.Lock()
@@ -191,6 +203,12 @@ def main() -> int:
             out = {}
             print(f"batch {i} failed: {str(e)[:200]}", file=sys.stderr)
         with lock:
+            if WRITER_FILE.exists():
+                try:
+                    disk = json.loads(WRITER_FILE.read_text(encoding="utf-8"))
+                    store.update({k: v for k, v in disk.items() if k not in store})
+                except ValueError:
+                    pass
             store.update(out)
             stats["ok"] += len(out)
             stats["failed"] += len(chunk) - len(out)
