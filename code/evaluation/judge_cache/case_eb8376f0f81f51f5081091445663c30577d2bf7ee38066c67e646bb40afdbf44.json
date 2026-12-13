@@ -1,0 +1,1 @@
+{"issues": ["Narrative references ad_136 and its cost per outcome, yet ad_136 is not allocated in the budget. The structured fields show ad_136 metrics but no allocation, co"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 415, "tokens_out": 94, "latency_ms": 1834}}

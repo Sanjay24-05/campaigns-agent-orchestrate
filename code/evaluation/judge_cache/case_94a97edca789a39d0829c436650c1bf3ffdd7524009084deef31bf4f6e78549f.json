@@ -1,0 +1,1 @@
+{"issues": ["Narrative states the secondary limit of coastal_collection_return_rate <= 8% is not currently met, yet the metrics show both ad_123 (5.13%) and ad_124 (4.17%) a"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 386, "tokens_out": 48, "latency_ms": 1489}}

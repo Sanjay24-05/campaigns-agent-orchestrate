@@ -1,0 +1,1 @@
+{"issues": ["The secondary metric `live_mode_misrouting_rate` for `ad_191` is `null` and marked as `pending`, which contradicts the statement that the metric must be confirm"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 458, "tokens_out": 37, "latency_ms": 6707}}

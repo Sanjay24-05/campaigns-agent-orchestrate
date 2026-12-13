@@ -1,0 +1,1 @@
+{"issues": ["The ad_93 is incorrectly allocated $62, as the total budget is $125 and only one ad is allocated. The correct allocation should be the entire budget to either a"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 398, "tokens_out": 31, "latency_ms": 12141}}

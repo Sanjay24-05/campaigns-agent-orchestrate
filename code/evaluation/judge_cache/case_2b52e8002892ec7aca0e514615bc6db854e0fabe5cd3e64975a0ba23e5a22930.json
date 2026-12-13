@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims the remaining $75 will be committed to ad_34 to fully utilize the budget, but the structured data already allocates $75 to ad_34 and lists $75 "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 386, "tokens_out": 48, "latency_ms": 1489}}

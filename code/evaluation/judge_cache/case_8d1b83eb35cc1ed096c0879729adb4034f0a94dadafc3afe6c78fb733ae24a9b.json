@@ -1,0 +1,1 @@
+{"issues": ["The ad_11 is incorrectly allocated the full $125, while ad_09 is excluded. The budget should be allocated to the ad that meets the objective and secondary limit"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 398, "tokens_out": 31, "latency_ms": 12141}}

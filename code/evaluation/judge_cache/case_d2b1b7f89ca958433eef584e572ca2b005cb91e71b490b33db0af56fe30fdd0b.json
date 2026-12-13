@@ -1,0 +1,1 @@
+{"issues": ["Narrative states ad_75 is left unallocated, yet the structured allocations include ad_75 with $69; the claim conflicts with the data."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

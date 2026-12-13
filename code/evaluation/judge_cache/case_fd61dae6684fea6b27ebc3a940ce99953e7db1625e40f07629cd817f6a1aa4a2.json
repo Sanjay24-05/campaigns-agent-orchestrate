@@ -1,0 +1,1 @@
+{"issues": ["Ad_23's secondary metric of 10.17% rejected eligible area claim rate fails to meet the limit of 8%"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 412, "tokens_out": 32, "latency_ms": 12316}}

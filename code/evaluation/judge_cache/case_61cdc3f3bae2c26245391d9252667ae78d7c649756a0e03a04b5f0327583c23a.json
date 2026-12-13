@@ -1,0 +1,1 @@
+{"issues": ["Ad_84 is unallocated due to its secondary metric (14.95%) exceeding the limit, but the narrative claims it is unallocated due to not satisfying the creative cle"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 429, "tokens_out": 26, "latency_ms": 11197}}

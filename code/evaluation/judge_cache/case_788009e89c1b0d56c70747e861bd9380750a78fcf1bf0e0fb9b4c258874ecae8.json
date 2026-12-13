@@ -1,0 +1,1 @@
+{"issues": ["Narrative references cost per outcome (CPO) values for ad_51 and ad_50, but the structured metrics provide net_value_per_dollar instead; the narrative\u2019s CPO com"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

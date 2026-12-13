@@ -1,0 +1,1 @@
+{"issues": ["Ad_45 is not listed in the allocations but is included in the metrics and violates the secondary limit."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 420, "tokens_out": 30, "latency_ms": 11906}}

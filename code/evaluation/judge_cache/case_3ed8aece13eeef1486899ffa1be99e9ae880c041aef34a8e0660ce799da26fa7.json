@@ -1,0 +1,1 @@
+{"issues": ["The ad_11 is incorrectly allocated $62 in 'scope_980' and $35 in 'scope_981', while the total budget is $125. The correct allocation should be the entire budget"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 398, "tokens_out": 31, "latency_ms": 12141}}

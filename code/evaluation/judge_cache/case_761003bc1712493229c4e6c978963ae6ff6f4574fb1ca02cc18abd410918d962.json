@@ -1,0 +1,1 @@
+{"issues": ["Ad_12's seven_day_uninstall_rate is 12.07%, which does not meet the limit of 10%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}

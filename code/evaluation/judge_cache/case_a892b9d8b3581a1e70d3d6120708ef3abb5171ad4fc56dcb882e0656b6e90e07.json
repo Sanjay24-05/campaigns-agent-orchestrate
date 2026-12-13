@@ -1,0 +1,1 @@
+{"issues": ["The ad 'ad_54' is not funded due to a higher CPO of $2.84 and a secondary metric of 77.5%, which fails the limit. However, the structured fields show that 'ad_5"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 411, "tokens_out": 38, "latency_ms": 13685}}

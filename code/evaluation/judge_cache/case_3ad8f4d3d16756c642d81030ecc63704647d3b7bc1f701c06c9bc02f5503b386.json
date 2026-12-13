@@ -1,0 +1,1 @@
+{"issues": ["Narrative says ad_42 with a lower return rate of 6.25% is not funded, but the structured allocations include ad_42 with $35; the claim contradicts the allocatio"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

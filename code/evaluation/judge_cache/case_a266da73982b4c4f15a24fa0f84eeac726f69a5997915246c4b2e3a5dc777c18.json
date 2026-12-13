@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that $89 is unallocated because ad_41 did not meet the secondary limit, but the metrics show ad_41 meets the limit and the allocations list"], "usage": {"provider": "groq", "model": "openai/gpt-oss-120b", "tokens_in": 387, "tokens_out": 71, "latency_ms": 2411}}

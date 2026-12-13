@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_51 does not meet the CPO limit, yet no CPO metric is provided and ad_51 is not funded; the claim is unsupported by the structured data."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

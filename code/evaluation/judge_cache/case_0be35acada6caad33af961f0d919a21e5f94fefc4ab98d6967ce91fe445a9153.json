@@ -1,0 +1,1 @@
+{"issues": ["Ad_75's secondary metric, dealer_no_show_rate, is 33.33%, which does not meet the limit of 18%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}

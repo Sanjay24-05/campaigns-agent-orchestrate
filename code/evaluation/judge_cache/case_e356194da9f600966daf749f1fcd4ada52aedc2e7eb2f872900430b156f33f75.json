@@ -1,0 +1,1 @@
+{"issues": ["Both ads did not meet the primary cost per outcome limit, but this is not reflected in the structured fields."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}

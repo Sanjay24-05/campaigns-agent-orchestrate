@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims the peer ad (ad_113) did not meet benchmark criteria for comparison due to failing the goal check, but the metrics show ad_113 meets the second"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 390, "tokens_out": 105, "latency_ms": 1813}}

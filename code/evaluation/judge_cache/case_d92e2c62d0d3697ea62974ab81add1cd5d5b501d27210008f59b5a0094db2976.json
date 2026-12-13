@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_128 has a lower cost per outcome than ad_127, but the metrics show ad_128\u2019s CPO ($7.66) is higher than ad_127\u2019s ($4.98); the statement is co"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

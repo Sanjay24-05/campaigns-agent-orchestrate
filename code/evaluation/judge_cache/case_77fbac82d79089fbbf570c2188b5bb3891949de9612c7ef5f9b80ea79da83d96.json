@@ -1,0 +1,1 @@
+{"issues": ["Narrative states ad_114 has a lower cost per outcome (CPO) of $9.40 compared to ad_113\u2019s $6.08, yet the structured metrics show ad_113\u2019s CPO is $6.08 and ad_114"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 414, "tokens_out": 49, "latency_ms": 1303}}

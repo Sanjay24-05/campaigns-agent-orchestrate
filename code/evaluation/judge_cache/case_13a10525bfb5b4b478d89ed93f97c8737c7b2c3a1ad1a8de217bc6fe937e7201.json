@@ -1,0 +1,1 @@
+{"issues": ["Narrative says ad_201 is the only unallocated budget, but the structured data shows the entire $150 budget is unallocated and ad_201 is not funded; the claim is"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

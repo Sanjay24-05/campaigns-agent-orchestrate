@@ -334,6 +334,8 @@ at 17:00 is stopped; unfinished cases ship with template text (logged per case i
 
 ## 13. Changelog
 
+- 2026-12-13 16:47 IST — **Submitted run** `20261213T105450Z-3827da`: 500 rows, 0 verifier failures, format OK, samples 37/37, golden 6/6. Evaluator 400 PASS / 100 WARN / 0 FAIL (all WARN are Reasoning: LLM-judge notes or test-wording heuristics); LLM judge covered 388/500 cases before Groq qwen's daily tokens ran out. 128 rows carry a creative recommendation (asked-for cases only). 7 rationales use template text (ungrounded numbers after one retry); creative references code-chosen in 92 rows (logged `write:creative_ref`).
+
 - 2026-12-13 — Final-run fixes: creative recommendations only when asked and required from the writer in those 152 cases (147 were missing); one verifier-feedback retry for rationales with ungrounded numbers; CLEAR rule now needs a verified quote for a 'fails' verdict; video re-clearance (20 cases) after OCR; judge has a time budget and reports its coverage.
 
 - 2026-12-13 — §3.10 creative rules enforced in code: writer schema gains `reference`/`source_id` and nullable ad id; `peer_info` comparability check in writer facts (peer cases only); new-creative flag; `creative_rec` verifies references and falls back; verifier requires reference + evidence ref. Judge chain ends in Ollama. Writers restarted (two local workers + a Groq-first worker ending in Ollama).

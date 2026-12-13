@@ -1,0 +1,1 @@
+{"issues": ["Narrative refers to a cost per outcome (CPO) of $7.03 for ad_124, but the objective is net_value and the metric provided is net_value_per_dollar. The narrative "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 390, "tokens_out": 105, "latency_ms": 1813}}

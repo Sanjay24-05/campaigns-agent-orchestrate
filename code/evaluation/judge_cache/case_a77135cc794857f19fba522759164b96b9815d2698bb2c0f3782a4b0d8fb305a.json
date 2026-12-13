@@ -1,0 +1,1 @@
+{"issues": ["Narrative states ad_05 exceeded the secondary limit with a 9.62% rejection rate, but the metric indicates it meets the <=12% limit (meets_limit:true)."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 390, "tokens_out": 105, "latency_ms": 1813}}

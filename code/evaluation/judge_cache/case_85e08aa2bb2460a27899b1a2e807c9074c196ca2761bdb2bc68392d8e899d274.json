@@ -1,0 +1,1 @@
+{"issues": ["The ad_45 secondary metric, eligible_fold8_return_rate, is confirmed to be 15%, which fails the <= 10% limit."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 433, "tokens_out": 28, "latency_ms": 11722}}

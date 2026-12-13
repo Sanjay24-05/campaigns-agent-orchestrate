@@ -1,0 +1,1 @@
+{"issues": ["Narrative states ad_34 was excluded due to creative clearance issues, but the structured metrics include ad_34, implying it was considered; this contradicts the"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 421, "tokens_out": 79, "latency_ms": 2441}}

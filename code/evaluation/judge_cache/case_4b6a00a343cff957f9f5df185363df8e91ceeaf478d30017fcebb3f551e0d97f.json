@@ -1,0 +1,1 @@
+{"issues": ["Narrative asserts the secondary limit is not applicable because both ads have no unverified outcomes, but the metrics provide secondary values (7.28% and 8.14%)"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 390, "tokens_out": 105, "latency_ms": 1813}}
