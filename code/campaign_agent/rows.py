@@ -45,7 +45,7 @@ def decision_metrics(plan: Plan, req: dict) -> list[dict]:
             "primary": {"name": pname, "value": pval, "unit": punit, "status": p_status},
             "secondary": {"name": req["secondary_metric"], "value": sval, "unit": "percent", "status": s_status,
                           "operator": op, "limit": num(lim),
-                          "meets_limit": meets(ev.sec_rate, op, lim) if s_status == "confirmed" else None},
+                          "meets_limit": meets(ev.sec_frac, op, req["secondary_limit_pct"]) if s_status == "confirmed" else None},
         }
         if c.projection:
             e["projection"] = c.projection
@@ -90,13 +90,15 @@ def analyzed_comparisons(ds: Dataset, plan: Plan, req: dict) -> list[dict]:
                     den += s.report["denominator"]
                 else:
                     sec_pend = True
-            rate = 100 * num_ / den if den and not sec_pend else None
+            from fractions import Fraction
+            rate_f = Fraction(100 * num_, den) if den and not sec_pend else None
+            rate = float(rate_f) if rate_f is not None else None
             arm_res.append({
                 "arm_id": a, "deliveries": dels, "ad_ids": sorted({ds.deliveries[d]["ad_id"] for d in dels}, key=id_num),
                 "spend_usd": round2(spend), "qualifying_outcomes": None if pend else outc,
                 "cost_per_outcome": round2(spend / outc) if outc and not pend else None,
                 "secondary_rate_pct": round2(rate),
-                "meets_limit": meets(rate, op, lim) if rate is not None else None,
+                "meets_limit": meets(rate_f, op, req["secondary_limit_pct"]) if rate_f is not None else None,
                 "pending_deliveries": pend,
             })
         parts = []

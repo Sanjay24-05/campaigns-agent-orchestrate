@@ -50,6 +50,14 @@ class PairEvidence:
         return self.spend / self.outcomes
 
     @property
+    def sec_frac(self):
+        """Exact secondary rate in percent as a Fraction (for limit checks)."""
+        from fractions import Fraction
+        if self.sec_num is None or not self.sec_den:
+            return None
+        return Fraction(100 * self.sec_num, self.sec_den)
+
+    @property
     def sec_rate(self) -> float | None:
         if self.sec_num is None or not self.sec_den:
             return None
@@ -163,10 +171,14 @@ class EvidenceBuilder:
         return pe
 
 
-def meets(value: float | None, op: str, limit: float) -> bool | None:
+def meets(value, op: str, limit) -> bool | None:
+    """Exact limit check. `value` should be a Fraction (e.g. 100*num/den); floats are converted via their
+    decimal string, and the limit via its string form, so 60/600 = 10% passes `<= 10` exactly."""
+    from fractions import Fraction
     if value is None:
         return None
-    v, l = round(value, 6), limit
+    v = value if isinstance(value, Fraction) else Fraction(str(value))
+    l = Fraction(str(limit))
     return {"<=": v <= l, "<": v < l, ">=": v >= l, ">": v > l}.get(op.strip(), None)
 
 

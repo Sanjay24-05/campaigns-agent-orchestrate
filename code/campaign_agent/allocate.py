@@ -63,7 +63,10 @@ def ad_cap_for(ds: Dataset, scope_id: str, ad_id: str, as_of: str, ev: PairEvide
         caps.append(chosen["max_spend_usd"])
     if chosen["remaining_capacity"] is not None:
         if ev.outcomes:
-            caps.append(chosen["remaining_capacity"] * ev.spend / ev.outcomes)
+            from decimal import ROUND_DOWN, Decimal
+            dollars = (Decimal(chosen["remaining_capacity"]) * Decimal(str(ev.spend)) / Decimal(ev.outcomes)) \
+                .quantize(Decimal("0.01"), rounding=ROUND_DOWN)
+            caps.append(float(dollars))
         else:
             caps.append(0.0)
             flags.append(f"{chosen['limit_id']} capacity cannot be priced: zero historical outcomes")
@@ -150,7 +153,7 @@ def build_plan(ds: Dataset, req: dict, slots: dict | None = None,
                 c.excluded_reason = f"primary outcome {ev.outcome_status} at cutoff"
             elif ev.sec_status != "confirmed":
                 c.excluded_reason = f"secondary {req['secondary_metric']} {ev.sec_status} at cutoff"
-            elif not meets(ev.sec_rate, op, limit):
+            elif not meets(ev.sec_frac, op, req["secondary_limit_pct"]):
                 c.excluded_reason = f"secondary {ev.sec_rate:.2f}% fails {op} {limit:g}%"
             elif min_out is not None and (ev.outcomes or 0) < int(min_out):
                 c.excluded_reason = f"{ev.outcomes} confirmed outcomes below required minimum {int(min_out)}"
@@ -235,8 +238,10 @@ def _plan_blocks(cands, req, slots, budget, scope_caps, inel) -> Plan:
         if val is None or not c.ev.outcomes or c.ev.spend <= 0:
             c.excluded_reason = "block cannot be valued (no signed value or no settled history)"
             continue
-        proj = math.floor(price * c.ev.outcomes / c.ev.spend + 1e-9)
-        net = round((float(val) - inc) * proj - price, 2)
+        from decimal import Decimal
+        D = lambda x: Decimal(str(x))  # noqa: E731
+        proj = int((D(price) * c.ev.outcomes / D(c.ev.spend)).to_integral_value(rounding="ROUND_FLOOR"))
+        net = float(((D(val) - D(inc)) * proj - D(price)).quantize(Decimal("0.01")))
         c.projection = {"price": price, "projected_outcomes": proj, "value_per_outcome": float(val),
                         "incentive": inc, "projected_net_value": net}
         if price > budget + 1e-9:

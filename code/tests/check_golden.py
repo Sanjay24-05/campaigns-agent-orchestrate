@@ -18,9 +18,25 @@ for cid, g in G.items():
     p = build_plan(ds, r, sl, ctx.get("def_labels"), ctx.get("reason_labels"), ctx.get("clearance", {}).get(cid))
     got = sorted([a["ad_variant_id"], a["scope"]["scope_id"], float(a["allocation_usd"])] for a in p.allocations)
     good = got == sorted([a, s, float(v)] for a, s, v in g["allocations"]) and abs(float(p.unallocated) - g["unallocated"]) < 0.01
+    by = {f"{c.ev.ad_id}/{c.ev.scope_id}": c for c in p.candidates}
+    from campaign_agent.evidence import meets
+    for kind, exp in (g.get("checks") or {}).items():
+        for key, want in exp.items():
+            c = by.get(key)
+            have = None if c is None else {
+                "outcome_reports": c.ev.outcome_reports, "secondary_reports": c.ev.secondary_reports,
+                "outcomes": c.ev.outcomes, "secondary_counts": [c.ev.sec_num, c.ev.sec_den],
+                "projected_outcomes": (c.projection or {}).get("projected_outcomes"),
+                "meets_limit": meets(c.ev.sec_frac, r["secondary_operator"], r["secondary_limit_pct"]),
+                "excluded": "pending" if c.excluded_reason and "pending" in c.excluded_reason else c.excluded_reason,
+            }[kind]
+            if have != want:
+                good = False
+                print(f"   {cid} {kind} {key}: want {want!r} got {have!r}")
     if "test" in g:
         f = feasibility(r, sl, p, ds.briefs.get(r["campaign_id"], ""))
         good = good and all(f.get(k) == v for k, v in g["test"].items())
+        good = good and all(k not in f for k in g.get("test_absent", []))
     ok += good
     print(("OK  " if good else "BAD ") + cid, g["family"], "" if good else f"got {got} {p.unallocated}")
 print(f"{ok}/{sum(1 for k in G if not k.startswith('_'))} golden ({G['_status'][:40]}...)")

@@ -15,6 +15,7 @@ import re
 import sqlite3
 import sys
 from collections import defaultdict
+from fractions import Fraction
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -90,13 +91,16 @@ class Raw:
             else:
                 sec_pending = True
         cpo = spend / outc if settled and outc else None
-        rate = 100 * num / den if den and not sec_pending else None
+        rate = Fraction(100 * num, den) if den and not sec_pending else None  # exact
         return {"deliveries": n, "spend": spend if settled else None, "outcomes": outc if settled else None,
                 "cpo": cpo, "rate": rate}
 
 
 def ok_limit(v, op, lim):
-    return {"<=": v <= lim + 1e-9, "<": v < lim, ">=": v >= lim - 1e-9, ">": v > lim}[op.strip()]
+    """Exact comparison: v is a Fraction (or a reported decimal), lim the request's limit string/number."""
+    v = v if isinstance(v, Fraction) else Fraction(str(v))
+    lim = Fraction(str(lim))
+    return {"<=": v <= lim, "<": v < lim, ">=": v >= lim, ">": v > lim}[op.strip()]
 
 
 def evaluate_case(raw: Raw, req: dict, row: dict, trace: list[dict] | None) -> dict:
@@ -143,7 +147,7 @@ def evaluate_case(raw: Raw, req: dict, row: dict, trace: list[dict] | None) -> d
     budget = float(req["budget_usd"])
     total = 0.0
     per_scope = defaultdict(float)
-    op, lim = req["secondary_operator"], float(req["secondary_limit_pct"])
+    op, lim = req["secondary_operator"], req["secondary_limit_pct"]
     for a in J["allocations_json"]:
         sid, ad, usd = a["scope"]["scope_id"], a["ad_variant_id"], float(a["allocation_usd"])
         total += usd
@@ -157,7 +161,7 @@ def evaluate_case(raw: Raw, req: dict, row: dict, trace: list[dict] | None) -> d
         if m["rate"] is None:
             dc.append(("FAIL", f"{ad}/{sid} funded without a settled {req['secondary_metric']}"))
         elif not ok_limit(m["rate"], op, lim):
-            dc.append(("FAIL", f"{ad}/{sid} funded with {m['rate']:.2f}% failing {op} {lim}%"))
+            dc.append(("FAIL", f"{ad}/{sid} funded with {float(m['rate']):.2f}% failing {op} {lim}%"))
         lims = [r for r in raw.limits[(sid, ad)] if r["effective_on"] <= req["as_of"] and r["reported_on"] <= req["as_of"]
                 and r["max_spend_usd"] is not None]
         if lims and usd > max(r["max_spend_usd"] for r in lims) + 0.005:
@@ -188,10 +192,10 @@ def evaluate_case(raw: Raw, req: dict, row: dict, trace: list[dict] | None) -> d
                 and p.get("value") is not None and abs(p["value"] - m["cpo"]) > 0.011:
             rs.append(("WARN", f"{ad}/{sid} CPO {p['value']} vs recomputed {m['cpo']:.2f}"))
         if s.get("status") == "confirmed" and m["rate"] is not None and s.get("value") is not None \
-                and abs(s["value"] - m["rate"]) > 0.011:
-            rs.append(("WARN", f"{ad}/{sid} secondary {s['value']} vs recomputed {m['rate']:.2f}"))
-        if s.get("status") == "confirmed" and s.get("value") is not None and s.get("meets_limit") is not None \
-                and s["meets_limit"] != ok_limit(s["value"], op, lim):
+                and abs(s["value"] - float(m["rate"])) > 0.011:
+            rs.append(("WARN", f"{ad}/{sid} secondary {s['value']} vs recomputed {float(m['rate']):.2f}"))
+        if s.get("status") == "confirmed" and s.get("meets_limit") is not None and m["rate"] is not None \
+                and s["meets_limit"] != ok_limit(m["rate"], op, lim):
             rs.append(("FAIL", f"{ad}/{sid} meets_limit inconsistent with value"))
         if s.get("status") in ("pending", "unavailable") and s.get("meets_limit") is not None:
             rs.append(("FAIL", f"{ad}/{sid} meets_limit set while secondary {s['status']}"))
