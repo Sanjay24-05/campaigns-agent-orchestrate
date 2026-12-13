@@ -203,6 +203,7 @@ No keys anywhere. `usage_report.md` generated from traces.
 - **Never:** LLM computes allocations or arithmetic; hardcode per-case answers; hand-edit output.csv; commit keys.
 - **Always:** as_of cutoff; cite source IDs; run verifier; append every turn to log.txt.
 - **Ask first:** output schema changes; evidence-rule changes.
+- **Git:** `upstream` = HackerRank repo (fetch-only, push disabled); `origin` = private participant repo. Commit after each build step, push after steps that pass verification. Before every push: `git grep -nE "gsk_|ghp_|github_pat_|AIza"` must return nothing. Keys only in `code/.env` (gitignored), read case-insensitively by `campaign_agent/config.py`.
 
 ## 10. Success criteria
 
@@ -239,6 +240,7 @@ Cut order: media VLM first, then LLM writer; keep the parser.
 | 2026-12-13 | R2-Q5 | One shared nullable slot schema + per-family required; added fees, per_day_basis, result_deadline, closed_scopes, language_requirement. |
 | 2026-12-13 | R2-Q6 | Element credit needs single diff + held-fixed delivery dims match + randomized; language arms check copy and scope language. |
 | 2026-12-13 | R2-Q7 | Use whatever small/flash models each console lists, for parse and write chains; record real limits. |
+| 2026-12-13 | GIT | Remote layout, commit/push cadence and pre-push secret check as in §9. |
 | 2026-12-13 | R2-Q8 | User installs Ollama via winget; pulls qwen2.5:7b and qwen2.5vl:7b start once `ollama --version` works. |
 
 ## 13. Changelog
