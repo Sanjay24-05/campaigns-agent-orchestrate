@@ -1,0 +1,736 @@
+{
+ "Approved local backup capacity.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Boston operations cleared up to <N> of additional spend for this placement and variant.": [
+  "cap",
+  "signed"
+ ],
+ "Both slots attach to this general PDF version and share the same US population rules. Start February <N> and allow two more days after delivery for confirmed download and failure reports. Standard costs <N> total, needs <N> assigned users per arm, has <N> available per arm in total, and delivers <N> per arm per day. Accelerated costs <N> total, needs <N> per arm, can deliver <N> per arm per day, and has <N> approved unique users per arm in total for the entire slot. The slots are mutually exclusive and the minimums apply to both arms. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.": [
+  "test_terms"
+ ],
+ "Both styles are expected after the next pickup delivery. Expand to the two-drink artwork after this revision is visible.": [
+  "next_window"
+ ],
+ "Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Current approved ceiling for this delivery line.": [
+  "cap",
+  "signed"
+ ],
+ "Current signed spend clearance for this placement.": [
+  "cap",
+  "signed"
+ ],
+ "Earlier provisional allocation limit.": [
+  "cap",
+  "provisional"
+ ],
+ "Earlier provisional booking quote. The signed quote supersedes it.": [
+  "provisional",
+  "superseded"
+ ],
+ "For the next Nashik placement, the only cleared render of the common storefront photo is the top <N> of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Motion inventory resumes at the next release. This later assignment replaces the caption-only placement.": [
+  "next_window",
+  "superseded"
+ ],
+ "Next allocation window after the current booking closes.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. Product support cleared the how-it-works placement only if viewers can see a Fold<N> screen explicitly labeled Quick Share.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The publisher has sold a maximum <N>-second video slot. The played portion must fit the slot and show the order-ahead message.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.": [
+  "next_window"
+ ],
+ "Next booking proposal. Different slot requirements after this report becomes visible. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.": [
+  "next_window"
+ ],
+ "Next release for Soundgear Clips stock in the eligible delivery zone.": [
+  "next_window"
+ ],
+ "Next release for approved colorway and sizes available to ship.": [
+  "next_window"
+ ],
+ "Next release for campaign delivery in eligible adult exercise areas.": [
+  "next_window"
+ ],
+ "Next release for compatible case models in serviceable pin codes.": [
+  "next_window"
+ ],
+ "Next release for eligible SKU units with a holiday pickup promise.": [
+  "next_window"
+ ],
+ "Next release for eligible dealer appointments by trim and market.": [
+  "next_window"
+ ],
+ "Next release for eligible first-order stock while drop is live.": [
+  "next_window"
+ ],
+ "Next release for featured multipacks in the local fulfillment window.": [
+  "next_window"
+ ],
+ "Next release for inventory for eligible Fold<N> switchers.": [
+  "next_window"
+ ],
+ "Next release for participating retailer stock for featured flavors.": [
+  "next_window"
+ ],
+ "Next release for participating store pickup slots.": [
+  "next_window"
+ ],
+ "Next release for playset SKU stock before the gift-delivery promise.": [
+  "next_window"
+ ],
+ "Next release for stock and contribution by Coastal Collection SKU.": [
+  "next_window"
+ ],
+ "Next release for supported trade-in devices before the price list changes.": [
+  "next_window"
+ ],
+ "Next release for verified response capacity for the assigned guide.": [
+  "next_window"
+ ],
+ "Next release for worker slots for the assigned tests and review exercise.": [
+  "next_window"
+ ],
+ "Next release for workspaces that can connect both assigned test channels.": [
+  "next_window"
+ ],
+ "Next roster refresh adds eight unique recipients per arm. It is too late to use as an approved quote at the current cutoff.": [
+  "superseded"
+ ],
+ "Next-cycle finance revision: contribution <N> before incentive. Not approved for the current booking.": [
+  "provisional"
+ ],
+ "Placement approval for this variant and segment.": [
+  "signed"
+ ],
+ "Preliminary art request was for a matcha comparison card, subject to pickup inventory.": [
+  "creative_restriction"
+ ],
+ "Preliminary inventory assumed a single in-hand tile.": [
+  "test_terms"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot.": [
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.": [
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. Product support cleared the how-it-works placement only if viewers can see a Fold<N> screen explicitly labeled Quick Share.": [
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot.": [
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The publisher has sold a maximum <N>-second video slot. The played portion must fit the slot and show the order-ahead message.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.": [
+  "creative_restriction",
+  "signed",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Preliminary slot spec superseded by the signed handoff. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.": [
+  "creative_restriction",
+  "superseded"
+ ],
+ "Provisional accelerated quote: <N> and <N> available per arm. The audience roster had not been deduplicated when this was quoted.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of Soundgear Clips stock in the eligible delivery zone.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of approved colorway and sizes available to ship.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of campaign delivery in eligible adult exercise areas.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of compatible case models in serviceable pin codes.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of eligible SKU units with a holiday pickup promise.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of eligible dealer appointments by trim and market.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of eligible first-order stock while drop is live.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of featured multipacks in the local fulfillment window.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of inventory for eligible Fold<N> switchers.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of participating retailer stock for featured flavors.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of participating store pickup slots.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of playset SKU stock before the gift-delivery promise.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of stock and contribution by Coastal Collection SKU.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of supported trade-in devices before the price list changes.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of verified response capacity for the assigned guide.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of worker slots for the assigned tests and review exercise.": [
+  "provisional"
+ ],
+ "Provisional allocation before review of workspaces that can connect both assigned test channels.": [
+  "provisional"
+ ],
+ "Provisional clearance before the placement review.": [
+  "provisional"
+ ],
+ "Revised placement clearance after the next inventory check.": [
+  "signed"
+ ],
+ "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.": [
+  "creative_restriction"
+ ],
+ "Signed Northeast rollout clearance for the workflow-led ad.": [
+  "signed"
+ ],
+ "Signed account finance terms for this full <N> booking. Contribution is <N> per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.": [
+  "signed"
+ ],
+ "Signed indivisible booking for the next flight: <N> total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.": [
+  "signed"
+ ],
+ "Signed placement clearance for the current rollout.": [
+  "signed"
+ ],
+ "Signed placement clearance for the current rollout. London talent clearance for the new overlay begins <DATE>. The existing booth cut remains approved for rollout. Media is <N> per arm with no setup charge. The slot takes <N> unique eligible people per arm, with <N> available per arm and room to assign <N> per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.": [
+  "signed"
+ ],
+ "Signed placement clearance for the current rollout. The separate New York test slot is January <N>. The agreed media floor is <N> for each arm and the experiment readout setup is <N> once. Each arm must book <N> distinct eligible recipients, with <N> available per arm in total and <N> assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold<N> screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum <N>-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.": [
+  "signed"
+ ],
+ "Talent clearance for the live booth returns at the later creative review.": [
+  "provisional"
+ ],
+ "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "The available stock supports only <N> of additional spend for this version in the scope.": [
+  "cap"
+ ],
+ "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.": [
+  "creative_restriction"
+ ],
+ "The cover slot is withdrawn in the next account review. Only the in-hand single tile is allowed after that revision.": [
+  "next_window"
+ ],
+ "The creative names the other market's parlour.": [
+  "creative_restriction"
+ ],
+ "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.": [
+  "creative_restriction"
+ ],
+ "The dealer calendar replaces the consideration page in the next schedule.": [
+  "next_window"
+ ],
+ "The dealer can support <N> of additional spend in this window.": [
+  "cap"
+ ],
+ "The dealer on this route has no remaining eligible appointments.": [
+  "cap"
+ ],
+ "The earlier pickup brief requested a single Da Hong Pao cup.": [
+  "creative_restriction"
+ ],
+ "The first quote was for the connected-provider demo slot with a direct demo action.": [
+  "signed"
+ ],
+ "The initial order called for a graphic-only creative for mute autoplay.": [
+  "creative_restriction",
+  "signed"
+ ],
+ "The initial request was for the live postal booth cut.": [
+  "signed"
+ ],
+ "The live talent placement switches to a graphic-only flight after the next handoff.": [
+  "next_window"
+ ],
+ "The mock-up initially used a swipe gallery followed by an in-hand photo.": [
+  "creative_restriction"
+ ],
+ "The next flight will be handed to demand capture. Require provider/model wording and Request a demo.": [
+  "provisional",
+  "test_terms"
+ ],
+ "The next pickup window restores the single-oolong slot once inventory is back.": [
+  "next_window"
+ ],
+ "The next placement is the swipe gallery. Keep its cover and in-hand photo in the supplied order.": [
+  "creative_restriction"
+ ],
+ "The next placement takes caption-only units. Use the same order-ahead offer and Install Now button.": [
+  "creative_restriction"
+ ],
+ "The next review adds an ownership awareness slot. The booking cap applies only after that review is effective.": [
+  "cap",
+  "next_window"
+ ],
+ "The next week adds the route consideration slot at a different cap.": [
+  "cap",
+  "next_window"
+ ],
+ "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.": [
+  "creative_restriction"
+ ],
+ "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.": [
+  "cap",
+  "creative_restriction"
+ ],
+ "The preliminary quote assumed a motion placement that would show the app selector.": [
+  "provisional"
+ ],
+ "The provisional layout was for the direct dealer calendar with an E-Tech artwork label.": [
+  "provisional"
+ ],
+ "The shared caption is enough during temporary text placement. Motion inventory is paused until the next review.": [
+  "next_window"
+ ],
+ "The unsigned version assumed a Learn More unit on the consideration page.": [
+  "provisional"
+ ],
+ "The working draft still describes the ownership-awareness Learn More placement.": [
+  "provisional"
+ ],
+ "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.": [
+  "creative_restriction"
+ ],
+ "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.": [
+  "creative_restriction"
+ ],
+ "Updated operations approval for Soundgear Clips stock in the eligible delivery zone. Availability is local and cannot be transferred.": [
+  "backup_capacity"
+ ],
+ "Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred.": [
+  "backup_capacity"
+ ],
+ "Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred.": [
+  "backup_capacity"
+ ],
+ "Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred.": [
+  "backup_capacity"
+ ],
+ "Updated operations approval for eligible SKU units with a holiday pickup promise. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for inventory for eligible Fold<N> switchers. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for playset SKU stock before the gift-delivery promise. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for stock and contribution by Coastal Collection SKU. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for supported trade-in devices before the price list changes. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for worker slots for the assigned tests and review exercise. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.": [
+  "backup_capacity",
+  "signed"
+ ],
+ "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.": [
+  "creative_restriction",
+  "signed"
+ ]
+}

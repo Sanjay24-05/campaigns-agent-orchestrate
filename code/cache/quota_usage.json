@@ -1,8 +1,8 @@
 {
  "2026-12-13": {
   "groq|openai/gpt-oss-20b": {
-   "requests": 1,
-   "tokens": 184
+   "requests": 20,
+   "tokens": 26569
   },
   "groq|qwen/qwen3.8-27b": {
    "requests": 1,

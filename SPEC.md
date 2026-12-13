@@ -253,6 +253,8 @@ Cut order: media VLM first, then LLM writer; keep the parser.
 
 ## 13. Changelog
 
+- 2026-12-13 — Labels built (`python -m campaign_agent.labels`, 15 Groq gpt-oss-20b calls): 70 masked measurement definitions, 214 masked limit reasons. First definition pass over-labelled plain outcome descriptions as provisional; prompt tightened to explicit-wording-only and re-run. Reviewed: the only labels that hit a qualifying success_event are "Qualification review still open" (provisional), "Operational dashboard export" (non_outcome_export), "Migration reconciliation pending" (provisional). Samples 37/37 with and without labels; 1 scored case changes (case_323). Note: some limit reasons carry contribution values ("Next-cycle finance revision: contribution …") → parser must read the case's limit reasons for `signed_values`.
+
 - 2026-12-13 — Safety net: `code/main.py --deterministic` writes 500 rows, 0 verifier failures, format check OK (`code/tests/validate_output.py`), traces in `code/evaluation/traces/`. Pending-secondary rule vs decision (h): 0 scored cases differ, kept. 17 zero-funding cases: 16 net_value with value only in question text (needs `signed_values` slot), case_429 genuine (both ads fail the ≥94% floor).
 - 2026-12-13 — LLM client `campaign_agent/llm.py`: chains, prompt-hash cache, per-model daily quota guard + RPM/TPM pacing, fallthrough on 429/errors/validation.
 

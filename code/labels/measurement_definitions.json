@@ -1,0 +1,159 @@
+{
+ "A campaign-linked footwear purchase at a participating store.": [],
+ "A company submitted an eligible E-Transit quote enquiry.": [
+  "non_outcome_export"
+ ],
+ "A first assigned workflow completed after an attributed new install and verified against the exercise output.": [],
+ "A first fulfilled order within <N> hours of the attributed new app install.": [],
+ "A merchant received its first verified payment.": [],
+ "A merchant's first invoice payment was verified.": [],
+ "A paid chocolate gift order fulfilled within the advertised deadline.": [],
+ "A paid delivered app order from an existing shopper.": [],
+ "A paid eligible AeroClip order remained after the return window.": [],
+ "A verified completion of the messaging feature demo.": [],
+ "All counted interactions, including clicks and reactions. Reporting window <DATE> through <DATE>.": [
+  "non_outcome_export"
+ ],
+ "An eligible buyer attended a booked Ranger test drive.": [],
+ "Anker soundcore campaign outcome. A paid eligible AeroClip order remained after the return window.": [],
+ "Attributed new Copilot app installations.": [],
+ "Best Buy campaign outcome. One paid Garmin unit fulfilled before the promised date.": [],
+ "Counts paid orders with a fulfilled pickup record. Cancelled pickups were never credited here. The cancellation review covers the full paid pickup cohort.": [],
+ "Dashboard placeholder. The signed qualifying outcome report controls the decision.": [
+  "placeholder"
+ ],
+ "Denominator for the old dashboard engagement rate. The export covers one complete day and only the first six hours of the following day.": [
+  "non_outcome_export",
+  "partial_window"
+ ],
+ "Dunkin’ campaign outcome. A first fulfilled order within <N> hours of the attributed new app install.": [],
+ "Eligible first delivery attempts for the PDF linked in this ad.": [
+  "non_outcome_export"
+ ],
+ "Engaged sessions. The final day is a partial export. Reporting window <DATE> through <DATE>.": [
+  "partial_window"
+ ],
+ "Final attributed outcome for the randomized placement pilot. Deduplicated within the assignment roster and counted under the campaign’s qualifying outcome rule.": [
+  "final_signed"
+ ],
+ "Final unique qualifying outcomes after reconciliation.": [
+  "final_signed"
+ ],
+ "First successfully delivered intended PDF per eligible person within <N> hours of the assigned ad click.": [],
+ "First verified campaign publication per eligible marketer. Migration reconciliation pending.": [
+  "provisional"
+ ],
+ "Ford Pro UK campaign outcome. A company submitted an eligible E-Transit quote enquiry.": [],
+ "Google Pixel campaign outcome. A verified completion of the messaging feature demo.": [],
+ "Lindt campaign outcome. A paid chocolate gift order fulfilled within the advertised deadline.": [],
+ "Meesho campaign outcome. The first paid app order was delivered to an eligible new shopper.": [],
+ "New Balance campaign outcome. A campaign-linked footwear purchase at a participating store.": [],
+ "Numerator for the old dashboard engagement rate. A session counted after <N> seconds on the page.": [
+  "non_outcome_export"
+ ],
+ "One eligible Kangoo E-Tech electric test drive booking per business with a participating dealer.": [],
+ "One eligible business attended its booked test drive in the featured trim.": [],
+ "One fulfilled paid pickup order including a featured mint drink.": [],
+ "One paid Garmin unit fulfilled before the promised date.": [],
+ "Operational dashboard export. Rolling <N>-day request submissions at refresh time. Includes repeated household submissions and pending model checks.": [
+  "non_outcome_export"
+ ],
+ "Paid outbound clicks pooled across the outreach and retail placements. Reporting window <DATE> through <DATE>.": [
+  "non_outcome_export"
+ ],
+ "Paid outbound clicks. Reporting window <DATE> through <DATE>.": [
+  "non_outcome_export"
+ ],
+ "Planning deck labels this result as ad_<N> across two delivery records. This is a planning attribution. Confirm the served creative and qualifying count in the delivery and outcome reports.": [
+  "non_outcome_export"
+ ],
+ "Provisional browser-session completions. Previews and migrated drafts may appear more than once.": [
+  "provisional"
+ ],
+ "Qualification review still open for this cohort.": [
+  "provisional"
+ ],
+ "Reconciled unique qualifying sandbox publications after draft migration and deduplication.": [
+  "final_signed"
+ ],
+ "Session denominator for this dashboard. The final day is incomplete.": [
+  "partial_window"
+ ],
+ "Signed return reconciliation. Seven of the <N> originally credited orders were returned and removed from the retained-order total.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include draft with no URL, duplicate project, or failed required workflow.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include duplicate claim ID or a claim submitted after the local cutoff.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include duplicate company, unsupported provider, or demo no-show.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include duplicate line event, incomplete port, or fewer than four distinct active lines.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include duplicate order, canceled pickup, or featured drink swapped out.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include existing Samsung household, wrong featured device, or later return.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include existing advertiser, repeat org, or no verified sandbox publish.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include existing install, repeat customer, or refunded first order.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include incompatible device, canceled order, or returned case.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include item returned, unfulfilled, or order tied to a different SKU.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include line returned, SKU excluded, or pickup missed its promise.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include live-mode event, wrong assigned link, or retry counted twice.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include one channel never confirms, or repeated runs by the same workspace.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include playset returned or wrong SKU fulfilled.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include repeat campaign code, wrong parlour, or missing eligible receipt.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include repeat grocery customer, unserviceable ZIP, or unfulfilled first order.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include substitution removes the last featured bar, or eligible item is returned.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include wrong PDF edition, failed delivery, or repeat download.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include wrong SKU, returned pair, or unavailable size.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include wrong assigned workflow, failed verification, or duplicate maintainer.": [
+  "final_signed"
+ ],
+ "Signed review replacing the cumulative snapshot. Exclusions include wrong trim, duplicate business, or no attendance at a rescheduled slot.": [
+  "final_signed"
+ ],
+ "Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort.": [
+  "final_signed"
+ ],
+ "Signed seven-day reconciliation. One eligible kit request per household. Complete New York City cohort. Signed review replacing the cumulative snapshot. Exclusions include request rejected for unsupported dresser model or duplicate household.": [
+  "final_signed"
+ ],
+ "Square campaign outcome. A merchant received its first verified payment.": [],
+ "The first paid app order was delivered to an eligible new shopper.": [],
+ "Tracked starts of the next step in the peer exercise.": [
+  "non_outcome_export"
+ ]
+}
