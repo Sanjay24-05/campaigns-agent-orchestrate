@@ -151,27 +151,34 @@ All human-reviewed before the full run.
 
 ## 5. Providers ($0)
 
+**Verified limits** (from the participant's consoles, 2026-12-13):
+
+| Provider / model | RPM | RPD | TPM | TPD | Notes |
+| --- | --- | --- | --- | --- | --- |
+| Groq openai/gpt-oss-20b | 30 | 1K | 8K | 200K | separate pool |
+| Groq openai/gpt-oss-120b | 30 | 1K | 8K | 200K | separate pool |
+| Groq qwen/qwen3.8-27b | 30 | 1K | 8K | 200K | separate pool |
+| Gemini "Gemini 4 Hydrogen" (exact id from model list) | 5 | 20 | 250K | — | all other Gemini models 0 on free tier |
+| GitHub Models gpt-4o-mini (fine-grained PAT, Models read) | 15 | 150 | — | — | 8K in / 4K out per request |
+| Ollama qwen2.5:7b, qwen2.5vl:7b (local, RTX 4060 8GB) | — | ∞ | — | ∞ | one model loaded at a time |
+
+No llama-3.1-8b / 70b on Groq (allam, prompt-guard ignored).
+
+**Smoke test 2026-12-13** (`code/tests/smoke_llm.py`): Groq gpt-oss-20b OK 3.6 s, qwen3.8-27b OK 0.9 s, gpt-oss-120b OK 2.3 s; Gemini `gemini-4-hydrogen` OK 26 s (rejects `seed`; omitted); **GitHub Models unreachable from this machine** (models.github.ai answers `200 OK` text/plain for any path, later DNS failure) — kept in chains, fails fast and falls through; Ollama pending model pull. Groq requires a User-Agent header (403 otherwise).
+
 | Step | Chain |
 | --- | --- |
-| Parse | Groq small model (llama-3.1-8b-instant or whichever small model the console lists) → Groq 70B / GitHub gpt-4o-mini on validation failure → Ollama qwen2.5:7b |
-| Write | Gemini Flash-Lite (or listed flash model), batches of 5 → Groq small → Ollama qwen2.5:7b |
-| Media | Benchmark Ollama qwen2.5vl:7b vs Gemini Flash on 3 assets; winner primary |
-| Labels | Same as parse chain, once |
+| Parse | Groq gpt-oss-20b → qwen3.8-27b → gpt-oss-120b (escalation) → GitHub gpt-4o-mini → Ollama qwen2.5:7b. Spread load across the three Groq pools; lean prompts (8K TPM). |
+| Write | Groq gpt-oss-120b / qwen3.8-27b → GitHub gpt-4o-mini → Ollama qwen2.5:7b |
+| Media | Ollama qwen2.5vl:7b primary (no quota) → GitHub gpt-4o-mini (images) backup; Gemini only for a few spot checks. Video = keyframes at video_segment_metrics boundaries. |
+| LLM judge | Gemini Hydrogen batches of ~10 → leftover Groq |
+| Labels | Parse chain, once |
 
-- One OpenAI-compatible client (+ Ollama native `/api/chat` with JSON-schema `format`, temperature 0, seed 42,
-  num_ctx 8192, one model loaded at a time), backoff on 429, prompt-hash cache shipped in code.zip.
-- Keys in `code/.env` (gitignored, excluded from zip); `code/.env.example` committed.
+- One OpenAI-compatible client (Groq, GitHub Models, Gemini OpenAI endpoint) + Ollama native `/api/chat` with
+  JSON-schema `format`, temperature 0, seed 42, num_ctx 8192, one model loaded at a time (keep_alive=0 when switching).
+- Per-model RPD/TPD usage tracked from traces; switch provider before a cap; back off on 429 and fall through the chain.
+- Prompt-hash cache shipped in code.zip. Keys in `code/.env` (gitignored), `.env.example` committed.
 - No keys ⇒ cache replay ⇒ deterministic fallback.
-
-**Verified limits** (fill from each console before the full run; web sources disagree, one unverified source
-says Groq removed free 8B access in 2026):
-
-| Provider / model | RPM | RPD | TPM | TPD | Checked |
-| --- | --- | --- | --- | --- | --- |
-| Groq ? | | | | | pending |
-| GitHub Models gpt-4o-mini | | | | | pending |
-| Gemini Flash-Lite | | | | | pending |
-| Ollama qwen2.5:7b / qwen2.5vl:7b | local | ∞ | — | ∞ | pending install |
 
 ## 6. Media
 
@@ -203,7 +210,7 @@ No keys anywhere. `usage_report.md` generated from traces.
 - **Never:** LLM computes allocations or arithmetic; hardcode per-case answers; hand-edit output.csv; commit keys.
 - **Always:** as_of cutoff; cite source IDs; run verifier; append every turn to log.txt.
 - **Ask first:** output schema changes; evidence-rule changes.
-- **Git:** `upstream` = HackerRank repo (fetch-only, push disabled); `origin` = private participant repo. Commit after each build step, push after steps that pass verification. Before every push: `git grep -nE "gsk_|ghp_|github_pat_|AIza"` must return nothing. Keys only in `code/.env` (gitignored), read case-insensitively by `campaign_agent/config.py`.
+- **Git:** `upstream` = HackerRank repo (fetch-only, push disabled); `origin` = private participant repo. Commit after each build step, push after steps that pass verification. Before every push: `git grep -nE "gsk[_]|ghp[_]|github[_]pat[_]|AIz[a]"` (same pattern, bracketed so this line does not match itself) must return nothing. Keys only in `code/.env` (gitignored), read case-insensitively by `campaign_agent/config.py`.
 
 ## 10. Success criteria
 
@@ -240,10 +247,14 @@ Cut order: media VLM first, then LLM writer; keep the parser.
 | 2026-12-13 | R2-Q5 | One shared nullable slot schema + per-family required; added fees, per_day_basis, result_deadline, closed_scopes, language_requirement. |
 | 2026-12-13 | R2-Q6 | Element credit needs single diff + held-fixed delivery dims match + randomized; language arms check copy and scope language. |
 | 2026-12-13 | R2-Q7 | Use whatever small/flash models each console lists, for parse and write chains; record real limits. |
+| 2026-12-13 | LIMITS | Real console limits recorded (§5); chains re-planned: parse gpt-oss-20b→qwen3.8-27b→gpt-oss-120b→gpt-4o-mini→Ollama; write gpt-oss-120b/qwen3.8-27b→gpt-4o-mini→Ollama; media Ollama qwen2.5vl primary; judge Gemini Hydrogen. Supersedes R1-Q1/R2-Q7 model names. |
 | 2026-12-13 | GIT | Remote layout, commit/push cadence and pre-push secret check as in §9. |
 | 2026-12-13 | R2-Q8 | User installs Ollama via winget; pulls qwen2.5:7b and qwen2.5vl:7b start once `ollama --version` works. |
 
 ## 13. Changelog
+
+- 2026-12-13 — Safety net: `code/main.py --deterministic` writes 500 rows, 0 verifier failures, format check OK (`code/tests/validate_output.py`), traces in `code/evaluation/traces/`. Pending-secondary rule vs decision (h): 0 scored cases differ, kept. 17 zero-funding cases: 16 net_value with value only in question text (needs `signed_values` slot), case_429 genuine (both ads fail the ≥94% floor).
+- 2026-12-13 — LLM client `campaign_agent/llm.py`: chains, prompt-hash cache, per-model daily quota guard + RPM/TPM pacing, fallthrough on 429/errors/validation.
 
 - 2026-12-13 — SPEC created after two grilling rounds.
 - 2026-12-13 — Engine v0 (`code/campaign_agent/{data,evidence,allocate}.py`): 37/37 sample allocations match with no labels/slots; runs on all 500 scored cases (483 funded, 17 nothing funded). Secondary pooling rule as built: any pending secondary delivery in a pair makes the pair's secondary pending (not yet covered by samples).
