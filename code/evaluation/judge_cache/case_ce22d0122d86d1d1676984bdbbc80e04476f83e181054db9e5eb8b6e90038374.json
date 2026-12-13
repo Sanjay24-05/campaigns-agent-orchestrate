@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'No further allocation is needed as the budget is fully unallocated', which is contradictory. If the budget is fully unallocated, it means "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 403, "tokens_out": 90, "latency_ms": 2727}}

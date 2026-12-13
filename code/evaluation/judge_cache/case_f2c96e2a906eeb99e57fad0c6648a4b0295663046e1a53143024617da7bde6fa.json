@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_54 'met the cost per outcome limit of $4.17', but the structured fields do not define a limit for the primary metric 'cost_per_outcome';"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

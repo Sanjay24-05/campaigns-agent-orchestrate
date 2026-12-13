@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_128 has a 'higher substitution rate of 7.14%, failing to meet the limit', but the structured fields show the limit is 10% and the value "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 397, "tokens_out": 66, "latency_ms": 2052}}

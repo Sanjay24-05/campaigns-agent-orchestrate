@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'No further testing is needed', but the primary metric for ad_117 is 'pending', implying the test is incomplete and results are not yet fin"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

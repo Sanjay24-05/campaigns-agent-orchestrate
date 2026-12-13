@@ -1,0 +1,1 @@
+{"issues": ["Ad ad_23, with a CPO of $6.22 and a secondary metric of 6.25%, is fully funded at $77, but the narrative states that the remaining $46 is unallocated and will b"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale suggests allocating the remaining $75 to ad_33, but the structured allocations show only ad_34 is funded with $75 and $75 is unallocated. The narr"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

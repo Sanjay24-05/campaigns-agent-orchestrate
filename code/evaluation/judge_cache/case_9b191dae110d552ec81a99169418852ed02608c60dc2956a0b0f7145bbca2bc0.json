@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_114 'did not meet the limit' for the secondary metric, but the structured fields show ad_114's post_publish_verification_failure_rate is"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_71 'does not meet the limit' for the secondary metric, but the structured fields show ad_71's invalid_campaign_code_rate is 9.09%, "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

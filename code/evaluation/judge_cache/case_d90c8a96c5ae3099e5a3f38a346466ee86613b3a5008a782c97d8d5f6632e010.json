@@ -1,0 +1,1 @@
+{"issues": ["The findings and rationale state that 'ad_211' resulted in a 'lower cost per outcome (CPo) of $8.21 compared to $6.07 for ad_210'. This is incorrect; $8.21 is h"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 427, "tokens_out": 71, "latency_ms": 2032}}

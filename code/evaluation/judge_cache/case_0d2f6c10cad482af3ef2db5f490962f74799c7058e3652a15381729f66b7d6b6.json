@@ -1,0 +1,1 @@
+{"issues": ["The rationale states Ad_68 'did not meet the outcome threshold of 11 confirmed outcomes', but the structured fields do not contain any information about an 'out"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 403, "tokens_out": 90, "latency_ms": 2727}}

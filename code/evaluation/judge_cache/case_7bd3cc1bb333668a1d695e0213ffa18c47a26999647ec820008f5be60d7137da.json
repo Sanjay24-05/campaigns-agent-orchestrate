@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_28 has a 'lower secondary metric of 7.69%' compared to ad_29, but the structured fields show ad_29 has a lower secondary metric (7.46%) "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 430, "tokens_out": 41, "latency_ms": 1811}}

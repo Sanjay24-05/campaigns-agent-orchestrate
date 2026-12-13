@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The remaining budget is unallocated', but the structured fields show 'unallocated': '0' and the full $130 is allocated to ad_187."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 385, "tokens_out": 90, "latency_ms": 2697}}

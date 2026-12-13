@@ -1,0 +1,1 @@
+{"issues": ["The finding states 'product demo first stays <= 6.03%', but 6.03 is the cost_per_outcome value for ad_47, not a limit for the secondary metric 'failed_guide_del"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims 'The budget is fully allocated', but the structured fields show $15 is unallocated (82 + 48 = 130, budget is 145)."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 387, "tokens_out": 61, "latency_ms": 1861}}

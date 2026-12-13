@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad_93 is unallocated', but the structured fields show an allocation of $70 for ad_93 in scope_320."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 434, "tokens_out": 48, "latency_ms": 4300}}

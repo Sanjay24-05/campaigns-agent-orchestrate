@@ -1,0 +1,1 @@
+{"issues": ["Ad ad_11 is not funded due to its unverified creative clearance status, which is a requirement for placement approval, but the narrative states that ad ad_11 is"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}

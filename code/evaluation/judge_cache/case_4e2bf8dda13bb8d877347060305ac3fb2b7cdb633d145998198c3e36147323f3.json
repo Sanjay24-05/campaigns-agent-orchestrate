@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the secondary limit 'was not applicable', but the structured fields show the secondary metric (eligible_case_return_rate) is 7.41%, which m"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

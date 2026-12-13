@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims that ad_67's secondary metric of 5.56% 'exceeds the limit' of 8%, but the structured fields show the value is 5.56% with 'meets_limit': tru"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 410, "tokens_out": 90, "latency_ms": 4952}}

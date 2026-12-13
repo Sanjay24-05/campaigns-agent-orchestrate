@@ -112,6 +112,15 @@ def creative_rec(ds: Dataset, plan, cr: dict, seg: dict | None, wf: dict) -> dic
     elif wf.get("peer", {}).get("peer_ad"):
         p = wf["peer"]
         rec["reference"], rec["source_id"] = (p.get("copy") or "").split(". ")[0], p["peer_ad"]
+    else:  # new idea with nothing else checkable: cite the first case ad's opening copy line
+        import re
+        for cad in sorted(wf.get("ads") or {}, key=lambda x: int(re.sub(r"\D", "", x) or 0)):
+            if ds.ads.get(cad, {}).get("ad_copy"):
+                rec["reference"] = re.split(r"(?<=[.!?])\s+", ds.ads[cad]["ad_copy"].strip())[0]
+                rec["source_id"] = cad
+                break
+    if not rec.get("reference") or not rec.get("source_id"):
+        return None
     return rec
 
 

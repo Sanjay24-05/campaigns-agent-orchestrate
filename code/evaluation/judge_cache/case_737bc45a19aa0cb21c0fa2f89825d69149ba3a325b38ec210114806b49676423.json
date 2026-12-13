@@ -1,0 +1,1 @@
+{"issues": ["The secondary limit of invalid_campaign_code_rate is not met by ad_71 at 8.0%, while ad_72 fails the limit at 11.0%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 426, "tokens_out": 25, "latency_ms": 10503}}

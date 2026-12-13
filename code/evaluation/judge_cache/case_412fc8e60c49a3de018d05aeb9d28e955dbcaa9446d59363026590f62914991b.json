@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The remaining $80 can be allocated to 'ad_128'... The $80 is unallocated as 'ad_127' is pending primary outcomes.' This is contradictory. "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 403, "tokens_out": 90, "latency_ms": 2727}}

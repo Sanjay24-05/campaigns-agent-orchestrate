@@ -1,0 +1,1 @@
+{"issues": ["The rationale cites 'signed contribution per qualifying unit ($25 vs $18)' to justify the allocation, but the structured metrics show 'net_value_per_dollar' val"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 397, "tokens_out": 66, "latency_ms": 2052}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad ad_11 is not funded due to its unverified creative clearance status', but the structured fields show ad_11 has 'confirmed' status for b"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

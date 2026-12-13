@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_25 'was not funded', but the structured allocations show ad_25 received an allocation of $45."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

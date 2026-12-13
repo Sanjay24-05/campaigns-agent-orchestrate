@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_61's secondary metric of 10.53% is 'above the limit', but the limit is 12% and 10.53% is below the limit (meets_limit is true)."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 437, "tokens_out": 86, "latency_ms": 2423}}

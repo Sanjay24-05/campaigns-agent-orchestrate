@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The 'Learn More' ad is unverified and has not been funded', but the structured metrics show ad_192 ('Learn More') has a 'confirmed' primar"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 403, "tokens_out": 90, "latency_ms": 2727}}

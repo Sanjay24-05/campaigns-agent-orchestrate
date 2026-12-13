@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The test is not needed', but the presence of metrics for both ad_46 and ad_47 implies a test was conducted or is ongoing, and the rational"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

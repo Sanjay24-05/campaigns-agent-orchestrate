@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad ad_42 is funded with $80 as it has 11 confirmed outcomes', but the structured fields do not provide the count of outcomes, only the cos"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

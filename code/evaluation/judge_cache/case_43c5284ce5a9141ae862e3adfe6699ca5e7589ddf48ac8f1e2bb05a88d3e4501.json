@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_102 has a 'lower cost per outcome (CPO) of $5.05' compared to ad_101, but the structured fields show ad_101 (in scope_323) has a lower C"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 430, "tokens_out": 41, "latency_ms": 1811}}

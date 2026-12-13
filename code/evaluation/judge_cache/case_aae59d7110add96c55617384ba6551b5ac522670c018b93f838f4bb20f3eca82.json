@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'ad_47 is funded with $60 as it meets the objective of cost per outcome at $8.28, which is lower than the $5.52 of ad_46', but $8.28 is hig"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

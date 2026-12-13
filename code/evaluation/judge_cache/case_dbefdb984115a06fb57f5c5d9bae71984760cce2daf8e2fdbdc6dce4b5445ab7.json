@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_75 is unallocated because it has not settled with any outcomes, but the structured fields show ad_75's primary metric status as 'un"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 410, "tokens_out": 90, "latency_ms": 4952}}

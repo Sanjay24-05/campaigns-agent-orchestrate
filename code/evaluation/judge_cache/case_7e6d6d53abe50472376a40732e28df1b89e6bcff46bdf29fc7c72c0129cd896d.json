@@ -1,0 +1,1 @@
+{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}

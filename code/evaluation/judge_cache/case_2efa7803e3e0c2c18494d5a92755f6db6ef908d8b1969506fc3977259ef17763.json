@@ -1,0 +1,1 @@
+{"issues": ["The findings state ad_146 'did not meet the cost per outcome limit', but the structured fields do not define a limit for the primary metric 'cost_per_outcome' ("], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 437, "tokens_out": 86, "latency_ms": 2423}}

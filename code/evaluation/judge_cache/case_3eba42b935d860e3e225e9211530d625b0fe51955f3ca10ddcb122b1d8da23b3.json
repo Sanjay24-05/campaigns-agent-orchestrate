@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_81 had a 'higher secondary rate (7.27%) compared to ad_82 (7.94%)', but 7.27% is lower than 7.94%."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_101 'meets the secondary limit of 5.58%', but the structured secondary limit is 8% (paid_pickup_cancellation_rate <= 8%). The value 5.58"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

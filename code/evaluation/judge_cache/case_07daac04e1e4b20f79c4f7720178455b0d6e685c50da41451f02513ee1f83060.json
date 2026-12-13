@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_58's secondary failure rate of 10.32% is 'above the limit of 12%', which is factually incorrect (10.32 is less than 12) and contrad"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 404, "tokens_out": 33, "latency_ms": 1347}}

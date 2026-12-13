@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The plan will commit the remaining $155 to ad_37', but the structured fields show the total budget is $155 and the unallocated amount is $"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 434, "tokens_out": 48, "latency_ms": 4300}}

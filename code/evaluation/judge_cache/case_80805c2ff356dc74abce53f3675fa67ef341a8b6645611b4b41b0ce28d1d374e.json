@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'both ads meet the secondary limit', but the metrics show ad_139 has a correct_practice_org_share_of_workflow_starts of 78.16%, which fails"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 385, "tokens_out": 90, "latency_ms": 2697}}

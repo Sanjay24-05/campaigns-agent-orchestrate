@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'ranked by net_value', but the primary metric for ad_92 is 'projected_net_value' with status 'projected', while ad_93 has 'net_value_per_do"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The creative clearance for ad_209 was not satisfied, so it was excluded', but the structured fields show ad_209 has 'confirmed' metrics, i"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 390, "tokens_out": 88, "latency_ms": 2611}}

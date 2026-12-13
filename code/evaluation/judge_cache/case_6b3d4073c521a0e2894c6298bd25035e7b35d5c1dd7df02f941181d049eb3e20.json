@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the secondary limit 'was met by both ads', but the structured fields show ad_24 has an intended_audience_share_of_delivered_guides of 77.5%"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 87, "latency_ms": 2369}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_55 is funded in the West Coast (scope_308) and meets the secondary limit, but the structured fields show ad_55 in scope_307 has a s"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 410, "tokens_out": 90, "latency_ms": 4952}}

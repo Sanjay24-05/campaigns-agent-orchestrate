@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'the remaining $65 can be used for the ad_97', implying an allocation, but the structured fields show ad_97 has no allocation and the $65 i"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 387, "tokens_out": 61, "latency_ms": 1861}}

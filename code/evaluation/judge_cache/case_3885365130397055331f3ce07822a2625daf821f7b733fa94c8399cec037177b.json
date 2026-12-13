@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_13 has a confirmed secondary metric of 7.84%, which is 'above the limit of 10%'. This is factually incorrect; 7.84% is below 10%, a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 427, "tokens_out": 71, "latency_ms": 2032}}

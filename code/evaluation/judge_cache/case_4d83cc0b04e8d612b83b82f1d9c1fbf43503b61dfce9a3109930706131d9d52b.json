@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The $145 left in the budget will be allocated to the second variant, ad_114', but the structured fields show ad_114 is allocated $63 and a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

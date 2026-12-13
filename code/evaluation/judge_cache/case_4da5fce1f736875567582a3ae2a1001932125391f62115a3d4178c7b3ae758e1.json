@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad ad_21 is fully funded at $58', but the allocation is $58 while the total budget is $181, and the term 'fully funded' is ambiguous or in"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 405, "tokens_out": 90, "latency_ms": 5408}}

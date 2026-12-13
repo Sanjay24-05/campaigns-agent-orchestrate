@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'the approved creative can go live today', implying an allocation or launch, but the structured fields show no allocations and the full bud"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 387, "tokens_out": 61, "latency_ms": 1861}}

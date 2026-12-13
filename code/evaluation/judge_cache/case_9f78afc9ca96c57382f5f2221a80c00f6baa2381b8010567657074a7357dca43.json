@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad_55 had a higher cost per outcome and a secondary metric that did not meet the limit', but the structured fields show ad_55's secondary "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 443, "tokens_out": 69, "latency_ms": 3224}}

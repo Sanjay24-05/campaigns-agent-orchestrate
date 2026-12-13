@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_38 'performed better, lowering the cost per outcome to $14.10' compared to ad_37 at $8.06, but a higher cost per outcome ($14.10 > $8.06"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 373, "tokens_out": 58, "latency_ms": 3354}}

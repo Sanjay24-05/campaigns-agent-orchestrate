@@ -1,0 +1,1 @@
+{"issues": ["Ad_05 is not fully funded as its secondary metric (kit_eligibility_rejection_rate) exceeds the limit of 12%, but the narrative states that the remaining $17 is "], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}

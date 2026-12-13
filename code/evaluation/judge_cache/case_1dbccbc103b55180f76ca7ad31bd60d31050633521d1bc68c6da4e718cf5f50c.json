@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'we should continue to test ad_128', but the structured fields show no allocation to ad_128 and 'unallocated': '0', implying no budget is a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 385, "tokens_out": 90, "latency_ms": 2697}}

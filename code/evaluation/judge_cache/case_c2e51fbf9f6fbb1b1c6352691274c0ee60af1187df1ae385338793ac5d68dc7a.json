@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_47's cost per outcome is 'lower than the $3.88 for ad_46', but the structured fields show both ad_47 and ad_46 have a cost_per_outcome o"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 443, "tokens_out": 69, "latency_ms": 3224}}

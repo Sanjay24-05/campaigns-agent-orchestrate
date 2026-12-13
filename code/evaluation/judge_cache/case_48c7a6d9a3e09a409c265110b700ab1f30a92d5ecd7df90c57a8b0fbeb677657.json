@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The secondary metric... was not met for ad_113', but the structured fields show ad_113's secondary metric (post_publish_verification_failu"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 434, "tokens_out": 48, "latency_ms": 4300}}

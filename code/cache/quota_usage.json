@@ -5,12 +5,12 @@
    "tokens": 182906
   },
   "groq|qwen/qwen3.8-27b": {
-   "requests": 35,
-   "tokens": 67166
+   "requests": 37,
+   "tokens": 70825
   },
   "groq|openai/gpt-oss-120b": {
-   "requests": 65,
-   "tokens": 181173
+   "requests": 66,
+   "tokens": 182971
   },
   "github|openai/gpt-4o-mini": {
    "requests": 0,
@@ -21,8 +21,8 @@
    "tokens": 163433
   },
   "ollama|qwen2.5:7b": {
-   "requests": 352,
-   "tokens": 846989
+   "requests": 545,
+   "tokens": 1139785
   }
  }
 }

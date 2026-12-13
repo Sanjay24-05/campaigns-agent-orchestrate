@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'there are no pending outcomes', but the structured metrics show ad_123's primary metric status is 'pending'."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 437, "tokens_out": 86, "latency_ms": 2423}}

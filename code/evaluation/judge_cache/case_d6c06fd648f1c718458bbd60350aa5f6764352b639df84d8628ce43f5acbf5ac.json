@@ -1,0 +1,1 @@
+{"issues": ["The rationale contains a contradictory statement: 'Ad_107 met the first-attempt assigned test link share secondary limit of 95%, but the secondary limit for the"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 387, "tokens_out": 61, "latency_ms": 1861}}

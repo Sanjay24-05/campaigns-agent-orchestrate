@@ -1,0 +1,1 @@
+{"issues": ["Ad_101 is funded in scope_326 with $71 of the $176 budget, leaving $37 unallocated, but the narrative states that the test in scope_325 with ad_102 has a higher"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}
