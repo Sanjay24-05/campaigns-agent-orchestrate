@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_98's seven-day uninstall rate (7.84%) is 'slightly higher' than ad_97's (8.51%), but 7.84% is numerically lower than 8.51%."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 362, "tokens_out": 64, "latency_ms": 990}}

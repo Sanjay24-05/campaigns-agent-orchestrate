@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad_29... is funded in scope_1016' with a CPO of $5.77, but the metrics for ad_29 in scope_1016 show a CPO of $7.55. The CPO of $5.77 corre"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 443, "tokens_out": 96, "latency_ms": 1414}}

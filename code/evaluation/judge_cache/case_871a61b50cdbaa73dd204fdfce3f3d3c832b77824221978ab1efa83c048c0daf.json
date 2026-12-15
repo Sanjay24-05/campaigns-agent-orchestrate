@@ -1,0 +1,1 @@
+{"issues": ["Narrative states \"The $140 left in the budget will be allocated to support the first completed assigned test-mode checkouts\" which contradicts the structured fi"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 440, "tokens_out": 78, "latency_ms": 2345}}

@@ -226,6 +226,7 @@ Return {"cases":[...]} with one object per case_id."""
 
 
 FORCE_CHAIN: list[tuple[str, str]] | None = None
+MAX_TOKENS = 2200
 
 
 def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple[dict, object]:
@@ -254,7 +255,7 @@ def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple
         bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
         return f"empty rationale {bad}" if bad else None
 
-    r = call_chain("write", msgs, SCHEMA, max_tokens=2200, validate=validate,
+    r = call_chain("write", msgs, SCHEMA, max_tokens=MAX_TOKENS, validate=validate,
                    chain=FORCE_CHAIN or rotated("write", rot))
     return {c["case_id"]: c for c in r.data["cases"]}, r
 
@@ -271,9 +272,11 @@ def main() -> int:
     ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
     ap.add_argument("--feedback-file", default="", help="JSON {case_id: [reviewer notes]} -> rewrite those cases once")
     ap.add_argument("--chain", default="", help="provider:model,... to force a chain (e.g. groq:qwen/qwen3.8-27b)")
+    ap.add_argument("--max-tokens", type=int, default=2200, help="output limit (raise it for reasoning models)")
     ap.add_argument("--shard", default="", help="i/n: process only cases whose index mod n == i")
     a = ap.parse_args()
-    global FORCE_CHAIN
+    global FORCE_CHAIN, MAX_TOKENS
+    MAX_TOKENS = a.max_tokens
     if a.local:
         FORCE_CHAIN = [("ollama", "qwen2.5:7b")]
     elif a.chain:

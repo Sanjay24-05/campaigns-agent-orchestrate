@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 394, "tokens_out": 22, "latency_ms": 9785}}
+{"issues": ["Narrative states ad_42 is not funded because it does not meet the criteria, but the structured data shows ad_42\u2019s secondary metric (eligible_fold8_return_rate) "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 512, "tokens_out": 191, "latency_ms": 677}}

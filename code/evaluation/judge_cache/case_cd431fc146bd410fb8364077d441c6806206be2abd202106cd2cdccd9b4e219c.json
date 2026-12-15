@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 409, "tokens_out": 22, "latency_ms": 9900}}
+{"issues": ["Narrative claims the $80 unallocated can be used to fund the $679.84 spend from ad_41, which exceeds the available unallocated budget; this is inconsistent with"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 424, "tokens_out": 65, "latency_ms": 857}}

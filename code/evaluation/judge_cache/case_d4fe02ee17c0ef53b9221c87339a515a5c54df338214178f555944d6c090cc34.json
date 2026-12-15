@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims Ad_11 has a higher contribution per qualifying unit ($25) compared to ad_09 ($18), but the structured metrics show net_value_per_dollar of "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 459, "tokens_out": 180, "latency_ms": 2242}}

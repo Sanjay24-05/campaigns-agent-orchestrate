@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 409, "tokens_out": 22, "latency_ms": 9900}}
+{"issues": ["The rationale states that ad_28's secondary metric of 7.87% 'does not meet the limit', but the structured fields show 'meets_limit': true for ad_28 (7.87% <= 10"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 379, "tokens_out": 56, "latency_ms": 1064}}

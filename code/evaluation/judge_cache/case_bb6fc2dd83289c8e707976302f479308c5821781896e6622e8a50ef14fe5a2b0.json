@@ -1,0 +1,1 @@
+{"issues": ["The rationale compares Ad_117's CPO (3.62) to Ad_118's CPO (5.44), but Ad_118 has two scopes in the metrics: scope_975 (CPO 5.44) and scope_976 (CPO 7.7). The a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 441, "tokens_out": 140, "latency_ms": 2224}}

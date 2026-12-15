@@ -1,0 +1,1 @@
+{"issues": ["Narrative states ad_68 is not funded because the budget is fully allocated, yet ad_68 has an allocation of $35 in the structured allocations. This contradicts t"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 426, "tokens_out": 78, "latency_ms": 1069}}

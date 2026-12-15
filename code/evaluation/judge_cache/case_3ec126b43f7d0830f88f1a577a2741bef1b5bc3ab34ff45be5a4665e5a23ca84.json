@@ -1,0 +1,1 @@
+{"issues": ["The findings mention 'failed_guide_delivery_rate' staying <= 10%, but the structured secondary metric is 'post_publish_verification_failure_rate'."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 59, "latency_ms": 1078}}

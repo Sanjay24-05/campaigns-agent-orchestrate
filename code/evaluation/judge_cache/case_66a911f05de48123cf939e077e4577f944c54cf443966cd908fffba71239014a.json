@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'no other eligible candidate can be funded within the remaining amount', but ad_97 is eligible (meets secondary limit 6.12% <= 10%) and has"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 369, "tokens_out": 180, "latency_ms": 2156}}

@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 426, "tokens_out": 25, "latency_ms": 10503}}
+{"issues": ["The rationale claims the secondary metric is pending, but the metrics indicate the two_channel_publication_failure_rate of 10.75% for ad_162 meets the limit of "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 401, "tokens_out": 76, "latency_ms": 1145}}

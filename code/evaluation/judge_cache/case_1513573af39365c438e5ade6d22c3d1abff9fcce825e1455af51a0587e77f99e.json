@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 398, "tokens_out": 31, "latency_ms": 12141}}
+{"issues": ["Narrative states ad_13 will be committed, but the allocations list is empty. Additionally, the narrative claims ad_12 cannot be valued due to lack of signed val"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 351, "tokens_out": 112, "latency_ms": 1143}}

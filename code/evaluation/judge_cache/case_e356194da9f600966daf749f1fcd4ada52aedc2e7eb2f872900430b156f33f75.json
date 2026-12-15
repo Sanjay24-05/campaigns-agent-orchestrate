@@ -1,1 +1,1 @@
-{"issues": ["Both ads did not meet the primary cost per outcome limit, but this is not reflected in the structured fields."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}
+{"issues": ["The rationale states that the remaining budget is unallocated because 'both ads did not meet the primary cost per outcome limit', but the structured fields do n"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 466, "tokens_out": 70, "latency_ms": 1140}}

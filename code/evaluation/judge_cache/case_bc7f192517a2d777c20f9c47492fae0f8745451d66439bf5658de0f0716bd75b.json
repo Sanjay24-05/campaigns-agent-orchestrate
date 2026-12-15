@@ -1,0 +1,1 @@
+{"issues": ["The rationale excludes scope_832 candidates due to 'closed caps', but the structured fields do not contain any information about caps or their status; this reas"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 444, "tokens_out": 83, "latency_ms": 1300}}

@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 411, "tokens_out": 38, "latency_ms": 13685}}
+{"issues": ["Narrative claims ad_131 achieved 126 outcomes and ad_132 achieved 90 outcomes, but the structured metrics provide no outcome counts; only cost_per_outcome value"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 589, "tokens_out": 349, "latency_ms": 1350}}

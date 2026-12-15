@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["Narrative states ad_34 was excluded because it did not meet the criteria for positive net value, but the structured metrics show ad_34 has a confirmed net_value"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 396, "tokens_out": 152, "latency_ms": 1567}}

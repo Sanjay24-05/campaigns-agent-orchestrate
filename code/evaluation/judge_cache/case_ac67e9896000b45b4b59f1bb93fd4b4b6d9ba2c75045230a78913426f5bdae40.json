@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 444, "tokens_out": 38, "latency_ms": 13737}}
+{"issues": ["Narrative claims ad_113 did not meet the secondary limit due to unconfirmed post_publish_verification_failure_rate, yet the metrics show a confirmed value of 7."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 413, "tokens_out": 85, "latency_ms": 1318}}

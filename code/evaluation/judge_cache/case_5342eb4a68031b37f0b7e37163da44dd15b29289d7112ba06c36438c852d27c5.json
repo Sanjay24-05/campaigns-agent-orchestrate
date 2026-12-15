@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["Narrative claims ad_114\u2019s post_publish_verification_failure_rate of 7.62% did not meet the 10% limit, but the metric shows it meets the limit."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 448, "tokens_out": 87, "latency_ms": 1185}}

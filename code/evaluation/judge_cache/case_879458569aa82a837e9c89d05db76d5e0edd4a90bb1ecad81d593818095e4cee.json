@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad_38... did not meet the secondary limit of 5.88%.' This is incorrect. The structured fields show Ad_38's secondary metric value is 5.88%"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 459, "tokens_out": 146, "latency_ms": 1943}}

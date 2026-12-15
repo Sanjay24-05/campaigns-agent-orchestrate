@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The ad with the lowest cost per outcome, ad_135, was funded with the entire budget.' However, the structured metrics show that ad_136 in s"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 459, "tokens_out": 146, "latency_ms": 1943}}

@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims no misrouting occurred, yet the metric for ad_107 shows a live_mode_misrouting_rate of 2.0%, which is at the limit but not zero. This contradic"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 416, "tokens_out": 81, "latency_ms": 1643}}

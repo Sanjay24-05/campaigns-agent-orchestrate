@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 409, "tokens_out": 22, "latency_ms": 9900}}
+{"issues": ["The rationale states that ad_114 has a 'lower cost per outcome (CPO) of 8.37 compared to ad_113's null', but a null value cannot be compared to determine which "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 429, "tokens_out": 67, "latency_ms": 1090}}

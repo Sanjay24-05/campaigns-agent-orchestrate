@@ -24,5 +24,15 @@
    "requests": 545,
    "tokens": 1139785
   }
+ },
+ "2026-12-15": {
+  "groq|openai/gpt-oss-120b": {
+   "requests": 51,
+   "tokens": 182748
+  },
+  "gemini|gemini-4-hydrogen": {
+   "requests": 3,
+   "tokens": 14373
+  }
  }
 }

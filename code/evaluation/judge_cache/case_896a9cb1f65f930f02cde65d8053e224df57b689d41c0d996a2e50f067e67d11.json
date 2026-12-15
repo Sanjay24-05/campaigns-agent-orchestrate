@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["Narrative states that there is remaining unallocated budget, but the structured fields show the entire $120 budget is allocated to ad_85 and no funds are left u"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 518, "tokens_out": 180, "latency_ms": 742}}

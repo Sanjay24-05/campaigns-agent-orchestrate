@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_47 'did not meet the secondary limit', but the structured metrics show ad_47's failed_guide_delivery_rate is 6.12%, which is below the 8"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 448, "tokens_out": 92, "latency_ms": 1621}}

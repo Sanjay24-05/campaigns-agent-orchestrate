@@ -1,1 +1,1 @@
-{"issues": ["The ad_45 secondary metric, eligible_fold8_return_rate, is confirmed to be 15%, which fails the <= 10% limit."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 433, "tokens_out": 28, "latency_ms": 11722}}
+{"issues": ["Narrative claims ad_45 should be funded, but allocations do not include ad_45 and unallocated budget is 0."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 425, "tokens_out": 114, "latency_ms": 1170}}

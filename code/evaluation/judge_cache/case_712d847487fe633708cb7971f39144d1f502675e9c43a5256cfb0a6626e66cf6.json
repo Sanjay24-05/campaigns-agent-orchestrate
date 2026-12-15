@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that Ad_85 has a 'higher CPO of $3.74' compared to Ad_86's $5.30, but $3.74 is lower than $5.30."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 429, "tokens_out": 67, "latency_ms": 1090}}

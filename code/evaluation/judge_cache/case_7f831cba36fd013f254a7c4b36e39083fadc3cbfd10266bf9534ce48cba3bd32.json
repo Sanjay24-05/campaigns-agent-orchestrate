@@ -1,1 +1,1 @@
-{"issues": ["Ad_107's secondary metric of 93.0% first_attempt_assigned_test_link_share fails to meet the limit of 94%", "Ad_108's secondary metric of 92.0% first_attempt_assigned_test_link_share fails to meet the limit of 94%"], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 412, "tokens_out": 32, "latency_ms": 12316}}
+{"issues": [], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 409, "tokens_out": 81, "latency_ms": 1271}}

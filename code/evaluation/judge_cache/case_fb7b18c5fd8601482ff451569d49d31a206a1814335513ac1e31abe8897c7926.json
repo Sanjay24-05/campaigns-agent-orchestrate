@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_38 was not funded due to its secondary metric, but the structured data shows ad_38\u2019s invalid_estimate_rate of 5.13% meets the limit of 8% an"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 533, "tokens_out": 273, "latency_ms": 860}}

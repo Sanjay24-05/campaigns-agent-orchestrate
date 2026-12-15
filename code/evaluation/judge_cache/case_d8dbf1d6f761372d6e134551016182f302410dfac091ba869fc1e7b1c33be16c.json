@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["The rationale states that ad_139 has a lower secondary metric (10.53%) compared to ad_140, but the structured fields show ad_140 has a lower secondary metric (9"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 457, "tokens_out": 126, "latency_ms": 1719}}

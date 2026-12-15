@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}
+{"issues": ["The rationale states that ad_24 'has delivered 55 outcomes', but the structured fields do not contain any data regarding the number of outcomes delivered, only "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 409, "tokens_out": 81, "latency_ms": 1271}}

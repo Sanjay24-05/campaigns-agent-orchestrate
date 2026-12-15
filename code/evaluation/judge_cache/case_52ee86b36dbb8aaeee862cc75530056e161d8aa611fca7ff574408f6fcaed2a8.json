@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "groq", "model": "openai/gpt-oss-120b", "tokens_in": 387, "tokens_out": 71, "latency_ms": 2411}}
+{"issues": [], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 430, "tokens_out": 53, "latency_ms": 1209}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale refers to 'The peer ad, ad_63', but ad_63 is the funded ad, not a peer. The peer ad in the metrics is ad_64."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 477, "tokens_out": 116, "latency_ms": 1889}}

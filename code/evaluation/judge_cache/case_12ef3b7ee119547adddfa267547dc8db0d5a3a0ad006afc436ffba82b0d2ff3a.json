@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_21 'does not meet the limit for the secondary metric', but the structured metrics show ad_21's rejected_eligible_area_claim_rate is"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 477, "tokens_out": 116, "latency_ms": 1889}}

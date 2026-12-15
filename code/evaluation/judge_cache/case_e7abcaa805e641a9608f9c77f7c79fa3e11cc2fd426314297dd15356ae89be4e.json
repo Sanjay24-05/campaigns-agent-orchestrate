@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_214 did not meet the secondary limit, but metrics show meets_limit:true."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 439, "tokens_out": 64, "latency_ms": 905}}

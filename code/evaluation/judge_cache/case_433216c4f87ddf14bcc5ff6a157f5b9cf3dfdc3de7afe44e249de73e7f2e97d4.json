@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_34 is excluded as 'not a listed full-budget block', but the structured fields do not contain any field indicating block status or exclus"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 387, "tokens_out": 38, "latency_ms": 823}}

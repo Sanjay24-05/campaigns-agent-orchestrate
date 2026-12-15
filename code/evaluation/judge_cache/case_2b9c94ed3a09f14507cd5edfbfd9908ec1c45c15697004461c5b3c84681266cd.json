@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 435, "tokens_out": 22, "latency_ms": 10186}}
+{"issues": ["The rationale mentions using 'delivery_2057' as a reference and a peer ad 'ad_110' from 'Square', which are not present in the structured fields or metrics.", "The rationale states the goal is to set an engagement target, but the structured objective is 'cost_per_outcome'."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 395, "tokens_out": 90, "latency_ms": 2175}}

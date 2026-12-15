@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The secondary metric, post-publish verification failure rate, also improved from 8.8% to 9.38%.' This is a contradiction. An increase from"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 459, "tokens_out": 146, "latency_ms": 1943}}

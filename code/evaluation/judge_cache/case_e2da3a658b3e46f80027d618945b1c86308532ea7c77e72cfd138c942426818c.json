@@ -1,0 +1,1 @@
+{"issues": ["Narrative states that both ad_28 and ad_29 allocations meet the secondary limit, but metrics show ad_29 in scope_299 has a number_transfer_failure_rate of 13.11"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 408, "tokens_out": 99, "latency_ms": 1798}}

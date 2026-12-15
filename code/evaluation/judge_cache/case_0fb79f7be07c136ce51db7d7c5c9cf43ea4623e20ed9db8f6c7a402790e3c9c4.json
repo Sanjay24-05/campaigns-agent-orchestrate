@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 435, "tokens_out": 22, "latency_ms": 10186}}
+{"issues": ["Narrative states Arm A is left unallocated, but structured fields allocate $160 to ad_81 (Arm A).", "Narrative refers to Arm B having a lower cost per outcome, yet ad_170 has no allocation in the structured fields, making the comparison unsupported."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 626, "tokens_out": 302, "latency_ms": 890}}

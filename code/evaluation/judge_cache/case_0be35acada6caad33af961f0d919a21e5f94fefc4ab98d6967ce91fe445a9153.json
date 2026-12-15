@@ -1,1 +1,1 @@
-{"issues": ["Ad_75's secondary metric, dealer_no_show_rate, is 33.33%, which does not meet the limit of 18%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["Narrative references ad_75 as a competing ad, yet ad_75 is not allocated any budget in the structured fields. The narrative also omits the 25 USD of unallocated"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 396, "tokens_out": 152, "latency_ms": 1567}}

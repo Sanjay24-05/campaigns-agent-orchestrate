@@ -1,1 +1,1 @@
-{"issues": ["Ad_12's seven_day_uninstall_rate is 12.07%, which does not meet the limit of 10%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["Narrative claims that ad_12 in scope_291 is considered in the ranking for max_confirmed_outcomes, but its seven_day_uninstall_rate of 12.07% exceeds the seconda"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 586, "tokens_out": 289, "latency_ms": 816}}

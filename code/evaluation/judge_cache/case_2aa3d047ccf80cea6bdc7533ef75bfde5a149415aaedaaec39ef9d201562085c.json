@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 435, "tokens_out": 22, "latency_ms": 10186}}
+{"issues": ["Narrative states that ad_75 did not meet the secondary limit of dealer_no_show_rate <= 18%, yet the structured metrics indicate that ad_75 meets the limit (meet"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 456, "tokens_out": 64, "latency_ms": 1528}}

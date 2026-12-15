@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims 'Ad_82 has a lower cost per outcome (CPO)', but the structured data shows ad_82 has a CPO of $5.62, which is higher than ad_81's CPO of $3."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 457, "tokens_out": 89, "latency_ms": 4006}}

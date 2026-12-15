@@ -1,0 +1,1 @@
+{"issues": ["The rationale states Ad_132 has a 'lower cost per outcome (CPO) of $6.05 compared to $4.54 for ad_131'. This is factually incorrect; $6.05 is higher than $4.54."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 441, "tokens_out": 140, "latency_ms": 2224}}

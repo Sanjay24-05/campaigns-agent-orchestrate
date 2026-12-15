@@ -1,0 +1,1 @@
+{"issues": ["Narrative incorrectly states that the current account clearance video had more viewers than the product demo first video, contradicting the metric data."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 594, "tokens_out": 315, "latency_ms": 702}}

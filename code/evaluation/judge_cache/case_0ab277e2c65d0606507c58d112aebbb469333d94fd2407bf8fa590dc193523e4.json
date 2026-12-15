@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_34 delivers '13 confirmed outcomes (\u2265 11 required)', but the structured metrics for ad_34 only show 'cost_per_outcome' and 'eligible_cas"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 444, "tokens_out": 83, "latency_ms": 1300}}

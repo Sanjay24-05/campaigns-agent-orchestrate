@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims that the 'order ahead' ad (ad_13) did not meet a cost_per_outcome limit, but no such limit is specified in the structured fields."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 614, "tokens_out": 304, "latency_ms": 896}}

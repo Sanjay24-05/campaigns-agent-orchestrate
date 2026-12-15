@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 429, "tokens_out": 26, "latency_ms": 11197}}
+{"issues": ["The rationale states 'Ad_131... has not yet generated any outcomes', which is consistent with the null primary metric, but the narrative implies a decision to l"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 426, "tokens_out": 141, "latency_ms": 2056}}

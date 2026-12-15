@@ -1,1 +1,1 @@
-{"issues": ["Ad_76's secondary metric of 15.07% is above the limit of 18%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 433, "tokens_out": 28, "latency_ms": 11722}}
+{"issues": [], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 417, "tokens_out": 15, "latency_ms": 813}}

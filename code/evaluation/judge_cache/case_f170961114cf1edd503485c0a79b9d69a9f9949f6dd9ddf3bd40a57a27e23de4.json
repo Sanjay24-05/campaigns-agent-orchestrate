@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the allocations stay within a 'shared cap of $105', but the total budget is $120 and the sum of allocations ($70 + $35 = $105) plus unalloc"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 447, "tokens_out": 61, "latency_ms": 1132}}

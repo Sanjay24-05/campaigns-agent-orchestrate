@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_55 did not meet the secondary limit (qualified_demo_no_show_rate 15.69% > 20%), but metrics indicate it meets the limit (15.69% <= 20%). The"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 408, "tokens_out": 99, "latency_ms": 1798}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_25 'remains unallocated as it does not meet the budget criteria', but the structured fields show ad_25 has a cost_per_outcome of $3.49 a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 421, "tokens_out": 86, "latency_ms": 1263}}

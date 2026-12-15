@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'Ad_21, which has zero outcomes, is left unallocated', but the structured metrics show ad_21's cost_per_outcome is 'unavailable' with statu"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 369, "tokens_out": 120, "latency_ms": 1695}}

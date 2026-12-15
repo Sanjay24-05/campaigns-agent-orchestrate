@@ -1,0 +1,1 @@
+{"issues": ["The narrative claims ad_82 has '12 confirmed outcomes', but this specific count is not present in the structured fields (only cost_per_outcome and substitution_"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 342, "tokens_out": 22, "latency_ms": 2763}}

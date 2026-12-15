@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_113 (scope_854) has the 'lowest' CPO among funded candidates, but the metrics show ad_114 (scope_855) has a lower CPO of 4.91 compared t"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 457, "tokens_out": 54, "latency_ms": 1050}}

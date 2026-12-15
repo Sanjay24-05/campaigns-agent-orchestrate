@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 396, "tokens_out": 22, "latency_ms": 9819}}
+{"issues": ["Narrative states ad_131 will be funded, but allocations list is empty and no ad is funded."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 377, "tokens_out": 58, "latency_ms": 952}}

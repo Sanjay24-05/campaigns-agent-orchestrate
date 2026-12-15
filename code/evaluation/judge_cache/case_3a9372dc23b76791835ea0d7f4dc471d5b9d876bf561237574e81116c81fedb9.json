@@ -1,1 +1,1 @@
-{"issues": ["Ad_183's secondary rate is pending, and it did not meet the limit of 10% for the featured_bar_substitution_rate."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}
+{"issues": ["The findings state that Arm B (ad_183) 'did not meet the limit of 10%', but the structured metrics show the secondary rate for ad_183 is 'pending' with a 'meets"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 362, "tokens_out": 64, "latency_ms": 990}}

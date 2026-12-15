@@ -1,1 +1,1 @@
-{"issues": ["Ad_47's secondary metric, failed_guide_delivery_rate, is 6.12%, which does not meet the limit of 8%."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["Narrative says ad_46 is unallocated because its secondary metric is not provided, but the allocations list already assigns the entire budget to ad_47, contradic"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 377, "tokens_out": 58, "latency_ms": 952}}

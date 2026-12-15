@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_29 has a 'confirmed primary outcome (60)', but the structured metrics show the primary metric 'cost_per_outcome' has a value of 10.26, n"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 395, "tokens_out": 70, "latency_ms": 1187}}

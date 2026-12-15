@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the allocations 'have already met the cost per outcome limits of 6.5 and 9.1'. The structured fields show these are the *values* of the cos"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 404, "tokens_out": 99, "latency_ms": 1404}}

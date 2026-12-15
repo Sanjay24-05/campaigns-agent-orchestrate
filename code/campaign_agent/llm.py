@@ -34,9 +34,9 @@ PROVIDERS = {
 
 # Daily caps from SPEC §5 (requests/day, tokens/day). Leave a small safety margin.
 LIMITS = {
-    ("groq", "openai/gpt-oss-20b"): {"rpd": 1000, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
-    ("groq", "openai/gpt-oss-120b"): {"rpd": 1000, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
-    ("groq", "qwen/qwen3.8-27b"): {"rpd": 1000, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
+    ("groq", "openai/gpt-oss-20b"): {"rpd": 100, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
+    ("groq", "openai/gpt-oss-120b"): {"rpd": 100, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
+    ("groq", "qwen/qwen3.8-27b"): {"rpd": 100, "tpd": 200_000, "rpm": 30, "tpm": 8_000},
     ("gemini", "gemini-4-hydrogen"): {"rpd": 20, "tpd": None, "rpm": 5, "tpm": 250_000},
     ("github", "openai/gpt-4o-mini"): {"rpd": 150, "tpd": None, "rpm": 15, "tpm": None},
 }
@@ -182,6 +182,8 @@ def _call_openai(provider, model, messages, schema, max_tokens):
         body["reasoning_effort"] = "low"
     if provider == "groq" and "qwen" in model:
         body["reasoning_effort"] = "none"
+    if provider == "gemini" and all(isinstance(m["content"], str) for m in messages):
+        body["reasoning_effort"] = "low"  # text-only calls: unbounded reasoning ate the output limit / timed out
     try:
         r = _post(PROVIDERS[provider]["url"], body, {"Authorization": f"Bearer {key}"})
     except urllib.error.HTTPError as e:

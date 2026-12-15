@@ -1,0 +1,1 @@
+{"issues": [], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 477, "tokens_out": 116, "latency_ms": 1889}}

@@ -1,0 +1,1 @@
+{"issues": ["The rationale states Ad_34 has a 'higher secondary metric (eligible_case_return_rate) of 8.51% compared to ad_33', but the metrics show ad_33 has a rate of 7.55"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 449, "tokens_out": 180, "latency_ms": 2265}}

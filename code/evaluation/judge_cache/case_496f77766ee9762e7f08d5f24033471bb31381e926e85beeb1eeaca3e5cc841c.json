@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_21 is the 'lowest-cost eligible cut', but ad_23 has a lower cost_per_outcome ($6.41 vs $9.62). Although ad_23 is ineligible due to the s"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 369, "tokens_out": 180, "latency_ms": 2156}}

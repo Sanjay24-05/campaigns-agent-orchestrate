@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["The rationale states 'Ad_47... did not meet the secondary limit'. However, the structured data for ad_47 shows a 'failed_guide_delivery_rate' of 6.12% with a li"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 426, "tokens_out": 141, "latency_ms": 2056}}

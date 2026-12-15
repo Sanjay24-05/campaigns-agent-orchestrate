@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_51 has a 'cost per outcome (CPO) of $8.85', but the objective is 'net_value' and the primary metric is 'net_value_per_dollar' with a val"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 443, "tokens_out": 96, "latency_ms": 1414}}

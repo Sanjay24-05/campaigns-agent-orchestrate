@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_93 is funded because it has a 'lower cost per outcome' compared to other ads, but the metrics show ad_92 in scope_994 has a lower C"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 459, "tokens_out": 180, "latency_ms": 2242}}

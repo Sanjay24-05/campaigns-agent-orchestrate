@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["The findings state 'Ad_139 had a higher CPO of $6.55 and a secondary metric of 10.87%, which did not meet the limit', but the structured fields show ad_139's se"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 454, "tokens_out": 90, "latency_ms": 1483}}

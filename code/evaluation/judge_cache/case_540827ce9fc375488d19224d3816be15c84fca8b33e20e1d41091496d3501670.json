@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims both ad_220 and ad_221 are funded, but structured allocations only fund ad_220. The narrative also states that ad_221 met the cost per outcome "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 478, "tokens_out": 158, "latency_ms": 1681}}
