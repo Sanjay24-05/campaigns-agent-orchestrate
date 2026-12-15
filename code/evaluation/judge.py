@@ -101,8 +101,10 @@ def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10, deadline: flo
             continue
         pl = _payload(r, out_rows[r["case_id"]])
         cp = CACHE / ("case_" + hashlib.sha256(json.dumps([SYSTEM, pl], sort_keys=True).encode()).hexdigest() + ".json")
-        if cp.exists():
-            c = json.loads(cp.read_text(encoding="utf-8"))
+        c = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else None
+        if c and only and c["usage"]["model"] not in only.split(","):
+            c = None  # verdict from a model outside the requested set (e.g. the 7B writer model): judge again
+        if c:
             JUDGED.append(r["case_id"])
             if c.get("issues"):
                 res[r["case_id"]] = c["issues"]
@@ -132,13 +134,17 @@ def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10, deadline: flo
                             if he.code != 429 or attempt == 3:
                                 raise
                             time.sleep(20 * (attempt + 1))
+                        except OSError:  # dropped connection / timeout
+                            if attempt == 3:
+                                raise
+                            time.sleep(5 * (attempt + 1))
                     prov = "groq"
                 if not isinstance(data, dict) or not isinstance(data.get("cases"), list):
                     raise ValueError("judge output without cases list")
                 u = {"provider": prov, "model": model, "tokens_in": tin, "tokens_out": tout, "latency_ms": lat}
                 USAGE.append({**u, "cache_hit": False, "cases": len(chunk)})
                 break
-            except (urllib.error.URLError, ValueError, KeyError, TimeoutError):
+            except (OSError, ValueError, KeyError):  # OSError covers URLError, timeouts and resets
                 data = None
                 time.sleep(3)
                 continue
@@ -148,6 +154,8 @@ def judge_cases(reqs: list[dict], out_rows: dict, batch: int = 10, deadline: flo
         share = {"provider": u["provider"], "model": u["model"], "tokens_in": u["tokens_in"] // len(chunk),
                  "tokens_out": u["tokens_out"] // len(chunk), "latency_ms": u["latency_ms"]}
         for cid, _, cp in chunk:
+            if cid not in got:  # the model skipped this case: leave it unjudged instead of recording "no issues"
+                continue
             issues = [re.sub(r"\s+", " ", str(x))[:160] for x in (got.get(cid, {}).get("issues") or [])[:3]]
             cp.write_text(json.dumps({"issues": issues, "usage": share}), encoding="utf-8", newline="\n")
             JUDGED.append(cid)
