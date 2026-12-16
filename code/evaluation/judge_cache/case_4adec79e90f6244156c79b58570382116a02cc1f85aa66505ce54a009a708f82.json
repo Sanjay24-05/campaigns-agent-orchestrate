@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that Ad_136 is not funded because its secondary rate of 10.34% exceeds the 12% limit, but the structured metrics show that 10.34% is within"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 452, "tokens_out": 48, "latency_ms": 1013}}

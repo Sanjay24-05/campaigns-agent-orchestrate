@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that the primary outcome for ad_47 is pending confirmation, but the structured metrics show its status as 'confirmed' with a value of 8.78."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 59, "latency_ms": 1078}}

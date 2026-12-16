@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_50 meets the objective of maximizing net value with a 'signed contribution of $22 per qualifying unit', but the structured metrics show "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 439, "tokens_out": 41, "latency_ms": 1146}}

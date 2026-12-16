@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 435, "tokens_out": 22, "latency_ms": 10186}}
+{"issues": ["The rationale states 'The peer ad (ad_81) is not comparable', but ad_81 is the *funded* ad. The peer is ad_82. The rationale incorrectly identifies the funded a"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 418, "tokens_out": 180, "latency_ms": 2515}}

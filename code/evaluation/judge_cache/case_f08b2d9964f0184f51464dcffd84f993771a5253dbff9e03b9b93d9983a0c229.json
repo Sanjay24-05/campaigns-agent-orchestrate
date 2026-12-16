@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 413, "tokens_out": 22, "latency_ms": 10022}}
+{"issues": ["Narrative claims that ad_61 did not meet the secondary limit of 9.8%, yet the structured metrics indicate a secondary value of 9.8% which satisfies the <=12% li"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 431, "tokens_out": 136, "latency_ms": 1727}}

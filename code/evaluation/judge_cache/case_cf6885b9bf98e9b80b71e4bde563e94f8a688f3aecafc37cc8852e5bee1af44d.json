@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'the peer ad is not comparable due to differing goals and windows', but the structured fields show both ad_113 and ad_114 have the same sco"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 369, "tokens_out": 120, "latency_ms": 1695}}

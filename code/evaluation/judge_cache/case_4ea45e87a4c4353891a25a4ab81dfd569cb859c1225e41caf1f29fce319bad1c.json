@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_131 provides 'the required minimum of 8 confirmed outcomes (19 outcomes)', but the structured fields do not contain any data regarding t"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 391, "tokens_out": 69, "latency_ms": 1135}}

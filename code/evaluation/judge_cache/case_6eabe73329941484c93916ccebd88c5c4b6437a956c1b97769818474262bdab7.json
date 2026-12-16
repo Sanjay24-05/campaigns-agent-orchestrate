@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims that the unallocated $41 can be used to fund ad_93 in California, but the structured allocations already assign $70 to ad_93 in scope_322 (Cali"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 674, "tokens_out": 385, "latency_ms": 1228}}

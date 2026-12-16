@@ -1,0 +1,1 @@
+{"issues": ["Narrative states \"No further testing is needed based on these results\" while rationale states \"further testing is needed to confirm this across different audien"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 624, "tokens_out": 165, "latency_ms": 822}}

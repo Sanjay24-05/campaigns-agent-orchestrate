@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 435, "tokens_out": 22, "latency_ms": 10186}}
+{"issues": ["The rationale states that 'The peer ad_102... uses on-image text', but ad_102 is the *funded* ad, not a peer. The peer is ad_101. The rationale confuses the fun"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 418, "tokens_out": 180, "latency_ms": 2515}}

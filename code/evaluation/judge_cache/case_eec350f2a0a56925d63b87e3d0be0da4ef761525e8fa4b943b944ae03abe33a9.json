@@ -1,0 +1,1 @@
+{"issues": ["Narrative states the $125 budget is fully allocated to ad_11, yet allocations show $62 allocated and $63 unallocated."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 439, "tokens_out": 64, "latency_ms": 905}}

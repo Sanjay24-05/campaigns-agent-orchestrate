@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The peer ad (ad_81) is not comparable', but ad_81 is the ad that received the full budget allocation, not a peer ad. The peer ad in the me"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 454, "tokens_out": 90, "latency_ms": 1483}}

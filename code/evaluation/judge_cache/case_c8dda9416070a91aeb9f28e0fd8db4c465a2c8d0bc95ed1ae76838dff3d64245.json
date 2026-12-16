@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that ad_135 is funded because its cost per outcome ($4.91) meets the objective, implying it is superior or the only valid option. However, "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 409, "tokens_out": 180, "latency_ms": 2289}}

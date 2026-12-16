@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims the shared cap is $115, but the structured fields show a total budget of $130 and an unallocated amount of $15, implying the cap or limit i"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 401, "tokens_out": 101, "latency_ms": 1336}}

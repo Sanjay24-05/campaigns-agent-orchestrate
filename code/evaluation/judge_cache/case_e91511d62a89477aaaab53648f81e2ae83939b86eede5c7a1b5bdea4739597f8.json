@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 458, "tokens_out": 37, "latency_ms": 6707}}
+{"issues": ["Narrative claims a spend per arm of $723.84 and outcomes of 112 (English) and 224 (Telugu), yet the structured plan allocates only $120 to ad_190 and $0 to ad_8"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 556, "tokens_out": 185, "latency_ms": 892}}

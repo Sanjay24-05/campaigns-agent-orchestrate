@@ -1,0 +1,1 @@
+{"issues": ["Narrative mentions an unallocated budget of $732.72 and references a delivery_2348 spend, neither of which appear in the structured fields."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 431, "tokens_out": 136, "latency_ms": 1727}}

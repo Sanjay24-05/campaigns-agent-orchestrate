@@ -1,0 +1,1 @@
+{"issues": ["Narrative references cost per outcome values (3.65 and 6.18) which are not present in the structured metrics; the objective is net_value, not cost per outcome. "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 416, "tokens_out": 81, "latency_ms": 1643}}

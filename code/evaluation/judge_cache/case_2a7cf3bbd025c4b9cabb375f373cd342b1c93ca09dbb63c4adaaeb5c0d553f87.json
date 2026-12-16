@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["Narrative claims ad_71 does not meet the secondary limit of 10% for invalid_campaign_code_rate, but the metric shows 9.09% which meets the limit.", "Narrative states the remaining $15 will be used to test ad_72, yet the structured data lists $15 as unallocated and does not allocate it to any ad."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 448, "tokens_out": 87, "latency_ms": 1185}}

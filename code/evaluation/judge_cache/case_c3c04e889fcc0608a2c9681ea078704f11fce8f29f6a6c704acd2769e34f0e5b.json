@@ -1,0 +1,1 @@
+{"issues": ["The rationale states 'The peer ad (ad_33) is not comparable due to differing delivery windows', but ad_33 is the funded ad in the current plan, not a peer or re"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 421, "tokens_out": 86, "latency_ms": 1263}}

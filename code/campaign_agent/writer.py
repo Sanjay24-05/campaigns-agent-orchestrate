@@ -7,6 +7,7 @@ Output: code/cache/writer.json  {case_id: {...}}
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -225,6 +226,7 @@ Return {"cases":[...]} with one object per case_id."""
 
 
 FORCE_CHAIN: list[tuple[str, str]] | None = None
+MAX_TOKENS = 2200
 
 
 def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple[dict, object]:
@@ -253,7 +255,7 @@ def write_batch(fs: list[dict], rot: int, feedback: dict | None = None) -> tuple
         bad = [c["case_id"] for c in d["cases"] if len((c.get("rationale") or "").strip()) < 40]
         return f"empty rationale {bad}" if bad else None
 
-    r = call_chain("write", msgs, SCHEMA, max_tokens=2200, validate=validate,
+    r = call_chain("write", msgs, SCHEMA, max_tokens=MAX_TOKENS, validate=validate,
                    chain=FORCE_CHAIN or rotated("write", rot))
     return {c["case_id"]: c for c in r.data["cases"]}, r
 
@@ -270,9 +272,11 @@ def main() -> int:
     ap.add_argument("--local", action="store_true", help="write with local Ollama qwen2.5:7b only")
     ap.add_argument("--feedback-file", default="", help="JSON {case_id: [reviewer notes]} -> rewrite those cases once")
     ap.add_argument("--chain", default="", help="provider:model,... to force a chain (e.g. groq:qwen/qwen3.8-27b)")
+    ap.add_argument("--max-tokens", type=int, default=2200, help="output limit (raise it for reasoning models)")
     ap.add_argument("--shard", default="", help="i/n: process only cases whose index mod n == i")
     a = ap.parse_args()
-    global FORCE_CHAIN
+    global FORCE_CHAIN, MAX_TOKENS
+    MAX_TOKENS = a.max_tokens
     if a.local:
         FORCE_CHAIN = [("ollama", "qwen2.5:7b")]
     elif a.chain:
@@ -305,11 +309,13 @@ def main() -> int:
                   and store[r["case_id"]].get("_facts_hash") == facts_hash(fmap[r["case_id"]])
                   and not store[r["case_id"]].get("_retried")}
     ungrounded = {k: ["numbers not in FACTS: " + ", ".join(v)] for k, v in ungrounded.items() if v}
-    judge_fb = {}
+    judge_fb, fb_hash = {}, {}
     if a.feedback_file:  # LLM-judge notes on the current text (evaluator WARN) -> one rewrite each
         for cid, issues in json.loads(Path(a.feedback_file).read_text(encoding="utf-8")).items():
             e = store.get(cid, {})
-            if issues and cid in fmap and not e.get("_judge_retried") and e.get("_facts_hash") == facts_hash(fmap[cid]):
+            h = hashlib.sha256(json.dumps(issues).encode()).hexdigest()[:16]  # one rewrite per distinct set of notes
+            if issues and cid in fmap and e.get("_judge_fb") != h and e.get("_facts_hash") == facts_hash(fmap[cid]):
+                fb_hash[cid] = h
                 judge_fb[cid] = ["reviewer: " + x for x in issues]
     for cid, v in judge_fb.items():
         ungrounded[cid] = ungrounded.get(cid, []) + v
@@ -330,7 +336,7 @@ def main() -> int:
             e = disk.get(r["case_id"], {})
             return (e.get("_facts_hash") != facts_hash(fmap[r["case_id"]]) or bool(well_formed(e))
                     or (r["case_id"] in ungrounded and not e.get("_retried") and r["case_id"] not in judge_fb)
-                    or (r["case_id"] in judge_fb and not e.get("_judge_retried"))
+                    or (r["case_id"] in judge_fb and e.get("_judge_fb") != fb_hash[r["case_id"]])
                     or (fmap[r["case_id"]].get("wants_creative") and not creative_ok(e)))
         chunk = [r for r in chunk if needs(r)]
         if not chunk:
@@ -343,7 +349,7 @@ def main() -> int:
                     "tokens_out": res.tokens_out, "latency_ms": res.latency_ms, "cache_hit": res.cache_hit,
                     "prompt_hash": res.prompt_hash, "attempts": res.attempts, "batch_size": len(chunk)}
             out = {cid: dict(v, _meta=meta, _facts_hash=facts_hash(fmap[cid]), **({"_retried": True} if cid in fb else {}),
-                                **({"_judge_retried": True} if cid in judge_fb else {}))
+                                **({"_judge_fb": fb_hash[cid]} if cid in judge_fb else {}))
                    for cid, v in got.items()}
         except LLMError as e:
             out = {}

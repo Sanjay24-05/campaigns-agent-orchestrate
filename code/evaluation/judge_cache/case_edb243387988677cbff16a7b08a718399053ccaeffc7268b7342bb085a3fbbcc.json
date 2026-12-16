@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 379, "tokens_out": 22, "latency_ms": 9603}}
+{"issues": ["Narrative states ad_93 has a net value of $289.00, but the metrics provide only a net_value_per_dollar ratio of 2.12 and no net value figure. The narrative also"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 413, "tokens_out": 85, "latency_ms": 1318}}

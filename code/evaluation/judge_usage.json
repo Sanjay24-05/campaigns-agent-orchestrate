@@ -1,262 +1,262 @@
 [
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 392,
+  "tokens_out": 63,
+  "latency_ms": 1009,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
   "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 85,
-  "latency_ms": 2575,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 85,
-  "latency_ms": 2575,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 85,
-  "latency_ms": 2575,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 85,
-  "latency_ms": 2575,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 344,
-  "tokens_out": 31,
-  "latency_ms": 1527,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-120b",
-  "tokens_in": 387,
-  "tokens_out": 71,
-  "latency_ms": 2411,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
+  "tokens_in": 451,
+  "tokens_out": 93,
+  "latency_ms": 1495,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
+  "tokens_in": 392,
+  "tokens_out": 63,
+  "latency_ms": 1009,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 451,
+  "tokens_out": 93,
+  "latency_ms": 1495,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 85,
+  "latency_ms": 2575,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 41,
+  "latency_ms": 1146,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 392,
+  "tokens_out": 63,
+  "latency_ms": 1009,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 41,
+  "latency_ms": 1146,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 41,
+  "latency_ms": 1146,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 85,
+  "latency_ms": 2575,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 41,
+  "latency_ms": 1146,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 392,
+  "tokens_out": 63,
+  "latency_ms": 1009,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 41,
+  "latency_ms": 1146,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 85,
+  "latency_ms": 2575,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 392,
+  "tokens_out": 63,
+  "latency_ms": 1009,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 85,
+  "latency_ms": 2575,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 409,
+  "tokens_out": 180,
+  "latency_ms": 2289,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 39,
+  "latency_ms": 682,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 53,
+  "latency_ms": 1209,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 344,
+  "tokens_out": 31,
+  "latency_ms": 1527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 39,
+  "latency_ms": 682,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 53,
+  "latency_ms": 1209,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 409,
+  "tokens_out": 180,
+  "latency_ms": 2289,
   "cache_hit": true,
   "cases": 1
  },
@@ -289,109 +289,10 @@
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
   "model": "qwen/qwen3.8-27b",
-  "tokens_in": 415,
-  "tokens_out": 90,
-  "latency_ms": 2481,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 426,
-  "tokens_out": 25,
-  "latency_ms": 10503,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 415,
-  "tokens_out": 90,
-  "latency_ms": 2481,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "tokens_in": 409,
+  "tokens_out": 180,
+  "latency_ms": 2289,
   "cache_hit": true,
   "cases": 1
  },
@@ -407,63 +308,18 @@
  {
   "provider": "groq",
   "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
+  "tokens_in": 409,
+  "tokens_out": 180,
+  "latency_ms": 2289,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 404,
-  "tokens_out": 33,
-  "latency_ms": 1347,
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 39,
+  "latency_ms": 682,
   "cache_hit": true,
   "cases": 1
  },
@@ -479,6 +335,78 @@
  {
   "provider": "groq",
   "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 53,
+  "latency_ms": 1209,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 581,
+  "tokens_out": 37,
+  "latency_ms": 571,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 39,
+  "latency_ms": 682,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 415,
+  "tokens_out": 90,
+  "latency_ms": 2481,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 431,
+  "tokens_out": 54,
+  "latency_ms": 1201,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 431,
+  "tokens_out": 54,
+  "latency_ms": 1201,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 39,
+  "latency_ms": 682,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 415,
+  "tokens_out": 90,
+  "latency_ms": 2481,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
   "tokens_in": 404,
   "tokens_out": 33,
   "latency_ms": 1347,
@@ -487,28 +415,100 @@
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 33,
+  "latency_ms": 1347,
   "cache_hit": true,
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 53,
+  "latency_ms": 1209,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 33,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 33,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 33,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 431,
+  "tokens_out": 54,
+  "latency_ms": 1201,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 431,
+  "tokens_out": 54,
+  "latency_ms": 1201,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 33,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 431,
+  "tokens_out": 54,
+  "latency_ms": 1201,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
+  "tokens_in": 484,
+  "tokens_out": 342,
+  "latency_ms": 3814,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 28,
+  "latency_ms": 752,
   "cache_hit": true,
   "cases": 1
  },
@@ -541,10 +541,10 @@
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 415,
-  "tokens_out": 94,
-  "latency_ms": 1834,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 28,
+  "latency_ms": 752,
   "cache_hit": true,
   "cases": 1
  },
@@ -585,11 +585,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 28,
+  "latency_ms": 752,
   "cache_hit": true,
   "cases": 1
  },
@@ -603,11 +603,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 28,
+  "latency_ms": 752,
   "cache_hit": true,
   "cases": 1
  },
@@ -657,11 +657,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 125,
+  "latency_ms": 1776,
   "cache_hit": true,
   "cases": 1
  },
@@ -675,11 +675,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 609,
+  "tokens_out": 89,
+  "latency_ms": 4379,
   "cache_hit": true,
   "cases": 1
  },
@@ -693,11 +693,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 28,
+  "latency_ms": 752,
   "cache_hit": true,
   "cases": 1
  },
@@ -711,11 +711,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 444,
-  "tokens_out": 38,
-  "latency_ms": 13737,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 566,
+  "tokens_out": 114,
+  "latency_ms": 789,
   "cache_hit": true,
   "cases": 1
  },
@@ -729,56 +729,56 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 125,
+  "latency_ms": 1776,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 414,
-  "tokens_out": 49,
-  "latency_ms": 1303,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 391,
+  "tokens_out": 69,
+  "latency_ms": 1135,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 391,
+  "tokens_out": 69,
+  "latency_ms": 1135,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 391,
+  "tokens_out": 69,
+  "latency_ms": 1135,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 391,
+  "tokens_out": 69,
+  "latency_ms": 1135,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 391,
+  "tokens_out": 69,
+  "latency_ms": 1135,
   "cache_hit": true,
   "cases": 1
  },
@@ -793,19 +793,19 @@
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 350,
+  "tokens_out": 14,
+  "latency_ms": 527,
   "cache_hit": true,
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 350,
+  "tokens_out": 14,
+  "latency_ms": 527,
   "cache_hit": true,
   "cases": 1
  },
@@ -819,11 +819,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 350,
+  "tokens_out": 14,
+  "latency_ms": 527,
   "cache_hit": true,
   "cases": 1
  },
@@ -837,11 +837,29 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 483,
+  "tokens_out": 87,
+  "latency_ms": 739,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 350,
+  "tokens_out": 14,
+  "latency_ms": 527,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 350,
+  "tokens_out": 14,
+  "latency_ms": 527,
   "cache_hit": true,
   "cases": 1
  },
@@ -855,65 +873,47 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 378,
+  "tokens_out": 28,
+  "latency_ms": 855,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 378,
+  "tokens_out": 28,
+  "latency_ms": 855,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 90,
+  "latency_ms": 2175,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 390,
-  "tokens_out": 105,
-  "latency_ms": 1813,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 378,
+  "tokens_out": 28,
+  "latency_ms": 855,
   "cache_hit": true,
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 379,
-  "tokens_out": 22,
-  "latency_ms": 9603,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 378,
+  "tokens_out": 28,
+  "latency_ms": 855,
   "cache_hit": true,
   "cases": 1
  },
@@ -927,11 +927,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 378,
+  "tokens_out": 28,
+  "latency_ms": 855,
   "cache_hit": true,
   "cases": 1
  },
@@ -945,11 +945,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 576,
+  "tokens_out": 405,
+  "latency_ms": 833,
   "cache_hit": true,
   "cases": 1
  },
@@ -981,74 +981,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
   "provider": "groq",
   "model": "qwen/qwen3.8-27b",
-  "tokens_in": 410,
-  "tokens_out": 90,
-  "latency_ms": 4952,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 410,
-  "tokens_out": 90,
-  "latency_ms": 4952,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
+  "tokens_in": 403,
+  "tokens_out": 51,
+  "latency_ms": 908,
   "cache_hit": true,
   "cases": 1
  },
@@ -1064,9 +1001,54 @@
  {
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
+  "tokens_in": 561,
+  "tokens_out": 95,
+  "latency_ms": 452,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 51,
+  "latency_ms": 908,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 51,
+  "latency_ms": 908,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 410,
+  "tokens_out": 90,
+  "latency_ms": 4952,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 51,
+  "latency_ms": 908,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 51,
+  "latency_ms": 908,
   "cache_hit": true,
   "cases": 1
  },
@@ -1089,11 +1071,101 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 410,
+  "tokens_out": 90,
+  "latency_ms": 4952,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 419,
+  "tokens_out": 28,
+  "latency_ms": 687,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 419,
+  "tokens_out": 28,
+  "latency_ms": 687,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 419,
+  "tokens_out": 28,
+  "latency_ms": 687,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 624,
+  "tokens_out": 74,
+  "latency_ms": 377,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 419,
+  "tokens_out": 28,
+  "latency_ms": 687,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 419,
+  "tokens_out": 28,
+  "latency_ms": 687,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 447,
+  "tokens_out": 61,
+  "latency_ms": 1132,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 447,
+  "tokens_out": 61,
+  "latency_ms": 1132,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 447,
+  "tokens_out": 61,
+  "latency_ms": 1132,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 447,
+  "tokens_out": 61,
+  "latency_ms": 1132,
   "cache_hit": true,
   "cases": 1
  },
@@ -1107,11 +1179,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 447,
+  "tokens_out": 61,
+  "latency_ms": 1132,
   "cache_hit": true,
   "cases": 1
  },
@@ -1125,83 +1197,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 435,
-  "tokens_out": 22,
-  "latency_ms": 10186,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 421,
-  "tokens_out": 79,
-  "latency_ms": 2441,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 28,
+  "latency_ms": 1052,
   "cache_hit": true,
   "cases": 1
  },
@@ -1215,11 +1215,29 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 639,
+  "tokens_out": 95,
+  "latency_ms": 558,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 28,
+  "latency_ms": 1052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 62,
+  "latency_ms": 1045,
   "cache_hit": true,
   "cases": 1
  },
@@ -1233,11 +1251,29 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 512,
+  "tokens_out": 95,
+  "latency_ms": 549,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 28,
+  "latency_ms": 1052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 28,
+  "latency_ms": 1052,
   "cache_hit": true,
   "cases": 1
  },
@@ -1251,65 +1287,29 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 28,
+  "latency_ms": 1052,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 434,
-  "tokens_out": 134,
-  "latency_ms": 3052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 401,
+  "tokens_out": 101,
+  "latency_ms": 1336,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 434,
-  "tokens_out": 134,
-  "latency_ms": 3052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 434,
-  "tokens_out": 134,
-  "latency_ms": 3052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 401,
+  "tokens_out": 101,
+  "latency_ms": 1336,
   "cache_hit": true,
   "cases": 1
  },
@@ -1341,11 +1341,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 411,
-  "tokens_out": 38,
-  "latency_ms": 13685,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 401,
+  "tokens_out": 101,
+  "latency_ms": 1336,
   "cache_hit": true,
   "cases": 1
  },
@@ -1359,29 +1359,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
   "provider": "groq",
-  "model": "openai/gpt-oss-20b",
-  "tokens_in": 434,
-  "tokens_out": 134,
-  "latency_ms": 3052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 62,
+  "latency_ms": 1045,
   "cache_hit": true,
   "cases": 1
  },
@@ -1396,46 +1378,10 @@
  },
  {
   "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 427,
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 535,
   "tokens_out": 71,
-  "latency_ms": 2032,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 427,
-  "tokens_out": 71,
-  "latency_ms": 2032,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 427,
-  "tokens_out": 71,
-  "latency_ms": 2032,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
+  "latency_ms": 666,
   "cache_hit": true,
   "cases": 1
  },
@@ -1449,11 +1395,11 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 427,
+  "tokens_out": 71,
+  "latency_ms": 2032,
   "cache_hit": true,
   "cases": 1
  },
@@ -1467,1866 +1413,3090 @@
   "cases": 1
  },
  {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 396,
-  "tokens_out": 22,
-  "latency_ms": 9819,
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 62,
+  "latency_ms": 1045,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
   "model": "qwen/qwen3.8-27b",
-  "tokens_in": 403,
-  "tokens_out": 90,
-  "latency_ms": 2727,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 403,
-  "tokens_out": 90,
-  "latency_ms": 2727,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 403,
-  "tokens_out": 90,
-  "latency_ms": 2727,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 403,
-  "tokens_out": 90,
-  "latency_ms": 2727,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 443,
-  "tokens_out": 69,
-  "latency_ms": 3224,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 397,
-  "tokens_out": 66,
-  "latency_ms": 2052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 397,
-  "tokens_out": 66,
-  "latency_ms": 2052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 397,
-  "tokens_out": 66,
-  "latency_ms": 2052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 397,
-  "tokens_out": 66,
-  "latency_ms": 2052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 399,
-  "tokens_out": 32,
-  "latency_ms": 12354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 397,
-  "tokens_out": 66,
-  "latency_ms": 2052,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 352,
-  "tokens_out": 90,
-  "latency_ms": 2377,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 352,
-  "tokens_out": 90,
-  "latency_ms": 2377,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 352,
-  "tokens_out": 90,
-  "latency_ms": 2377,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 429,
-  "tokens_out": 26,
-  "latency_ms": 11197,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
   "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
+  "tokens_out": 71,
+  "latency_ms": 2032,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 438,
-  "tokens_out": 41,
-  "latency_ms": 1523,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 413,
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 518,
   "tokens_out": 87,
-  "latency_ms": 2369,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 413,
-  "tokens_out": 87,
-  "latency_ms": 2369,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 385,
-  "tokens_out": 90,
-  "latency_ms": 2697,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 427,
-  "tokens_out": 25,
-  "latency_ms": 10939,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 385,
-  "tokens_out": 90,
-  "latency_ms": 2697,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 387,
-  "tokens_out": 61,
-  "latency_ms": 1861,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 390,
-  "tokens_out": 88,
-  "latency_ms": 2611,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 409,
-  "tokens_out": 22,
-  "latency_ms": 9900,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 412,
-  "tokens_out": 32,
-  "latency_ms": 12316,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 430,
-  "tokens_out": 41,
-  "latency_ms": 1811,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 400,
-  "tokens_out": 32,
-  "latency_ms": 12331,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 373,
-  "tokens_out": 58,
-  "latency_ms": 3354,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 394,
-  "tokens_out": 22,
-  "latency_ms": 9785,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 398,
-  "tokens_out": 31,
-  "latency_ms": 12141,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 420,
-  "tokens_out": 30,
-  "latency_ms": 11906,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 384,
-  "tokens_out": 22,
-  "latency_ms": 9769,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "groq",
-  "model": "qwen/qwen3.8-27b",
-  "tokens_in": 420,
-  "tokens_out": 43,
-  "latency_ms": 1429,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 413,
-  "tokens_out": 22,
-  "latency_ms": 10022,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 433,
-  "tokens_out": 28,
-  "latency_ms": 11722,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 458,
-  "tokens_out": 37,
-  "latency_ms": 6707,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 458,
-  "tokens_out": 37,
-  "latency_ms": 6707,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 458,
-  "tokens_out": 37,
-  "latency_ms": 6707,
-  "cache_hit": true,
-  "cases": 1
- },
- {
-  "provider": "ollama",
-  "model": "qwen2.5:7b",
-  "tokens_in": 458,
-  "tokens_out": 37,
-  "latency_ms": 6707,
+  "latency_ms": 615,
   "cache_hit": true,
   "cases": 1
  },
  {
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
-  "tokens_in": 4165,
-  "tokens_out": 128,
+  "tokens_in": 434,
+  "tokens_out": 134,
+  "latency_ms": 3052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 401,
+  "tokens_out": 101,
+  "latency_ms": 1336,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 427,
+  "tokens_out": 71,
+  "latency_ms": 2032,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 538,
+  "tokens_out": 78,
+  "latency_ms": 568,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
   "latency_ms": 918,
-  "cache_hit": false,
-  "cases": 10
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 401,
+  "tokens_out": 101,
+  "latency_ms": 1336,
+  "cache_hit": true,
+  "cases": 1
  },
  {
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
-  "tokens_in": 3865,
-  "tokens_out": 480,
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 376,
+  "tokens_out": 28,
+  "latency_ms": 648,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 464,
+  "tokens_out": 159,
+  "latency_ms": 1978,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 376,
+  "tokens_out": 28,
+  "latency_ms": 648,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 90,
+  "latency_ms": 2727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 90,
+  "latency_ms": 2727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 90,
+  "latency_ms": 2727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 403,
+  "tokens_out": 90,
+  "latency_ms": 2727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 376,
+  "tokens_out": 28,
+  "latency_ms": 648,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 376,
+  "tokens_out": 28,
+  "latency_ms": 648,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 69,
+  "latency_ms": 3224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 376,
+  "tokens_out": 28,
+  "latency_ms": 648,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 38,
+  "latency_ms": 823,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 397,
+  "tokens_out": 66,
+  "latency_ms": 2052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 38,
+  "latency_ms": 823,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 397,
+  "tokens_out": 66,
+  "latency_ms": 2052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 38,
+  "latency_ms": 823,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 38,
+  "latency_ms": 823,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 12,
+  "latency_ms": 918,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 38,
+  "latency_ms": 823,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 397,
+  "tokens_out": 66,
+  "latency_ms": 2052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 444,
+  "tokens_out": 83,
+  "latency_ms": 1300,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 397,
+  "tokens_out": 66,
+  "latency_ms": 2052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 444,
+  "tokens_out": 83,
+  "latency_ms": 1300,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
   "latency_ms": 1489,
-  "cache_hit": false,
-  "cases": 10
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 397,
+  "tokens_out": 66,
+  "latency_ms": 2052,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 444,
+  "tokens_out": 83,
+  "latency_ms": 1300,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 444,
+  "tokens_out": 83,
+  "latency_ms": 1300,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 444,
+  "tokens_out": 83,
+  "latency_ms": 1300,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 554,
+  "tokens_out": 150,
+  "latency_ms": 882,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 126,
+  "latency_ms": 1719,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 41,
+  "latency_ms": 833,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 352,
+  "tokens_out": 90,
+  "latency_ms": 2377,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 41,
+  "latency_ms": 833,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 41,
+  "latency_ms": 833,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 41,
+  "latency_ms": 833,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 352,
+  "tokens_out": 90,
+  "latency_ms": 2377,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 681,
+  "tokens_out": 221,
+  "latency_ms": 669,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 352,
+  "tokens_out": 90,
+  "latency_ms": 2377,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 41,
+  "latency_ms": 833,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 386,
+  "tokens_out": 48,
+  "latency_ms": 1489,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 41,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 506,
+  "tokens_out": 156,
+  "latency_ms": 633,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 41,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 41,
+  "latency_ms": 1523,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 41,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 426,
+  "tokens_out": 141,
+  "latency_ms": 2056,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 41,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 41,
+  "latency_ms": 1347,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 54,
+  "latency_ms": 1050,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 54,
+  "latency_ms": 1050,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 578,
+  "tokens_out": 166,
+  "latency_ms": 726,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 477,
+  "tokens_out": 116,
+  "latency_ms": 1889,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 54,
+  "latency_ms": 1050,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 54,
+  "latency_ms": 1050,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 87,
+  "latency_ms": 2369,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 87,
+  "latency_ms": 2369,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 54,
+  "latency_ms": 1050,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 28,
+  "latency_ms": 697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 498,
+  "tokens_out": 188,
+  "latency_ms": 430,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 28,
+  "latency_ms": 697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 385,
+  "tokens_out": 90,
+  "latency_ms": 2697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 28,
+  "latency_ms": 697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 28,
+  "latency_ms": 697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 439,
+  "tokens_out": 28,
+  "latency_ms": 697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 70,
+  "latency_ms": 1187,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 521,
+  "tokens_out": 96,
+  "latency_ms": 623,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 70,
+  "latency_ms": 1187,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 508,
+  "tokens_out": 331,
+  "latency_ms": 929,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 454,
+  "tokens_out": 90,
+  "latency_ms": 1483,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 70,
+  "latency_ms": 1187,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 70,
+  "latency_ms": 1187,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 555,
+  "tokens_out": 94,
+  "latency_ms": 1408,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 395,
+  "tokens_out": 70,
+  "latency_ms": 1187,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 385,
+  "tokens_out": 90,
+  "latency_ms": 2697,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 432,
+  "tokens_out": 14,
+  "latency_ms": 580,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 379,
+  "tokens_out": 56,
+  "latency_ms": 1064,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 61,
+  "latency_ms": 1861,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 432,
+  "tokens_out": 14,
+  "latency_ms": 580,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 432,
+  "tokens_out": 14,
+  "latency_ms": 580,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 432,
+  "tokens_out": 14,
+  "latency_ms": 580,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 379,
+  "tokens_out": 56,
+  "latency_ms": 1064,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 432,
+  "tokens_out": 14,
+  "latency_ms": 580,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 180,
+  "latency_ms": 2156,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 180,
+  "latency_ms": 2156,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 180,
+  "latency_ms": 2156,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 61,
+  "latency_ms": 1861,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 379,
+  "tokens_out": 56,
+  "latency_ms": 1064,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 180,
+  "latency_ms": 2156,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 387,
+  "tokens_out": 61,
+  "latency_ms": 1861,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 426,
+  "tokens_out": 17,
+  "latency_ms": 349,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 28,
+  "latency_ms": 676,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 28,
+  "latency_ms": 676,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 28,
+  "latency_ms": 676,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 28,
+  "latency_ms": 676,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 435,
+  "tokens_out": 28,
+  "latency_ms": 676,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 429,
+  "tokens_out": 67,
+  "latency_ms": 1090,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 452,
+  "tokens_out": 48,
+  "latency_ms": 1013,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 452,
+  "tokens_out": 48,
+  "latency_ms": 1013,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 452,
+  "tokens_out": 48,
+  "latency_ms": 1013,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 452,
+  "tokens_out": 48,
+  "latency_ms": 1013,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 452,
+  "tokens_out": 48,
+  "latency_ms": 1013,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 59,
+  "latency_ms": 1078,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 59,
+  "latency_ms": 1078,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 59,
+  "latency_ms": 1078,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 429,
+  "tokens_out": 67,
+  "latency_ms": 1090,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 687,
+  "tokens_out": 105,
+  "latency_ms": 575,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 59,
+  "latency_ms": 1078,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 487,
+  "tokens_out": 73,
+  "latency_ms": 747,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 413,
+  "tokens_out": 59,
+  "latency_ms": 1078,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 630,
+  "tokens_out": 112,
+  "latency_ms": 758,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 64,
+  "latency_ms": 1048,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 467,
+  "tokens_out": 55,
+  "latency_ms": 1204,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 64,
+  "latency_ms": 1048,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 467,
+  "tokens_out": 55,
+  "latency_ms": 1204,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 467,
+  "tokens_out": 55,
+  "latency_ms": 1204,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 467,
+  "tokens_out": 55,
+  "latency_ms": 1204,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 438,
+  "tokens_out": 64,
+  "latency_ms": 1048,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 492,
+  "tokens_out": 72,
+  "latency_ms": 435,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 467,
+  "tokens_out": 55,
+  "latency_ms": 1204,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 436,
+  "tokens_out": 28,
+  "latency_ms": 1303,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 436,
+  "tokens_out": 28,
+  "latency_ms": 1303,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 540,
+  "tokens_out": 70,
+  "latency_ms": 633,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 409,
+  "tokens_out": 81,
+  "latency_ms": 1271,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 514,
+  "tokens_out": 89,
+  "latency_ms": 518,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 436,
+  "tokens_out": 28,
+  "latency_ms": 1303,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 694,
+  "tokens_out": 81,
+  "latency_ms": 639,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 409,
+  "tokens_out": 81,
+  "latency_ms": 1271,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 436,
+  "tokens_out": 28,
+  "latency_ms": 1303,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 436,
+  "tokens_out": 28,
+  "latency_ms": 1303,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 404,
+  "tokens_out": 59,
+  "latency_ms": 987,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 406,
+  "tokens_out": 28,
+  "latency_ms": 1055,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 404,
+  "tokens_out": 59,
+  "latency_ms": 987,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 406,
+  "tokens_out": 28,
+  "latency_ms": 1055,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 404,
+  "tokens_out": 59,
+  "latency_ms": 987,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 406,
+  "tokens_out": 28,
+  "latency_ms": 1055,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 406,
+  "tokens_out": 28,
+  "latency_ms": 1055,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 406,
+  "tokens_out": 28,
+  "latency_ms": 1055,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 430,
+  "tokens_out": 41,
+  "latency_ms": 1811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 404,
+  "tokens_out": 59,
+  "latency_ms": 987,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 64,
+  "latency_ms": 990,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 404,
+  "tokens_out": 59,
+  "latency_ms": 987,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 362,
+  "tokens_out": 64,
+  "latency_ms": 990,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 38,
+  "latency_ms": 1040,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 38,
+  "latency_ms": 1040,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 38,
+  "latency_ms": 1040,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 466,
+  "tokens_out": 70,
+  "latency_ms": 1140,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 589,
+  "tokens_out": 61,
+  "latency_ms": 286,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 38,
+  "latency_ms": 1040,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 655,
+  "tokens_out": 80,
+  "latency_ms": 650,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 446,
+  "tokens_out": 38,
+  "latency_ms": 1040,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 442,
+  "tokens_out": 38,
+  "latency_ms": 1087,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 442,
+  "tokens_out": 38,
+  "latency_ms": 1087,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 442,
+  "tokens_out": 38,
+  "latency_ms": 1087,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 442,
+  "tokens_out": 38,
+  "latency_ms": 1087,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 500,
+  "tokens_out": 77,
+  "latency_ms": 638,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 92,
+  "latency_ms": 1621,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 442,
+  "tokens_out": 38,
+  "latency_ms": 1087,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 511,
+  "tokens_out": 14,
+  "latency_ms": 585,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 81,
+  "latency_ms": 1643,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 92,
+  "latency_ms": 1621,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 416,
+  "tokens_out": 81,
+  "latency_ms": 1643,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 373,
+  "tokens_out": 58,
+  "latency_ms": 3354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 92,
+  "latency_ms": 1621,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 524,
+  "tokens_out": 66,
+  "latency_ms": 969,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 448,
+  "tokens_out": 92,
+  "latency_ms": 1621,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 381,
+  "tokens_out": 44,
+  "latency_ms": 730,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 99,
+  "latency_ms": 1404,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 381,
+  "tokens_out": 44,
+  "latency_ms": 730,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 99,
+  "latency_ms": 1404,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 381,
+  "tokens_out": 44,
+  "latency_ms": 730,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 99,
+  "latency_ms": 1404,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 381,
+  "tokens_out": 44,
+  "latency_ms": 730,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 99,
+  "latency_ms": 1404,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 381,
+  "tokens_out": 44,
+  "latency_ms": 730,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 404,
+  "tokens_out": 99,
+  "latency_ms": 1404,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 512,
+  "tokens_out": 191,
+  "latency_ms": 677,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 441,
+  "tokens_out": 140,
+  "latency_ms": 2224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 633,
+  "tokens_out": 86,
+  "latency_ms": 573,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 441,
+  "tokens_out": 140,
+  "latency_ms": 2224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 649,
+  "tokens_out": 118,
+  "latency_ms": 713,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 441,
+  "tokens_out": 140,
+  "latency_ms": 2224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 532,
+  "tokens_out": 101,
+  "latency_ms": 681,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 441,
+  "tokens_out": 140,
+  "latency_ms": 2224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 443,
+  "tokens_out": 77,
+  "latency_ms": 2485,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 441,
+  "tokens_out": 140,
+  "latency_ms": 2224,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 351,
+  "tokens_out": 112,
+  "latency_ms": 1143,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 421,
+  "tokens_out": 86,
+  "latency_ms": 1263,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 351,
+  "tokens_out": 112,
+  "latency_ms": 1143,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 421,
+  "tokens_out": 86,
+  "latency_ms": 1263,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 516,
+  "tokens_out": 216,
+  "latency_ms": 707,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 421,
+  "tokens_out": 86,
+  "latency_ms": 1263,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 351,
+  "tokens_out": 112,
+  "latency_ms": 1143,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 421,
+  "tokens_out": 86,
+  "latency_ms": 1263,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 515,
+  "tokens_out": 148,
+  "latency_ms": 723,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 421,
+  "tokens_out": 86,
+  "latency_ms": 1263,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 436,
+  "tokens_out": 47,
+  "latency_ms": 1130,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 180,
+  "latency_ms": 2242,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 436,
+  "tokens_out": 47,
+  "latency_ms": 1130,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 180,
+  "latency_ms": 2242,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 436,
+  "tokens_out": 47,
+  "latency_ms": 1130,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 180,
+  "latency_ms": 2242,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 436,
+  "tokens_out": 47,
+  "latency_ms": 1130,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 180,
+  "latency_ms": 2242,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 436,
+  "tokens_out": 47,
+  "latency_ms": 1130,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 594,
+  "tokens_out": 315,
+  "latency_ms": 702,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 428,
+  "tokens_out": 15,
+  "latency_ms": 419,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 425,
+  "tokens_out": 62,
+  "latency_ms": 1053,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 428,
+  "tokens_out": 15,
+  "latency_ms": 419,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 425,
+  "tokens_out": 62,
+  "latency_ms": 1053,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 428,
+  "tokens_out": 15,
+  "latency_ms": 419,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 425,
+  "tokens_out": 62,
+  "latency_ms": 1053,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 428,
+  "tokens_out": 15,
+  "latency_ms": 419,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 425,
+  "tokens_out": 62,
+  "latency_ms": 1053,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 428,
+  "tokens_out": 15,
+  "latency_ms": 419,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 425,
+  "tokens_out": 62,
+  "latency_ms": 1053,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 530,
+  "tokens_out": 66,
+  "latency_ms": 1090,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 96,
+  "latency_ms": 1414,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 387,
+  "tokens_out": 116,
+  "latency_ms": 1075,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 96,
+  "latency_ms": 1414,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 543,
+  "tokens_out": 70,
+  "latency_ms": 647,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 96,
+  "latency_ms": 1414,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 561,
+  "tokens_out": 167,
+  "latency_ms": 690,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 443,
+  "tokens_out": 96,
+  "latency_ms": 1414,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 500,
+  "tokens_out": 38,
+  "latency_ms": 388,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 483,
+  "tokens_out": 141,
+  "latency_ms": 517,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 409,
+  "tokens_out": 15,
+  "latency_ms": 675,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 120,
+  "latency_ms": 1695,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 409,
+  "tokens_out": 15,
+  "latency_ms": 675,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 120,
+  "latency_ms": 1695,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 409,
+  "tokens_out": 15,
+  "latency_ms": 675,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 506,
+  "tokens_out": 17,
+  "latency_ms": 325,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 409,
+  "tokens_out": 15,
+  "latency_ms": 675,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 531,
+  "tokens_out": 17,
+  "latency_ms": 340,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 409,
+  "tokens_out": 15,
+  "latency_ms": 675,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 369,
+  "tokens_out": 120,
+  "latency_ms": 1695,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 364,
+  "tokens_out": 43,
+  "latency_ms": 1105,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 449,
+  "tokens_out": 180,
+  "latency_ms": 2265,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 364,
+  "tokens_out": 43,
+  "latency_ms": 1105,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 449,
+  "tokens_out": 180,
+  "latency_ms": 2265,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 364,
+  "tokens_out": 43,
+  "latency_ms": 1105,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 667,
+  "tokens_out": 307,
+  "latency_ms": 671,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 364,
+  "tokens_out": 43,
+  "latency_ms": 1105,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 505,
+  "tokens_out": 74,
+  "latency_ms": 354,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 364,
+  "tokens_out": 43,
+  "latency_ms": 1105,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 672,
+  "tokens_out": 167,
+  "latency_ms": 861,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 431,
+  "tokens_out": 136,
+  "latency_ms": 1727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 556,
+  "tokens_out": 321,
+  "latency_ms": 811,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 431,
+  "tokens_out": 136,
+  "latency_ms": 1727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 578,
+  "tokens_out": 473,
+  "latency_ms": 1057,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 431,
+  "tokens_out": 136,
+  "latency_ms": 1727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 521,
+  "tokens_out": 69,
+  "latency_ms": 982,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 652,
+  "tokens_out": 496,
+  "latency_ms": 1189,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 726,
+  "tokens_out": 239,
+  "latency_ms": 1212,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 431,
+  "tokens_out": 136,
+  "latency_ms": 1727,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 420,
+  "tokens_out": 43,
+  "latency_ms": 1429,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 506,
+  "tokens_out": 124,
+  "latency_ms": 704,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 15,
+  "latency_ms": 902,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 146,
+  "latency_ms": 1943,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 15,
+  "latency_ms": 902,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 146,
+  "latency_ms": 1943,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 15,
+  "latency_ms": 902,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 146,
+  "latency_ms": 1943,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 15,
+  "latency_ms": 902,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 146,
+  "latency_ms": 1943,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 421,
+  "tokens_out": 15,
+  "latency_ms": 902,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 459,
+  "tokens_out": 146,
+  "latency_ms": 1943,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 502,
+  "tokens_out": 123,
+  "latency_ms": 654,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 342,
+  "tokens_out": 22,
+  "latency_ms": 2763,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 425,
+  "tokens_out": 114,
+  "latency_ms": 1170,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 342,
+  "tokens_out": 22,
+  "latency_ms": 2763,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 425,
+  "tokens_out": 114,
+  "latency_ms": 1170,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 342,
+  "tokens_out": 22,
+  "latency_ms": 2763,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 503,
+  "tokens_out": 61,
+  "latency_ms": 604,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 342,
+  "tokens_out": 22,
+  "latency_ms": 2763,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 425,
+  "tokens_out": 114,
+  "latency_ms": 1170,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 342,
+  "tokens_out": 22,
+  "latency_ms": 2763,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 417,
+  "tokens_out": 15,
+  "latency_ms": 813,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 89,
+  "latency_ms": 4006,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 417,
+  "tokens_out": 15,
+  "latency_ms": 813,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 89,
+  "latency_ms": 4006,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 417,
+  "tokens_out": 15,
+  "latency_ms": 813,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 89,
+  "latency_ms": 4006,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 417,
+  "tokens_out": 15,
+  "latency_ms": 813,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 457,
+  "tokens_out": 89,
+  "latency_ms": 4006,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "tokens_in": 417,
+  "tokens_out": 15,
+  "latency_ms": 813,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 511,
+  "tokens_out": 14,
+  "latency_ms": 585,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 511,
+  "tokens_out": 14,
+  "latency_ms": 585,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 511,
+  "tokens_out": 14,
+  "latency_ms": 585,
+  "cache_hit": true,
+  "cases": 1
+ },
+ {
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "tokens_in": 511,
+  "tokens_out": 14,
+  "latency_ms": 585,
+  "cache_hit": true,
+  "cases": 1
  }
 ]

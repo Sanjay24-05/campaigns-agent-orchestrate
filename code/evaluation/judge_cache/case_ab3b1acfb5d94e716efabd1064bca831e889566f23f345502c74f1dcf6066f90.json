@@ -1,0 +1,1 @@
+{"issues": ["The narrative claims ad_123 achieves a net value of $5.74, but the structured metrics show a value of 6.31.", "The narrative claims ad_182 has a net value of $3.39, but the structured metrics show the value is null (unavailable)."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 413, "tokens_out": 59, "latency_ms": 1078}}

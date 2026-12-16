@@ -1,0 +1,1 @@
+{"issues": ["The rationale states ad_124 meets the 'net_value objective (cost_per_outcome $7.85)', but the structured fields show the primary metric for ad_124 is 'net_value"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 401, "tokens_out": 101, "latency_ms": 1336}}

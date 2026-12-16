@@ -1,0 +1,1 @@
+{"issues": ["Narrative claims ad_25 is not funded due to cost per outcome limit, but ad_25 is not listed in allocations and no cost per outcome limit is specified in the obj"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 426, "tokens_out": 78, "latency_ms": 1069}}

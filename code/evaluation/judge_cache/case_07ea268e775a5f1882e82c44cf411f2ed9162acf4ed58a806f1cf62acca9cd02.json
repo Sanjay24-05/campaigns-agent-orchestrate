@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims the remaining $60 is left unallocated 'due to the budget cap', but the total budget is $120 and only $60 is allocated. There is no indicati"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 391, "tokens_out": 69, "latency_ms": 1135}}

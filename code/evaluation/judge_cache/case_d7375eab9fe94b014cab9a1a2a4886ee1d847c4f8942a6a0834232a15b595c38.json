@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 433, "tokens_out": 28, "latency_ms": 11722}}
+{"issues": ["Narrative states ad_64 in scope_1069 has a lower cost per outcome (15.51) than in scope_1068 (5.84), which is incorrect; 15.51 is higher. Narrative also says th"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 425, "tokens_out": 114, "latency_ms": 1170}}

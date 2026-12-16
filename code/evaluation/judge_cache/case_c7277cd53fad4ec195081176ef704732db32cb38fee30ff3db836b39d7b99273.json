@@ -1,0 +1,1 @@
+{"issues": ["The rationale cites a 'CPO of 5.01' for ad_50, but the structured metrics show a 'net_value_per_dollar' of 4.18. The metric name and value do not match the stru"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 403, "tokens_out": 51, "latency_ms": 908}}

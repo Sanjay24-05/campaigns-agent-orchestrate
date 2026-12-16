@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 409, "tokens_out": 22, "latency_ms": 9900}}
+{"issues": ["The rationale states 'the engagement rate for ad_118 is slightly higher at 7.14% compared to 8.33% for ad_117', which is mathematically incorrect (7.14 is not h"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 454, "tokens_out": 90, "latency_ms": 1483}}

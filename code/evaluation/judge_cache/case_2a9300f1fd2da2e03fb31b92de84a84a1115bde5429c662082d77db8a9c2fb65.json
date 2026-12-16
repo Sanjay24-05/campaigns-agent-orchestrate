@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims the peer ad (ad_64) data 'fails the window check' and is 'not comparable', but the structured metrics list ad_64 with 'confirmed' status an"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 457, "tokens_out": 54, "latency_ms": 1050}}

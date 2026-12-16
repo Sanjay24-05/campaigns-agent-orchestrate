@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 398, "tokens_out": 31, "latency_ms": 12141}}
+{"issues": ["Narrative claims that ad_128 is unallocated, but the structured data shows no unallocated amount (unallocated is 0) and only ad_127 is allocated. The narrative "], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 516, "tokens_out": 216, "latency_ms": 707}}

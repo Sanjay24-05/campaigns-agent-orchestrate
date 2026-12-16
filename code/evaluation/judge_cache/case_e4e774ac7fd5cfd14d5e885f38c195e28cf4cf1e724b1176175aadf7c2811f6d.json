@@ -1,0 +1,1 @@
+{"issues": ["Narrative states that Arm 01 (ad_204) did not meet the live_mode_misrouting_rate limit, but the structured metrics show that Arm 01 met the limit (value 0.0% <="], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 663, "tokens_out": 160, "latency_ms": 779}}

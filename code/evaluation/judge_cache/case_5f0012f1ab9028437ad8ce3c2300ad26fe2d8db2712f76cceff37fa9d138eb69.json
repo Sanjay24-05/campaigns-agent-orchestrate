@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 411, "tokens_out": 38, "latency_ms": 13685}}
+{"issues": ["Findings claim ad_146 lowered cost_per_outcome to 4.58 and had a secondary rate of 8.89%, but the metrics show a cost_per_outcome of 11.0 and a secondary rate o"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 399, "tokens_out": 120, "latency_ms": 1451}}

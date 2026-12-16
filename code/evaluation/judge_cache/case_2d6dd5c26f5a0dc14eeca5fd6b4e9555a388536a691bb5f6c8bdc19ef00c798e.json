@@ -1,0 +1,1 @@
+{"issues": ["The rationale states that 'ad_34' 'does not meet the secondary limit', but the structured metrics show ad_34's eligible_case_return_rate is 8.0%, which is <= 10"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 477, "tokens_out": 116, "latency_ms": 1889}}

@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 399, "tokens_out": 32, "latency_ms": 12354}}
+{"issues": ["Narrative claims ad_29 did not meet the secondary limit (number_transfer_failure_rate), but the structured metrics indicate ad_29\u2019s secondary metric is 6.67 % a"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 396, "tokens_out": 152, "latency_ms": 1567}}

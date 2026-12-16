@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims 'additional evidence on long-term retention could alter the recommendation,' but the structured fields show no pending or excluded evidence"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 442, "tokens_out": 38, "latency_ms": 1087}}

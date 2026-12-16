@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}
+{"issues": ["The rationale states 'the budget is fully allocated', but the structured fields show an 'unallocated' amount of 30 USD (Budget 140 - Allocation 110 = 30)."], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 362, "tokens_out": 64, "latency_ms": 990}}

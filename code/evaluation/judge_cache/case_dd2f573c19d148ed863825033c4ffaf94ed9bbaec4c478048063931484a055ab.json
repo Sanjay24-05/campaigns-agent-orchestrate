@@ -1,0 +1,1 @@
+{"issues": ["Narrative refers to a \"cost per outcome\" metric for ad_123 and ad_182, but the structured data provides a \"net_value_per_dollar\" metric instead. The narrative a"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 478, "tokens_out": 158, "latency_ms": 1681}}

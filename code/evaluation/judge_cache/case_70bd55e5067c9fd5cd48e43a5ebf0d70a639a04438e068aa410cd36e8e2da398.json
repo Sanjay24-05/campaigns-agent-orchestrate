@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["Narrative claims ad_37 did not meet the secondary limit of 8% for invalid_estimate_rate, but the metric shows 7.02% which meets the limit."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 448, "tokens_out": 87, "latency_ms": 1185}}

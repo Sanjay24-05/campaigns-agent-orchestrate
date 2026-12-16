@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 426, "tokens_out": 25, "latency_ms": 10503}}
+{"issues": ["The rationale states that ad_51\u2019s late gift delivery rate of 4.84% exceeds the secondary limit of 8%, yet the metric shows 4.84% < 8% and meets the limit."], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 401, "tokens_out": 76, "latency_ms": 1145}}

@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 427, "tokens_out": 25, "latency_ms": 10939}}
+{"issues": ["The rationale claims 'the secondary limit of live_mode_misrouting_rate <= 2% is not met by ad_108 in either scope', but the structured fields show ad_108 has a "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 454, "tokens_out": 90, "latency_ms": 1483}}

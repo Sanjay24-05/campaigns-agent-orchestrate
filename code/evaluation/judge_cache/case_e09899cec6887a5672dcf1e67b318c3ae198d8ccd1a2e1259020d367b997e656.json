@@ -1,1 +1,1 @@
-{"issues": ["Ad 'ad_97' was excluded due to its secondary metric of 11.00% failing the limit, but it is not mentioned in the structured fields."], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 400, "tokens_out": 32, "latency_ms": 12331}}
+{"issues": [], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 362, "tokens_out": 64, "latency_ms": 990}}

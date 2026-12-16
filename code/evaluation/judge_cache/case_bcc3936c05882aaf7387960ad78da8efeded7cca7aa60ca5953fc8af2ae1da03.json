@@ -1,0 +1,1 @@
+{"issues": ["The rationale mentions 'The spend from ad_123, which is $943.32', but the structured fields do not contain any spend data for ad_123, only metrics. This amount "], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 404, "tokens_out": 99, "latency_ms": 1404}}

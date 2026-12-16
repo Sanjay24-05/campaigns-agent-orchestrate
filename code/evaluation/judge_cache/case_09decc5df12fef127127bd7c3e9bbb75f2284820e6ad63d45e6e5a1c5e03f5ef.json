@@ -1,0 +1,1 @@
+{"issues": ["The rationale states the primary metric is 'CPO $4.71', but the structured fields show the primary metric is 'net_value_per_dollar' with a value of 7.93. The me"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 362, "tokens_out": 41, "latency_ms": 833}}

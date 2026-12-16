@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 379, "tokens_out": 22, "latency_ms": 9603}}
+{"issues": ["Narrative indicates no further testing is needed for ad_29, while the findings explicitly recommend switching only if the edited arm improves cost per outcome a"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 391, "tokens_out": 58, "latency_ms": 1322}}

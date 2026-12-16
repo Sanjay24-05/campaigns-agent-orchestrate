@@ -1,0 +1,1 @@
+{"issues": ["The rationale claims ad_11 has a 'cost per outcome (7.87)', but the structured metrics for ad_11 show 'confirmed_outcomes' with a value of 75 (count), not a cos"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 447, "tokens_out": 61, "latency_ms": 1132}}

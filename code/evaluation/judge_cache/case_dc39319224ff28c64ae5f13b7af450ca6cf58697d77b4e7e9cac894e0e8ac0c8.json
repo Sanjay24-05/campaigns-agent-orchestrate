@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 413, "tokens_out": 22, "latency_ms": 10022}}
+{"issues": ["Narrative claims that Ad_156 does not meet the eligible_fold8_return_rate limit, but structured data shows its eligible_fold8_return_rate is 8.0% which meets th"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 726, "tokens_out": 239, "latency_ms": 1212}}

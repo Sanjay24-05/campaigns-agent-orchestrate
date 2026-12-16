@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 429, "tokens_out": 26, "latency_ms": 11197}}
+{"issues": ["The rationale states 'The secondary metric, transfer failure rate, also improved to 8.73%'. However, the structured data shows the original ad (ad_28) had a rat"], "usage": {"provider": "groq", "model": "qwen/qwen3.8-27b", "tokens_in": 426, "tokens_out": 141, "latency_ms": 2056}}

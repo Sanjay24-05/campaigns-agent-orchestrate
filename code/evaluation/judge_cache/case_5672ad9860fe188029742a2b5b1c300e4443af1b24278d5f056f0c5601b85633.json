@@ -1,1 +1,1 @@
-{"issues": [], "usage": {"provider": "ollama", "model": "qwen2.5:7b", "tokens_in": 411, "tokens_out": 38, "latency_ms": 13685}}
+{"issues": ["Narrative claims the cost per outcome (CPO) for ad_09 is 5.62, but the structured data shows a CPO of 125/105 \u2248 1.19. The narrative also states that ad_11 is no"], "usage": {"provider": "groq", "model": "openai/gpt-oss-20b", "tokens_in": 502, "tokens_out": 163, "latency_ms": 787}}
